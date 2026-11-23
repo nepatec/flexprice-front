@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { appRootUrl } from '@/utils/common/appUrl';
 import { buildPasswordLink, formatLinkExpiry, readPasswordLinkToken } from './passwordLink';
 
 /**
@@ -16,6 +17,13 @@ describe('buildPasswordLink', () => {
 		expect(url.pathname).toBe('/auth');
 		expect(url.searchParams.get('tab')).toBe('set-password');
 		expect(url.search).not.toContain(SAMPLE_TOKEN);
+		expect(url.hash).toBe(`#token=${SAMPLE_TOKEN}`);
+	});
+
+	it('keeps the base path the app is served under', () => {
+		const url = new URL(buildPasswordLink(appRootUrl(ORIGIN, '/flexprice/'), SAMPLE_TOKEN));
+
+		expect(url.pathname).toBe('/flexprice/auth');
 		expect(url.hash).toBe(`#token=${SAMPLE_TOKEN}`);
 	});
 });

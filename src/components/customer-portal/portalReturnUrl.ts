@@ -1,4 +1,5 @@
 import { CHECKOUT_RETURN_PARAM } from './checkoutHandoff';
+import { appUrl } from '@/utils/common/appUrl';
 
 /** Where the token is kept so a return trip can restore it without the URL. */
 const TOKEN_STORAGE_KEY = 'flexprice.portal.sessionToken';
@@ -109,6 +110,6 @@ export const portalReturnUrl = (): string => {
 		url.searchParams.set(CHECKOUT_RETURN_PARAM, '1');
 		return url.toString();
 	} catch {
-		return `${window.location.origin}?${CHECKOUT_RETURN_PARAM}=1`;
+		return appUrl(`?${CHECKOUT_RETURN_PARAM}=1`);
 	}
 };

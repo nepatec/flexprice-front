@@ -1,4 +1,5 @@
 import { config } from '@/config/config';
+import { appUrl } from '@/utils/common/appUrl';
 import { FC, useState, useEffect } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 import { Button, Input, Sheet, Spacer } from '@/components/atoms';
@@ -76,7 +77,7 @@ const QuickBooksConnectionDrawer: FC<QuickBooksConnectionDrawerProps> = ({ isOpe
 	const webhookUrl =
 		user?.tenant?.id && activeEnvironment?.id ? `${config.api.baseUrl}/webhooks/quickbooks/${user.tenant.id}/${activeEnvironment.id}` : '';
 	// Generate redirect URI
-	const redirectUri = `${window.location.origin}/tools/integrations/oauth/callback`;
+	const redirectUri = appUrl('/tools/integrations/oauth/callback');
 
 	// Webhook events
 	const getWebhookEvents = (): QuickBooksWebhookEvents[] => {

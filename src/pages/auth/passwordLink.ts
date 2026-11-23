@@ -6,9 +6,11 @@ const TOKEN_KEY = 'token';
 /**
  * Builds the link a member opens to set their password. The token goes after `#`,
  * so browsers never send it to a server and it stays out of server logs.
+ *
+ * @param rootUrl The app's root URL including the base path, see `appRootUrl` in `@/utils/common/appUrl`.
  */
-export function buildPasswordLink(origin: string, token: string): string {
-	return `${origin}/auth?tab=${AuthTab.SET_PASSWORD}#${TOKEN_KEY}=${encodeURIComponent(token)}`;
+export function buildPasswordLink(rootUrl: string, token: string): string {
+	return `${rootUrl.replace(/\/+$/, '')}/auth?tab=${AuthTab.SET_PASSWORD}#${TOKEN_KEY}=${encodeURIComponent(token)}`;
 }
 
 /** Reads the token from a link's fragment (`location.hash`); null when there is none. */

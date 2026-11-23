@@ -1,4 +1,5 @@
 import { Button, Input, Select, Textarea, PaymentUrlSuccessDialog, DatePicker, Dialog } from '@/components/atoms';
+import { appUrl } from '@/utils/common/appUrl';
 import { openPaymentUrl } from '@/utils/common/openPaymentUrl';
 import { FC, useState, useEffect, useMemo } from 'react';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
@@ -190,13 +191,12 @@ const RecordPaymentTopup: FC<Props> = ({
 			let paymentUrls = {};
 
 			if (isPaymentLink) {
-				const baseUrl = window.location.origin;
 				let redirectUrl = window.location.href;
 
 				if (destination_type === PAYMENT_DESTINATION_TYPE.INVOICE) {
 					const urlParams = new URLSearchParams(window.location.search);
 					const pageParam = urlParams.get('page') || '1';
-					redirectUrl = `${baseUrl}/billing/invoices/${destination_id}?page=${pageParam}`;
+					redirectUrl = appUrl(`/billing/invoices/${destination_id}?page=${pageParam}`);
 				}
 
 				paymentUrls = { success_url: redirectUrl, cancel_url: redirectUrl };

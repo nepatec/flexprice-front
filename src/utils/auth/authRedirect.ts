@@ -1,3 +1,5 @@
+import { appUrl } from '@/utils/common/appUrl';
+
 /**
  * Builds the absolute URL Supabase is told to send a user back to, for an email
  * link or an OAuth round trip.
@@ -15,8 +17,10 @@
  * this app is served from must be listed there, or the link in the email will
  * still point somewhere else. See `.env.example` next to `VITE_SUPABASE_URL`.
  *
+ * Includes Vite's base path (VITE_BASE_PATH), so the allow-list entries must include it too.
+ *
  * @param route A path from `RouteNames`, e.g. `RouteNames.signupConfirmation`.
  */
 export function buildAuthRedirect(route: string): string {
-	return `${window.location.origin}${route}`;
+	return appUrl(route);
 }

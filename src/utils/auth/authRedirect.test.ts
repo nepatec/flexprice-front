@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { buildAuthRedirect } from './authRedirect';
 
 describe('buildAuthRedirect', () => {
@@ -19,5 +19,14 @@ describe('buildAuthRedirect', () => {
 			writable: true,
 		});
 		expect(buildAuthRedirect('/auth/signup/confirmation')).toBe('https://flexprice-front-git-abc123.vercel.app/auth/signup/confirmation');
+	});
+
+	it('keeps the base path the app is served under (VITE_BASE_PATH)', () => {
+		vi.stubEnv('BASE_URL', '/flexprice/');
+		try {
+			expect(buildAuthRedirect('/auth/reset-password')).toBe('https://in.flexprice.io/flexprice/auth/reset-password');
+		} finally {
+			vi.unstubAllEnvs();
+		}
 	});
 });

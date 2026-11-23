@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { AlertTriangle, Copy, Link2 } from 'lucide-react';
 import { Button, Dialog } from '@/components/atoms';
 import { buildPasswordLink, formatLinkExpiry } from '@/pages/auth/passwordLink';
+import { appRootUrl } from '@/utils/common/appUrl';
 import type { PasswordLinkPurpose } from '@/types/dto/UserApi';
 
 export interface PasswordLinkDialogLink {
@@ -20,7 +21,7 @@ interface PasswordLinkDialogProps {
 /** Shows a one-time password link once, for an admin to send to the member. */
 const PasswordLinkDialog = ({ link, onClose }: PasswordLinkDialogProps) => {
 	const { t, i18n } = useTranslation(['settings', 'common']);
-	const url = link ? buildPasswordLink(window.location.origin, link.token) : '';
+	const url = link ? buildPasswordLink(appRootUrl(), link.token) : '';
 
 	const handleCopy = async () => {
 		try {

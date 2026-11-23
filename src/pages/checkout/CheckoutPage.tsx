@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { appUrl } from '@/utils/common/appUrl';
 import { useSearchParams } from 'react-router';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -155,7 +156,7 @@ const MoyasarCheckout = ({ rawToken }: { rawToken: string }) => {
 
 		// Callback URL is this same page with the same token so the result
 		// handler can read success_url from the JWT after Moyasar's 3DS redirect.
-		const callbackUrl = `${window.location.origin}/checkout?provider=moyasar&token=${encodeURIComponent(rawToken)}`;
+		const callbackUrl = appUrl(`/checkout?provider=moyasar&token=${encodeURIComponent(rawToken)}`);
 
 		window.Moyasar.init({
 			element: `.${MOYASAR_FORM_SELECTOR}`,

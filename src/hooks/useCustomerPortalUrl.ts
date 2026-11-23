@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { appUrl } from '@/utils/common/appUrl';
 import CustomerApi from '@/api/CustomerApi';
 import { RouteNames } from '@/core/routes/Routes';
 import toast from 'react-hot-toast';
@@ -15,9 +16,7 @@ export const useCustomerPortalUrl = (customerExternalId: string | undefined) => 
 
 		try {
 			// Build the base customer portal URL (token will be added dynamically)
-			const baseUrl = window.location.origin;
-			const portalPath = RouteNames.customerPortal;
-			const url = new URL(portalPath, baseUrl);
+			const url = new URL(appUrl(RouteNames.customerPortal));
 
 			return url.toString();
 		} catch (error) {

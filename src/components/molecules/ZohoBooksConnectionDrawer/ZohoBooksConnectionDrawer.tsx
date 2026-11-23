@@ -1,4 +1,5 @@
 import { config } from '@/config/config';
+import { appUrl } from '@/utils/common/appUrl';
 import { FC, useEffect, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 import { Button, Checkbox, Input, Select, Sheet, Spacer } from '@/components/atoms';
@@ -95,7 +96,7 @@ const ZohoBooksConnectionDrawer: FC<ZohoBooksConnectionDrawerProps> = ({ isOpen,
 	const [errors, setErrors] = useState<Record<string, string>>({});
 	const [redirectUriCopied, setRedirectUriCopied] = useState(false);
 	const [webhookUrlCopied, setWebhookUrlCopied] = useState(false);
-	const redirectUri = `${window.location.origin}/tools/integrations/oauth/callback`;
+	const redirectUri = appUrl('/tools/integrations/oauth/callback');
 
 	useEffect(() => {
 		if (!isOpen) return;

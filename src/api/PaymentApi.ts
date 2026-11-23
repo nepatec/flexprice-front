@@ -1,4 +1,5 @@
 import { AxiosClient } from '@/core/axios/verbs';
+import { appRootUrl } from '@/utils/common/appUrl';
 import { Payment } from '@/models';
 import { generateQueryParams } from '@/utils/common/api_helper';
 import { GetAllPaymentsPayload, GetAllPaymentsResponse, RecordPaymentPayload } from '@/types/dto';
@@ -56,7 +57,7 @@ class PaymentApi {
 			checkout_url: string;
 		}>(`${this.baseUrl}/customers/${customerId}/setup/intent`, {
 			provider: 'moyasar',
-			success_url: successUrl ?? window.location.origin,
+			success_url: successUrl ?? appRootUrl(),
 		});
 	}
 

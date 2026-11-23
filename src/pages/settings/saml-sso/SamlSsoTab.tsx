@@ -7,6 +7,7 @@ import { SettingsCardHeader, SettingsToggleRow } from '@/components/molecules';
 import { useUser as useUserContext } from '@/hooks/UserContext';
 import { config as appConfig } from '@/config/config';
 import { copyToClipboard } from '@/utils/common/helper_functions';
+import { appUrl } from '@/utils/common/appUrl';
 import { SAML_DEFAULT_ROLES, isSameSamlConfig, isValidIdpSsoUrl, type SamlConfig, type SamlDefaultRole } from '@/types/dto/SamlConfig';
 import SettingsFormActions from '../SettingsFormActions';
 import { SamlDisabledError, useSamlConfig } from './useSamlConfig';
@@ -27,7 +28,7 @@ function buildMetadataUrl(tenantId: string): string {
  * user expects. Until email-domain discovery exists there is no way to derive the tenant from a
  * typed email, so the tenant travels in the link. */
 function buildSsoLoginUrl(tenantId: string): string {
-	return `${window.location.origin}/login?sso=${encodeURIComponent(tenantId)}`;
+	return appUrl(`/login?sso=${encodeURIComponent(tenantId)}`);
 }
 
 interface FormErrors {
