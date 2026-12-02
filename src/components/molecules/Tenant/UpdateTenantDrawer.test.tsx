@@ -8,6 +8,13 @@ import UpdateTenantDrawer from './UpdateTenantDrawer';
 vi.mock('react-i18next', () => ({ useTranslation: () => ({ t: (key: string) => key }) }));
 vi.mock('@/api/UserApi', () => ({ UserApi: { updateUser: vi.fn().mockResolvedValue({}) } }));
 vi.mock('@/core/services/tanstack/ReactQueryProvider', () => ({ refetchQueries: vi.fn() }));
+vi.mock('@/components/molecules/MetadataModal', () => ({
+	MetadataModal: ({ data, onSave }: { data: Record<string, string>; onSave: (d: Record<string, string>) => void }) => (
+		<button onClick={() => onSave({ ...data, vat_id: 'DE123456789', iban: 'DE02120300000000202051', bic: 'BYLADEM1001' })}>
+			metadata-save
+		</button>
+	),
+}));
 vi.mock('react-hot-toast', () => ({ default: { success: vi.fn(), error: vi.fn() } }));
 
 const address = {
@@ -26,6 +33,7 @@ const user: User = {
 		id: 'tenant_1',
 		name: 'Acme',
 		billing_details: { address, email: 'billing@acme.com', help_email: 'help@acme.com', phone: '+1-555-987-6543' },
+		metadata: { onboarding_completed: 'true' },
 		status: 'published',
 		created_at: '',
 		updated_at: '',
@@ -47,7 +55,28 @@ describe('UpdateTenantDrawer', () => {
 			expect(UserApi.updateUser).toHaveBeenCalledWith({
 				name: 'Acme',
 				billing_details: { address, email: 'finance@acme.com', help_email: 'help@acme.com', phone: '+1-555-987-6543' },
+				metadata: { onboarding_completed: 'true' },
 			}),
+		);
+	});
+
+	it('saves edited metadata and keeps the existing keys', async () => {
+		render(
+			<QueryClientProvider client={new QueryClient()}>
+				<UpdateTenantDrawer data={user} open onOpenChange={vi.fn()} />
+			</QueryClientProvider>,
+		);
+
+		fireEvent.click(screen.getByRole('button', { name: 'tenant.drawer.editMetadata' }));
+		fireEvent.click(screen.getByText('metadata-save'));
+		fireEvent.click(screen.getByRole('button', { name: 'tenant.drawer.saveChanges' }));
+
+		await waitFor(() =>
+			expect(UserApi.updateUser).toHaveBeenLastCalledWith(
+				expect.objectContaining({
+					metadata: { onboarding_completed: 'true', vat_id: 'DE123456789', iban: 'DE02120300000000202051', bic: 'BYLADEM1001' },
+				}),
+			),
 		);
 	});
 });

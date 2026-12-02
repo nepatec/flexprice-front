@@ -1,3 +1,4 @@
+import { MetadataModal } from '@/components/molecules/MetadataModal';
 import { Button, Input, Select, SelectOption, Sheet, Spacer } from '@/components/atoms';
 import { FC, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -34,6 +35,7 @@ interface ApiBillingDetails {
 interface ApiUpdateTenantPayload {
 	billing_details?: ApiBillingDetails;
 	name: string;
+	metadata?: Record<string, string>;
 }
 
 // The type that UserApi.updateUser expects
@@ -52,6 +54,7 @@ interface UserApiUpdateTenantPayload {
 		phone?: string;
 	};
 	name: string;
+	metadata?: Record<string, string>;
 }
 
 // Form State Types
@@ -70,6 +73,7 @@ interface FormState {
 		phone: string;
 	};
 	name: string;
+	metadata: Record<string, string>;
 }
 
 interface Props {
@@ -96,6 +100,7 @@ const useUpdateTenantForm = (tenantSchema: z.ZodTypeAny, initialData?: User) => 
 			phone: initialData?.tenant?.billing_details?.phone || '',
 		},
 		name: initialData?.tenant?.name || '',
+		metadata: initialData?.tenant?.metadata || {},
 	});
 	const [errors, setErrors] = useState<Partial<Record<string, string>>>({});
 	const [activeState, setActiveState] = useState<IState>();
@@ -113,6 +118,7 @@ const useUpdateTenantForm = (tenantSchema: z.ZodTypeAny, initialData?: User) => 
 					phone: initialData.tenant.billing_details.phone || '',
 				},
 				name: initialData.tenant.name,
+				metadata: initialData.tenant.metadata || {},
 			});
 
 			if (initialData.tenant.billing_details.address.address_country && initialData.tenant.billing_details.address.address_state) {
@@ -168,6 +174,7 @@ const useUpdateTenantForm = (tenantSchema: z.ZodTypeAny, initialData?: User) => 
 	const preparePayload = (): ApiUpdateTenantPayload => ({
 		name: formData.name,
 		billing_details: formData.billing_details,
+		metadata: formData.metadata,
 	});
 
 	return {
@@ -176,6 +183,7 @@ const useUpdateTenantForm = (tenantSchema: z.ZodTypeAny, initialData?: User) => 
 		activeState,
 		setActiveState,
 		handleChange,
+		setMetadata: (metadata: Record<string, string>) => setFormData((prev) => ({ ...prev, metadata })),
 		validateForm,
 		preparePayload,
 	};
@@ -202,6 +210,7 @@ const getLocationOptions = (
 const UpdateTenantDrawer: FC<Props> = ({ data, onOpenChange, open, trigger }) => {
 	const { t } = useTranslation('settings');
 	const [internalOpen, setInternalOpen] = useState(false);
+	const [metadataOpen, setMetadataOpen] = useState(false);
 	const isControlled = open !== undefined && onOpenChange !== undefined;
 	const currentOpen = isControlled ? open : internalOpen;
 
@@ -230,7 +239,7 @@ const UpdateTenantDrawer: FC<Props> = ({ data, onOpenChange, open, trigger }) =>
 		[t],
 	);
 
-	const { formData, errors, activeState, setActiveState, handleChange, validateForm, preparePayload } = useUpdateTenantForm(
+	const { formData, errors, activeState, setActiveState, handleChange, setMetadata, validateForm, preparePayload } = useUpdateTenantForm(
 		tenantSchema,
 		data,
 	);
@@ -261,6 +270,7 @@ const UpdateTenantDrawer: FC<Props> = ({ data, onOpenChange, open, trigger }) =>
 					help_email: apiPayload.billing_details?.help_email,
 					phone: apiPayload.billing_details?.phone,
 				},
+				metadata: apiPayload.metadata,
 			};
 
 			return await UserApi.updateUser(payload);
@@ -399,6 +409,22 @@ const UpdateTenantDrawer: FC<Props> = ({ data, onOpenChange, open, trigger }) =>
 							/>
 						</div>
 					</div>
+
+					<div className='flex items-center justify-between'>
+						<span className='text-sm font-medium text-content-zinc-bold'>{t('tenant.drawer.metadata')}</span>
+						<Button variant='outline' size='sm' onClick={() => setMetadataOpen(true)}>
+							{t('tenant.drawer.editMetadata')}
+						</Button>
+					</div>
+					<MetadataModal
+						open={metadataOpen}
+						data={formData.metadata}
+						onSave={(metadata) => {
+							setMetadata(metadata);
+							setMetadataOpen(false);
+						}}
+						onClose={() => setMetadataOpen(false)}
+					/>
 
 					<Spacer className='!h-4' />
 					<Button isLoading={isPending} disabled={isPending || isCtaDisabled} onClick={handleSubmit}>

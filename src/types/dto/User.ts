@@ -18,4 +18,5 @@ export interface UpdateTenantPayload {
 		help_email?: string;
 		phone?: string;
 	};
+	metadata?: Record<string, string>;
 }

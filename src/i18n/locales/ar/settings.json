@@ -565,6 +565,8 @@
 			"organizationName": "اسم المنظمة",
 			"organizationNamePlaceholder": "أدخل اسم منظمتك",
 			"billingSection": "تفاصيل الفوترة",
+			"metadata": "البيانات الوصفية",
+			"editMetadata": "تعديل البيانات الوصفية",
 			"billingEmail": "البريد الإلكتروني للفوترة",
 			"helpEmail": "البريد الإلكتروني للدعم",
 			"phone": "الهاتف",

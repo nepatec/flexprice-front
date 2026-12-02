@@ -559,6 +559,8 @@
 			"organizationName": "Organization Name",
 			"organizationNamePlaceholder": "Enter your organization name",
 			"billingSection": "Billing Details",
+			"metadata": "Metadata",
+			"editMetadata": "Edit metadata",
 			"billingEmail": "Billing Email",
 			"helpEmail": "Help Email",
 			"phone": "Phone",

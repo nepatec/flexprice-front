@@ -91,6 +91,11 @@ const OrganizationInfoCard = () => {
 						{user?.tenant?.billing_details?.email ? (
 							<p className='text-sm text-content-zinc-muted'>{user.tenant.billing_details.email}</p>
 						) : null}
+						{Object.entries(user?.tenant?.metadata ?? {}).map(([key, value]) => (
+							<p key={key} className='text-sm text-content-zinc-muted'>
+								{key}: {value}
+							</p>
+						))}
 					</div>
 				</div>
 
