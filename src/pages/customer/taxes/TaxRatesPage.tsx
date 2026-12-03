@@ -12,7 +12,9 @@ import { API_DOCS_TAGS } from '@/constants/apiDocsTags';
 import TaxTable from '@/components/molecules/TaxTable/TaxTable';
 import TaxDrawer from '@/components/molecules/TaxDrawer/TaxDrawer';
 import { TaxRateResponse } from '@/types/dto/tax';
-import { TaxRate } from '@/models/Tax';
+import { TaxRate, TAXRATE_ENTITY_TYPE } from '@/models/Tax';
+import TaxAssociationsCard from '@/components/molecules/TaxAssociationsCard';
+import useUser from '@/hooks/useUser';
 import { useTranslation } from 'react-i18next';
 
 const TaxPage = () => {
@@ -24,6 +26,7 @@ const TaxPage = () => {
 	const [activeTax, setActiveTax] = useState<TaxRateResponse | null>(null);
 	const { can } = useCurrentUserPermissions();
 	const canWriteTax = can('tax', 'write');
+	const tenantId = useUser().user?.tenant?.id;
 
 	const fetchTaxRates = async () => {
 		return await TaxApi.listTaxRates({
@@ -104,6 +107,19 @@ const TaxPage = () => {
 				<Spacer className='!h-4' />
 				<ShortPagination unit={t('taxes.list.paginationUnit')} totalItems={taxData?.pagination.total ?? 0} />
 			</div>
+			{tenantId && (
+				<div className='mt-6'>
+					<TaxAssociationsCard
+						entityType={TAXRATE_ENTITY_TYPE.TENANT}
+						entityId={tenantId}
+						paginationPrefix='tenant_tax_associations'
+						title={t('taxes.defaults.title')}
+						subtitle={t('taxes.defaults.subtitle')}
+						emptyTitle={t('taxes.defaults.emptyTitle')}
+						emptySubtitle={t('taxes.defaults.emptySubtitle')}
+					/>
+				</div>
+			)}
 			<TaxDrawer
 				data={activeTax as TaxRate | null}
 				open={taxDrawerOpen}

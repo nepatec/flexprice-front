@@ -692,6 +692,12 @@
 			"saveFailedCreate": "Failed to create tax rate. Please try again.",
 			"saveFailedUpdate": "Failed to update tax rate. Please try again."
 		},
+		"defaults": {
+			"title": "Defaults for new customers",
+			"subtitle": "Tax rates linked here are copied to every new customer",
+			"emptyTitle": "No default tax rates",
+			"emptySubtitle": "New customers start without a tax rate"
+		},
 		"list": {
 			"pageHeading": "Tax Rates",
 			"paginationUnit": "Tax Rates",

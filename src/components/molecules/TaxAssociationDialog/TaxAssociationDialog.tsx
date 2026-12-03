@@ -44,6 +44,7 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 	alreadyLinkedTaxRateCodes,
 }) => {
 	const { t } = useTranslation('common');
+	const isTenant = entityType === TAXRATE_ENTITY_TYPE.TENANT;
 	const [formData, setFormData] = useState<FormData>({
 		tax_rate_code: data?.tax_rate_code || '',
 		priority: data?.priority || 1,
@@ -90,8 +91,8 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 			newErrors.priority = t('taxAssociation.priorityPositive');
 		}
 
-		// Validate currency
-		if (!formData.currency?.trim()) {
+		// Validate currency (tenant-level defaults carry none)
+		if (!isTenant && !formData.currency?.trim()) {
 			newErrors.currency = t('taxAssociation.currencyRequired');
 		}
 
@@ -99,7 +100,7 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 			isValid: Object.keys(newErrors).length === 0,
 			errors: newErrors,
 		};
-	}, [formData, t]);
+	}, [formData, t, isTenant]);
 
 	// Handle field changes with error clearing
 	const handleFieldChange = useCallback(
@@ -129,14 +130,14 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 				entity_type: entityType,
 				entity_id: entityId,
 				priority: formData.priority,
-				currency: formData.currency,
+				currency: isTenant ? undefined : formData.currency,
 				auto_apply: formData.auto_apply,
 				tax_behavior: formData.tax_behavior,
 			};
 
 			onSave(payload);
 		},
-		[formData, entityType, entityId, onSave, validateForm],
+		[formData, entityType, entityId, isTenant, onSave, validateForm],
 	);
 
 	const handleCancel = useCallback(() => {
@@ -204,16 +205,18 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 						<p className='text-sm text-content-muted'>{t('taxAssociation.priorityHint')}</p>
 					</div>
 
-					<div className='space-y-2'>
-						<Select
-							label={t('taxAssociation.labelCurrency')}
-							value={formData.currency}
-							onChange={(value: string) => handleFieldChange('currency', value)}
-							options={currencyOptions}
-							placeholder={t('taxAssociation.placeholderCurrency')}
-							error={errors.currency}
-						/>
-					</div>
+					{!isTenant && (
+						<div className='space-y-2'>
+							<Select
+								label={t('taxAssociation.labelCurrency')}
+								value={formData.currency}
+								onChange={(value: string) => handleFieldChange('currency', value)}
+								options={currencyOptions}
+								placeholder={t('taxAssociation.placeholderCurrency')}
+								error={errors.currency}
+							/>
+						</div>
+					)}
 
 					<div className='space-y-2'>
 						<Select

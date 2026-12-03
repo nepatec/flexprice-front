@@ -130,6 +130,7 @@ export { default as TaxTable } from './TaxTable/TaxTable';
 export { default as TaxDrawer } from './TaxDrawer/TaxDrawer';
 export { default as TaxAssociationTable } from './TaxAssociationTable';
 export { default as TaxAssociationDialog } from './TaxAssociationDialog';
+export { default as TaxAssociationsCard } from './TaxAssociationsCard';
 export { default as AppliedTaxesTable } from './AppliedTaxesTable';
 
 // Cost Management

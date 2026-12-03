@@ -9,11 +9,13 @@ import useUser from '@/hooks/useUser';
 import useCustomCurrencyConfig from '@/hooks/useCustomCurrencyConfig';
 import posthog from 'posthog-js';
 import { useEffect } from 'react';
+import { useEnvironmentFromUrl } from '@/hooks/useEnvironmentFromUrl';
 import RouteGuard from '@/core/routes/RouteGuard';
 
 const MainLayout: React.FC = () => {
 	const { user } = useUser();
 	const navigate = useNavigate();
+	const isApplyingUrlEnvironment = useEnvironmentFromUrl();
 
 	// Publishes custom currency symbols to the currency formatters.
 	useCustomCurrencyConfig();
@@ -57,7 +59,7 @@ const MainLayout: React.FC = () => {
 				<RestrictedEnvBanner />
 				{/* Main Content */}
 				<main className='flex-1 px-4 relative overflow-y-auto '>
-					<RouteGuard />
+					{!isApplyingUrlEnvironment && <RouteGuard />}
 					<DebugMenu />
 				</main>
 			</SidebarInset>
