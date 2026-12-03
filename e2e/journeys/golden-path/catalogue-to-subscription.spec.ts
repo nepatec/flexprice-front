@@ -108,12 +108,12 @@ test.describe.serial('Golden path: catalogue to subscription @critical', () => {
 		await addonsPage.goto();
 		await addonsPage.openCreateDrawer();
 
-		// The lookup key derives from the name as `addon-<slug>`, so the name alone is
+		// The lookup key is generated (`adn_` + nanoid) with the name, so the name alone is
 		// what releases the gate — asserting that is what describes the drawer.
 		await expect(addonsPage.createButton).toBeDisabled();
 		await addonsPage.nameInput.fill(addon.name);
 
-		await expect(addonsPage.lookupKeyInput).toHaveValue(`addon-${addon.name.toLowerCase().replace(/\s/g, '-')}`);
+		await expect(addonsPage.lookupKeyInput).toHaveValue(/^adn_[0-9a-zA-Z]{21}$/);
 		await expect(addonsPage.createButton).toBeEnabled();
 
 		await addonsPage.createButton.click();

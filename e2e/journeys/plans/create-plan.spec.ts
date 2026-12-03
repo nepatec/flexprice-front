@@ -44,12 +44,12 @@ test.describe('Create plan @critical', () => {
 		await plansPage.goto();
 		await plansPage.openCreateDrawer();
 
-		// The drawer auto-fills lookup_key as `plan-<slugified name>` on every name
-		// change, so the two fields are not independently required — asserting that
-		// derivation is what actually describes the drawer's behaviour.
+		// The drawer auto-fills lookup_key with a generated `pln_` + nanoid on the first
+		// name change, so the two fields are not independently required — asserting that
+		// is what actually describes the drawer's behaviour.
 		await plansPage.nameInput.fill(plan.name);
 
-		await expect(plansPage.lookupKeyInput).toHaveValue(`plan-${plan.name.toLowerCase().replace(/\s/g, '-')}`);
+		await expect(plansPage.lookupKeyInput).toHaveValue(/^pln_[0-9a-zA-Z]{21}$/);
 		await expect(plansPage.createButton).toBeEnabled();
 	});
 });

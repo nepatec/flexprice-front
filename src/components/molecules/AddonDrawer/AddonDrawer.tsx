@@ -9,6 +9,7 @@ import { useNavigate } from 'react-router';
 import { RouteNames } from '@/core/routes/Routes';
 import { useTranslation } from 'react-i18next';
 import type { CreateAddonRequest, UpdateAddonRequest } from '@/types/dto/Addon';
+import { generateLookupKey } from '@/utils/common/lookup_key';
 
 interface Props {
 	data?: Addon | null;
@@ -102,7 +103,7 @@ const AddonDrawer: FC<Props> = ({ data, open, onOpenChange, trigger, refetchQuer
 					setFormData({
 						...formData,
 						name: e,
-						lookup_key: isEdit ? formData.lookup_key : 'addon-' + e.replace(/\s/g, '-').toLowerCase(),
+						lookup_key: isEdit ? formData.lookup_key : formData.lookup_key || generateLookupKey('adn_'),
 					});
 				}}
 			/>

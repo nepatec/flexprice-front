@@ -10,6 +10,7 @@ import { useNavigate } from 'react-router';
 import { RouteNames } from '@/core/routes/Routes';
 import { CreatePlanRequest, UpdatePlanRequest, PlanResponse, CreatePlanResponse } from '@/types/dto';
 import { useTranslation } from 'react-i18next';
+import { generateLookupKey } from '@/utils/common/lookup_key';
 
 interface Props {
 	data?: Plan | null;
@@ -80,10 +81,10 @@ const PlanDrawer: FC<Props> = ({ data, open, onOpenChange, trigger, refetchQuery
 		setErrors({});
 	}, [data, open]);
 
-	// Auto-generate lookup key from name when creating (not editing)
+	// Auto-generate lookup key when creating (not editing)
 	useEffect(() => {
 		if (!isEdit) {
-			setFormData((prev) => ({ ...prev, lookup_key: `plan-${prev.name?.toLowerCase().replace(/\s/g, '-') || ''}` }));
+			setFormData((prev) => ({ ...prev, lookup_key: prev.lookup_key || generateLookupKey('pln_') }));
 		}
 	}, [formData.name, isEdit]);
 

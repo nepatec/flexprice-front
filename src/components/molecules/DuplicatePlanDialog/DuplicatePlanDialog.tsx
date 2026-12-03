@@ -9,6 +9,7 @@ import { useMutation } from '@tanstack/react-query';
 import { useNavigate } from 'react-router';
 import toast from 'react-hot-toast';
 import { useTranslation } from 'react-i18next';
+import { generateLookupKey } from '@/utils/common/lookup_key';
 
 interface DuplicatePlanDialogProps {
 	planId: string;
@@ -35,10 +36,10 @@ const DuplicatePlanDialog: FC<DuplicatePlanDialogProps> = ({
 	const [metadataString, setMetadataString] = useState('');
 	const [errors, setErrors] = useState<FormErrors>({});
 
-	// Auto-generate lookup key from name (same as Add Plan dialog)
+	// Auto-generate lookup key (same as Add Plan dialog)
 	useEffect(() => {
 		if (open) {
-			setLookupKey(`plan-${name?.toLowerCase().replace(/\s/g, '-') || ''}`);
+			setLookupKey((prev) => prev || generateLookupKey('pln_'));
 		}
 	}, [name, open]);
 
