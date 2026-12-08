@@ -29,9 +29,9 @@ import {
 	EnrichedSubscriptionEntitlement,
 	enrichSubscriptionEntitlements,
 	getPrimarySourceLabel,
-	getEffectiveStaticValue,
 	getEffectiveConfigValue,
 } from '@/utils/subscription/subscriptionEntitlementHelpers';
+import { formatStaticValues } from '@/utils/entitlement/staticValues';
 import { JsonObject } from '@/types/common';
 import { useCurrentUserPermissions } from '@/hooks/useCurrentUserPermissions';
 
@@ -329,7 +329,7 @@ const SubscriptionEntitlementsSection: FC<SubscriptionEntitlementsSectionProps> 
 		}
 
 		if (featureType === FEATURE_TYPE.STATIC) {
-			const value = getEffectiveStaticValue(entitlementData) || '--';
+			const value = formatStaticValues(row.sources) || '--';
 			const originalValue = row.originalStaticValue || '--';
 			const hasChanged = row.isOverrideOfParent && value !== originalValue;
 

@@ -17,6 +17,7 @@ import { useTranslation } from 'react-i18next';
 import i18n from 'i18next';
 import { getFeatureTypeChips } from './getFeatureTypeChips';
 import { formatGrantPeriod } from '@/utils/entitlement/allowanceLabel';
+import { formatStaticValues } from '@/utils/entitlement/staticValues';
 
 interface Props {
 	data: CustomerUsage[];
@@ -130,7 +131,7 @@ const CustomerUsageTable: FC<Props> = ({ data, subscriptionEntitlementGrants = [
 		const getFeatureValue = (usageRow: CustomerUsage) => {
 			switch (usageRow.feature.type) {
 				case FEATURE_TYPE.STATIC:
-					return usageRow.sources?.[0]?.static_value ?? t('usageTable.fallback');
+					return formatStaticValues(usageRow.sources) ?? t('usageTable.fallback');
 				case FEATURE_TYPE.METERED: {
 					if (usageRow.is_unlimited || !usageRow.total_limit) return <span>{t('usageTable.unlimitedLabel')}</span>;
 					return <span>{withPeriod(formatAmount(usageRow.total_limit.toString()), usageRow)}</span>;
