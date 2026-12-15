@@ -24,7 +24,7 @@ function formatDecimalStringMoney(currency: string, amount: string): string {
 	const plain = amount.trim().replace(/,/g, '');
 	if (!/^\d+(\.\d+)?$/.test(plain)) return '—';
 	const trimmed = plain.includes('.') ? plain.replace(/0+$/, '').replace(/\.$/, '') : plain;
-	return `${getCurrencySymbol(currency || 'USD')}${formatAmount(trimmed)}`;
+	return `${getCurrencySymbol(currency || 'EUR')}${formatAmount(trimmed)}`;
 }
 
 /**
@@ -41,7 +41,7 @@ export function resolveInvoiceAmountSource(changedInvoices: ChangedInvoice[], la
 
 /** Formatted money for UI, e.g. "$1,234.56" */
 export function formatMoneyForPreview(currency: string, amount: number): string {
-	const sym = getCurrencySymbol(currency || 'USD');
+	const sym = getCurrencySymbol(currency || 'EUR');
 	return `${sym}${formatAmount(String(amount))}`;
 }
 
@@ -89,7 +89,7 @@ function resolveBillingImpacts(changedInvoices: ChangedInvoice[], latestInvoice:
 				: showAmount
 					? getInvoiceAmountForPreviewDisplay(amountSource!)
 					: null;
-		const currency = inv.invoice?.currency ?? amountSource?.currency ?? latestInvoice?.currency ?? 'USD';
+		const currency = inv.invoice?.currency ?? amountSource?.currency ?? latestInvoice?.currency ?? 'EUR';
 		const hasAmount = rawAmount != null && rawAmount > 0;
 		const amountText = hasAmount ? formatMoneyForPreview(currency, rawAmount!) : undefined;
 

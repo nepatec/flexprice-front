@@ -26,7 +26,7 @@ const InvoiceTaxAssociationTable: FC<Props> = ({ data, onChange, disabled, defau
 		const newTaxOverride: TaxRateOverride = {
 			tax_rate_code: taxAssociationRequest.tax_rate_code,
 			priority: taxAssociationRequest.priority,
-			currency: (taxAssociationRequest.currency || defaultCurrency || 'usd').toLowerCase(),
+			currency: (taxAssociationRequest.currency || defaultCurrency || 'eur').toLowerCase(),
 			auto_apply: taxAssociationRequest.auto_apply,
 			tax_behavior: taxAssociationRequest.tax_behavior,
 		};
@@ -109,7 +109,7 @@ const InvoiceTaxAssociationTable: FC<Props> = ({ data, onChange, disabled, defau
 					entity_type: TAXRATE_ENTITY_TYPE.INVOICE,
 					entity_id: 'temp',
 					priority: selectedTaxOverride?.priority || 1,
-					currency: selectedTaxOverride?.currency || defaultCurrency || 'usd',
+					currency: selectedTaxOverride?.currency || defaultCurrency || 'eur',
 					auto_apply: selectedTaxOverride?.auto_apply || true,
 					tax_behavior: selectedTaxOverride?.tax_behavior || TAX_BEHAVIOR.EXCLUSIVE,
 				}}

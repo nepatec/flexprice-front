@@ -74,7 +74,7 @@ export function schemaToPricingCardProps(schema: PricingSchema): PricingCardProp
 			description: plan.description,
 			price: {
 				amount: firstPrice ? String(firstPrice.amount) : '0',
-				currency: firstPrice?.currency ?? 'USD',
+				currency: firstPrice?.currency ?? 'EUR',
 				billingPeriod: planBillingPeriod,
 				displayType,
 			},

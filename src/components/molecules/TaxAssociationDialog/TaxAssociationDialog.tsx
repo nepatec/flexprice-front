@@ -48,7 +48,7 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 	const [formData, setFormData] = useState<FormData>({
 		tax_rate_code: data?.tax_rate_code || '',
 		priority: data?.priority || 1,
-		currency: data?.currency || 'usd',
+		currency: data?.currency || 'eur',
 		auto_apply: data?.auto_apply ?? true,
 		tax_behavior: data?.tax_behavior || TAX_BEHAVIOR.EXCLUSIVE,
 	});
@@ -61,7 +61,7 @@ const TaxAssociationDialog: FC<TaxAssociationDialogProps> = ({
 		setFormData({
 			tax_rate_code: data?.tax_rate_code || '',
 			priority: data?.priority || 1,
-			currency: data?.currency || 'usd',
+			currency: data?.currency || 'eur',
 			auto_apply: data?.auto_apply ?? true,
 			tax_behavior: data?.tax_behavior || TAX_BEHAVIOR.EXCLUSIVE,
 		});

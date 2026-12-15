@@ -85,7 +85,7 @@ const AccountSummaryWidget = ({ label }: AccountSummaryWidgetProps) => {
 		);
 	}
 
-	const currency = wallet?.currency ?? invoicesData?.items?.[0]?.currency ?? 'USD';
+	const currency = wallet?.currency ?? invoicesData?.items?.[0]?.currency ?? 'EUR';
 	const symbol = getCurrencySymbol(currency);
 
 	// Only finalized, unsettled invoices count as owed — drafts and voided ones do not.

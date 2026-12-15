@@ -14,7 +14,7 @@ export function normalizePricingSchema(schema: PricingSchema): PricingSchema {
 		...plan,
 		prices: (plan.prices ?? []).map((p) => ({
 			...p,
-			currency: p.currency?.toUpperCase() ?? 'USD',
+			currency: p.currency?.toUpperCase() ?? 'EUR',
 			billing_period: p.billing_period ?? 'monthly',
 		})),
 		entitlements: (plan.entitlements ?? [])
@@ -29,7 +29,7 @@ export function normalizePricingSchema(schema: PricingSchema): PricingSchema {
 			}),
 		usage_charges: (plan.usage_charges ?? []).map((c) => ({
 			...c,
-			currency: c.currency?.toUpperCase() ?? 'USD',
+			currency: c.currency?.toUpperCase() ?? 'EUR',
 			billing_model: c.billing_model ?? 'flat_fee',
 		})),
 	}));

@@ -283,7 +283,7 @@ export const getTotalPayableTextWithCoupons = (
 export const getCouponBreakdownText = (
 	coupons: { type: string; amount_off?: string; percentage_off?: string; name?: string }[],
 	originalAmount: number,
-	currency: string = 'USD',
+	currency: string = 'EUR',
 ) => {
 	if (coupons.length === 0) return '';
 

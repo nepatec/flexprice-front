@@ -46,10 +46,10 @@ describe('adaptCreditBalance', () => {
 		expect(adaptCreditBalance({ ...WALLET, wallet_status: WALLET_STATUS.CLOSED } as any).status).toBe('closed');
 	});
 
-	it('defaults currency to USD when neither source provides one', () => {
+	it('defaults currency to EUR when neither source provides one', () => {
 		// eslint-disable-next-line @typescript-eslint/no-explicit-any
 		const result = adaptCreditBalance({ ...WALLET, currency: '' } as any);
-		expect(result.currency).toBe('USD');
+		expect(result.currency).toBe('EUR');
 	});
 });
 

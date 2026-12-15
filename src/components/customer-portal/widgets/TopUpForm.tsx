@@ -179,7 +179,7 @@ const TopUpForm = ({ wallet, onDone, onActionUrl }: TopUpFormProps) => {
 	const parsedCredits = Number(credits);
 	const isValid = credits !== '' && Number.isFinite(parsedCredits) && parsedCredits > 0;
 
-	const currencySymbol = getCurrencySymbol(wallet.currency ?? 'USD');
+	const currencySymbol = getCurrencySymbol(wallet.currency ?? 'EUR');
 	// topup_conversion_rate, not conversion_rate: the backend prices a top-up with
 	// GetCurrencyAmountFromCredits(credits, w.TopupConversionRate), so using the
 	// spend rate here would quote an amount the customer is not actually charged.

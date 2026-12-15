@@ -15,7 +15,7 @@ import {
 	SUBSCRIPTION_STATUS,
 } from '@/models/Subscription';
 
-export const DEFAULT_CURRENCY_CODE = 'USD';
+export const DEFAULT_CURRENCY_CODE = 'EUR';
 
 export enum BILLING_PERIOD {
 	DAILY = 'DAILY',
@@ -43,7 +43,7 @@ const SUPPLEMENTAL_ISO_CURRENCIES: SupplementalIsoCurrency[] = [{ currency: 'CLF
 export const getCurrencyOptions = () => {
 	const codes = getAllISOCodes();
 	const map = new Map();
-	const priorityCurrencies = ['USD', 'INR', 'EUR'];
+	const priorityCurrencies = ['EUR', 'USD', 'INR'];
 
 	// First add priority currencies
 	priorityCurrencies.forEach((currency) => {

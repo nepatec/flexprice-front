@@ -88,7 +88,7 @@ const WalletTab = () => {
 		);
 	}
 
-	const currencySymbol = getCurrencySymbol(walletBalance?.currency ?? activeWallet?.currency ?? 'USD');
+	const currencySymbol = getCurrencySymbol(walletBalance?.currency ?? activeWallet?.currency ?? 'EUR');
 
 	const walletOptions = wallets.map((w) => ({
 		value: w.id,

@@ -461,7 +461,7 @@ const RecurringChargesForm = ({
 								</PopoverTrigger>
 								<PopoverContent className='w-[360px]' align='end' sideOffset={8} onOpenAutoFocus={(e) => e.preventDefault()}>
 									<SubscriptionCalculatorContent
-										currency={localPrice.currency || 'USD'}
+										currency={localPrice.currency || 'EUR'}
 										initialAmount={localPrice.amount ?? ''}
 										initialContractTerms='ANNUAL'
 										planPeriod={(localPrice.billing_period as any) || 'ANNUAL'}

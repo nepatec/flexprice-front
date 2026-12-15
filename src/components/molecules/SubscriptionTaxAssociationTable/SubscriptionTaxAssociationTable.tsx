@@ -26,7 +26,7 @@ const SubscriptionTaxAssociationTable: FC<Props> = ({ data, onChange, disabled }
 		const newTaxOverride: TaxRateOverride = {
 			tax_rate_code: taxAssociationRequest.tax_rate_code,
 			priority: taxAssociationRequest.priority,
-			currency: (taxAssociationRequest.currency || 'usd').toLowerCase(),
+			currency: (taxAssociationRequest.currency || 'eur').toLowerCase(),
 			auto_apply: taxAssociationRequest.auto_apply,
 			tax_behavior: taxAssociationRequest.tax_behavior,
 		};
@@ -111,7 +111,7 @@ const SubscriptionTaxAssociationTable: FC<Props> = ({ data, onChange, disabled }
 					entity_type: TAXRATE_ENTITY_TYPE.SUBSCRIPTION,
 					entity_id: 'temp',
 					priority: selectedTaxOverride?.priority || 1,
-					currency: selectedTaxOverride?.currency || 'usd',
+					currency: selectedTaxOverride?.currency || 'eur',
 					auto_apply: selectedTaxOverride?.auto_apply || true,
 					tax_behavior: selectedTaxOverride?.tax_behavior || TAX_BEHAVIOR.EXCLUSIVE,
 				}}

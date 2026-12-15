@@ -23,7 +23,7 @@ export function adaptCreditBalance(wallet: WalletResponse, realtime?: RealtimeWa
 		status: STATUS_MAP[wallet.wallet_status] ?? 'active',
 		creditBalance: Number(realtime?.real_time_credit_balance ?? wallet.credit_balance ?? 0),
 		balance: Number(realtime?.real_time_balance ?? wallet.balance ?? 0),
-		currency: realtime?.currency || wallet.currency || 'USD',
+		currency: realtime?.currency || wallet.currency || 'EUR',
 	};
 }
 

@@ -18,7 +18,7 @@ const CommitmentTimeBucketsInline: FC<Props> = ({ buckets, currency, minutesEnab
 		return <span className='text-sm text-content-subtle'>—</span>;
 	}
 
-	const currencySymbol = getCurrencySymbol(currency ?? 'usd');
+	const currencySymbol = getCurrencySymbol(currency ?? 'eur');
 
 	if (compact) {
 		return (

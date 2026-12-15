@@ -21,7 +21,7 @@ Convert the user's pricing description into the exact JSON schema. Return ONLY v
 
 ## plans[].prices[]
 One plan per tier. prices[] = flat recurring or one-time subscription fees only (not usage).
-- Free plan or PAYG (no platform fee): prices: [{ amount: 0, currency: "USD", billing_period: "monthly" }]
+- Free plan or PAYG (no platform fee): prices: [{ amount: 0, currency: "EUR", billing_period: "monthly" }]
 - billing_period: "monthly" | "annual" | "one_time"
 
 ## plans[].usage_charges[] — MANDATORY for every metered feature that has a per-unit charge
@@ -31,42 +31,42 @@ MUST have a usage_charge for it.
 
 ### Flat-fee per unit (Vapi, standard API metering, Resend overage):
   billing_model: "flat_fee"
-  amount_per_unit: dollars per 1 unit
-  Example — $0.05 per voice call minute:
-    { feature_key: "voice_minutes", amount_per_unit: 0.05, currency: "USD",
+  amount_per_unit: euros per 1 unit
+  Example — €0.05 per voice call minute:
+    { feature_key: "voice_minutes", amount_per_unit: 0.05, currency: "EUR",
       billing_period: "monthly", billing_model: "flat_fee", package_size: null,
       filter_values: null, display_name: null }
-  Example — $0.005 per SMS message:
-    { feature_key: "sms_messages", amount_per_unit: 0.005, currency: "USD",
+  Example — €0.005 per SMS message:
+    { feature_key: "sms_messages", amount_per_unit: 0.005, currency: "EUR",
       billing_period: "monthly", billing_model: "flat_fee", package_size: null,
       filter_values: null, display_name: null }
 
 ### Package / per-N units (Gemini-style per-million-token pricing):
   billing_model: "package"
   package_size: N (number of units per package)
-  amount_per_unit: dollars per package (human-readable, e.g. 2.00 for $2/1M tokens)
+  amount_per_unit: euros per package (human-readable, e.g. 2.00 for €2/1M tokens)
   filter_values: array of { key, values } for model/variant routing (or null)
-  Example — $2.00 per 1 M input tokens for gemini-3.1-pro standard:
-    { feature_key: "input_tokens", amount_per_unit: 2.00, currency: "USD",
+  Example — €2.00 per 1 M input tokens for gemini-3.1-pro standard:
+    { feature_key: "input_tokens", amount_per_unit: 2.00, currency: "EUR",
       billing_period: "monthly", billing_model: "package", package_size: 1000000,
       filter_values: [{ key: "model", values: ["gemini-3.1-pro"] }, { key: "batch", values: ["false"] }],
       display_name: "Gemini 3.1 Pro Input (Standard)" }
-  Example — $1.00 per 1 M input tokens batch (50% off):
-    { feature_key: "input_tokens", amount_per_unit: 1.00, currency: "USD",
+  Example — €1.00 per 1 M input tokens batch (50% off):
+    { feature_key: "input_tokens", amount_per_unit: 1.00, currency: "EUR",
       billing_period: "monthly", billing_model: "package", package_size: 1000000,
       filter_values: [{ key: "model", values: ["gemini-3.1-pro"] }, { key: "batch", values: ["true"] }],
       display_name: "Gemini 3.1 Pro Input (Batch)" }
 
 ### Credit-based actions (Apollo-style):
   billing_model: "flat_fee"
-  amount_per_unit: CREDIT COST of the action (not dollars — 1 credit, 5 credits, 10 credits)
-  currency: "USD"
+  amount_per_unit: CREDIT COST of the action (not euros — 1 credit, 5 credits, 10 credits)
+  currency: "EUR"
   EVERY plan MUST have a usage_charge for EVERY metered action feature.
   Example — contact search costs 1 credit, phone reveal costs 10 credits:
-    { feature_key: "contact_search", amount_per_unit: 1, currency: "USD",
+    { feature_key: "contact_search", amount_per_unit: 1, currency: "EUR",
       billing_period: "monthly", billing_model: "flat_fee", package_size: null,
       filter_values: null, display_name: null }
-    { feature_key: "phone_reveal", amount_per_unit: 10, currency: "USD",
+    { feature_key: "phone_reveal", amount_per_unit: 10, currency: "EUR",
       billing_period: "monthly", billing_model: "flat_fee", package_size: null,
       filter_values: null, display_name: null }
 
@@ -80,7 +80,7 @@ Do NOT add an entitlement row per feature. Use entitlements: [] unless the plan 
 
 ### Pure usage / PAYG (Vapi, no monthly fee):
   prices: [{ amount: 0 }]
-  usage_charges: one entry per metered feature with its dollar rate per unit.
+  usage_charges: one entry per metered feature with its euro rate per unit.
   entitlements: [] unless you have static limits (e.g. concurrency caps).
 
 ### Hybrid (flat fee + usage overage):
@@ -104,7 +104,7 @@ Do NOT add an entitlement row per feature. Use entitlements: [] unless the plan 
 ## credit_grants[]
 - Recurring plan grants: cadence "recurring", period "monthly", period_count 1.
 - conversion_rate: plan_price / credits (omit or 0 for free tiers).
-- One-time dollar trial credits: cadence "onetime", credits = dollar amount, conversion_rate 1.`;
+- One-time euro trial credits: cadence "onetime", credits = euro amount, conversion_rate 1.`;
 
 // ============================================
 // Structured output schema — forwarded in parse-gemini request body (Gemini API shape)
@@ -267,7 +267,7 @@ export function buildContextualPrompt(userPrompt: string): string {
 			return `${userPrompt}
 
 ## Reference: Similar pricing pattern — use as structural guide, not a copy
-${JSON.stringify(tpl.schema, null, 2)}`;
+${JSON.stringify(tpl.schema, null, 2).replace(/"USD"/g, '"EUR"')}`;
 		}
 	}
 
@@ -278,6 +278,6 @@ ${JSON.stringify(tpl.schema, null, 2)}`;
 - Hybrid flat+overage (Cursor-style): flat monthly price + usage_charges with overage rates; entitlements only for included quantities (hard caps).
 - Credit pool (Apollo-style): flat monthly price + credit_grants + usage_charges at credit costs per action; entitlements: [].
 - Per-model token (Gemini-style): one feature per model×direction, package billing per 1M tokens; entitlements: [].
-- Pure PAYG (Vapi-style): $0 platform price + usage_charges; entitlements only for static limits (e.g. concurrency), else [].
+- Pure PAYG (Vapi-style): €0 platform price + usage_charges; entitlements only for static limits (e.g. concurrency), else [].
 - Infra credit pool (Railway-style): flat monthly + credit_grants + usage_charges in credits/unit; entitlements: [].`;
 }

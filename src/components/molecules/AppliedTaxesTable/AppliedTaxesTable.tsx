@@ -25,7 +25,7 @@ const getTaxTypeLabel = (type: TAX_RATE_TYPE) => {
 	}
 };
 
-const formatTaxValue = (taxRate: TaxRateResponse | undefined, currency: string = 'USD') => {
+const formatTaxValue = (taxRate: TaxRateResponse | undefined, currency: string = 'EUR') => {
 	if (!taxRate) return '--';
 
 	if (taxRate.tax_rate_type === TAX_RATE_TYPE.PERCENTAGE && taxRate.percentage_value !== undefined) {

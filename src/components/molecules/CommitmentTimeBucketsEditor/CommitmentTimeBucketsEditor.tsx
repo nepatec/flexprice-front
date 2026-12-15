@@ -228,7 +228,7 @@ const CommitmentTimeBucketsEditor: FC<Props> = ({
 		[t],
 	);
 
-	const displayCurrency = (currency ?? 'usd').toUpperCase();
+	const displayCurrency = (currency ?? 'eur').toUpperCase();
 	const hourPlaceholder = t('billing:commitmentConfig.timeBuckets.hourPlaceholder');
 	const minutePlaceholder = t('billing:commitmentConfig.timeBuckets.minutePlaceholder');
 	const overagePlaceholder = t('billing:commitmentConfig.overageFactorPlaceholder');

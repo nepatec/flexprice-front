@@ -430,7 +430,7 @@ const CustomerAnalyticsTab = () => {
 										key={item.id}
 										title={t('tabPanels.analytics.metricCpm')}
 										value={parseFloat(item.value) || 0}
-										currency={usageData?.currency ?? 'usd'}
+										currency={usageData?.currency ?? 'eur'}
 									/>
 								))}
 							</div>

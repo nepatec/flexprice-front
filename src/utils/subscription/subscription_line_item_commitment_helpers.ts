@@ -137,7 +137,7 @@ function resolveCommitmentTypeFromBuckets(buckets?: CommitmentTimeBucket[]): Com
 	return firstType ? normalizeCommitmentType(firstType) : CommitmentType.AMOUNT;
 }
 
-export function formatBucketPriceLabel(price?: CommitmentTimeBucket['price'], currencySymbol = '$'): string | null {
+export function formatBucketPriceLabel(price?: CommitmentTimeBucket['price'], currencySymbol = '€'): string | null {
 	if (!price) return null;
 
 	const billingModel = billingModelSelectValueFromPrice(price);
@@ -527,7 +527,7 @@ export function applyWindowCommitmentToLineItem(
 		requireBucketPrice: true,
 		priceContext: {
 			meter_id: partial.meter_id,
-			currency: (partial.currency ?? 'usd').toLowerCase(),
+			currency: (partial.currency ?? 'eur').toLowerCase(),
 			billing_period: partial.billing_period ?? BILLING_PERIOD.MONTHLY,
 			type: partial.type ?? PRICE_TYPE.USAGE,
 			price_unit_type: partial.price_unit_type ?? PRICE_UNIT_TYPE.FIAT,

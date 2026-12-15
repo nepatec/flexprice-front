@@ -11,8 +11,8 @@ import { createNormalizer, type NormalizerIssue } from '@/lib/exportable/validat
 import type { CreditBalanceData, CreditTransaction } from './types';
 
 const nullishToString = z.preprocess((v) => (v == null ? '' : v), z.coerce.string()).catch('');
-// Required-with-default variant: null/undefined fall back to 'USD' instead of the empty string.
-const nullishToCurrency = z.preprocess((v) => (v == null || v === '' ? 'USD' : v), z.coerce.string()).catch('USD');
+// Required-with-default variant: null/undefined fall back to 'EUR' instead of the empty string.
+const nullishToCurrency = z.preprocess((v) => (v == null || v === '' ? 'EUR' : v), z.coerce.string()).catch('EUR');
 
 // NOTE: unlike `src/usage/schema.ts`, `CreditBalanceData` has no array normalizer —
 // `normalizeOne` (see `createNormalizer` in `@/lib/exportable/validation`) takes no `onIssue`

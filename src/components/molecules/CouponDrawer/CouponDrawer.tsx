@@ -34,7 +34,7 @@ const CouponDrawer: FC<Props> = ({ data, open, onOpenChange, trigger, refetchQue
 			coupon_code: '',
 			type: COUPON_TYPE.FIXED,
 			cadence: COUPON_CADENCE.ONCE,
-			currency: 'usd',
+			currency: 'eur',
 		},
 	);
 	const [errors, setErrors] = useState<Partial<Record<keyof CreateCouponRequest, string>>>({});
@@ -67,7 +67,7 @@ const CouponDrawer: FC<Props> = ({ data, open, onOpenChange, trigger, refetchQue
 				coupon_code: '',
 				type: COUPON_TYPE.FIXED,
 				cadence: COUPON_CADENCE.ONCE,
-				currency: 'usd',
+				currency: 'eur',
 			});
 		}
 	}, [data]);

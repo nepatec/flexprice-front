@@ -250,7 +250,7 @@ const AddCreditNotePage = () => {
 		);
 	}
 
-	const invoiceCurrency = invoice?.currency ?? 'USD';
+	const invoiceCurrency = invoice?.currency ?? 'EUR';
 
 	return (
 		<Page>

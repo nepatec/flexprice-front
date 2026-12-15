@@ -68,7 +68,7 @@ function getEmptyPrice(
 	type: PRICE_TYPE = PRICE_TYPE.FIXED,
 ): Partial<InternalPrice> {
 	const base = {
-		currency: defaultCurrency ?? 'USD',
+		currency: defaultCurrency ?? 'EUR',
 		billing_period: defaultBillingPeriod ?? BILLING_PERIOD.MONTHLY,
 		billing_period_count: 1,
 		invoice_cadence: INVOICE_CADENCE.ARREAR,
@@ -183,7 +183,7 @@ const AddSubscriptionChargeDialog: React.FC<AddSubscriptionChargeDialogProps> = 
 				}
 				finalRequest = sanitizeSubscriptionLineItemForApi(
 					finalRequest,
-					(partial.currency ?? defaultCurrency ?? 'usd').toLowerCase(),
+					(partial.currency ?? defaultCurrency ?? 'eur').toLowerCase(),
 					partial.bucket_size ?? meter?.aggregation?.bucket_size,
 				);
 				// Carry the meter bucket on the pending item so the added-charges table can

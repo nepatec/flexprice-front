@@ -43,7 +43,7 @@ export interface SubscriptionCalculatorContentProps {
  * e.g. Billing period = Annual, Contract term = Monthly → price = amount / 12.
  */
 export const SubscriptionCalculatorContent: React.FC<SubscriptionCalculatorContentProps> = ({
-	currency = 'USD',
+	currency = 'EUR',
 	initialAmount = '',
 	initialContractTerms = 'ANNUAL',
 	className,
@@ -139,7 +139,7 @@ export const SubscriptionCalculatorContent: React.FC<SubscriptionCalculatorConte
 /**
  * Calculator: Contract amount (in plan period) → display value in selected contract term.
  */
-const SubscriptionCalculator: React.FC<SubscriptionCalculatorProps> = ({ currency = 'USD', initialAnnualAmount = '', className }) => (
+const SubscriptionCalculator: React.FC<SubscriptionCalculatorProps> = ({ currency = 'EUR', initialAnnualAmount = '', className }) => (
 	<Card variant='bordered' className={className}>
 		<div className='pt-1'>
 			<SubscriptionCalculatorContent

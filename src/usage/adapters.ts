@@ -30,7 +30,7 @@ export function adaptMetricCards(
 	config: MetricCardsConfig,
 ): MetricCardItem[] {
 	const items: MetricCardItem[] = [];
-	const currency = costData?.currency ?? 'USD';
+	const currency = costData?.currency ?? 'EUR';
 
 	if (config.show_revenue_metric && costData) {
 		items.push({ id: 'revenue', titleKey: 'revenue', value: parseFloat(costData.total_revenue), currency });

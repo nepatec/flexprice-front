@@ -54,7 +54,7 @@ const SubscriptionLineItemQuantityModifyDialog: FC<SubscriptionLineItemQuantityM
 	/** Undefined when the price can't be edited (non flat-fee or custom price unit) — only quantity is offered then. */
 	const currentAmount = getEditableLineItemAmount(lineItem);
 	const currentQuantity = lineItem.quantity != null ? String(lineItem.quantity) : '';
-	const currency = lineItem.currency || 'USD';
+	const currency = lineItem.currency || 'EUR';
 
 	useEffect(() => {
 		if (!isOpen) return;

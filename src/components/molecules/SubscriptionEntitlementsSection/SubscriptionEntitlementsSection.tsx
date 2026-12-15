@@ -56,7 +56,7 @@ interface SubscriptionEntitlementsSectionProps {
 
 const SubscriptionEntitlementsSection: FC<SubscriptionEntitlementsSectionProps> = ({
 	subscriptionId,
-	currency = 'usd',
+	currency = 'eur',
 	readOnly = false,
 }) => {
 	const { t: tc } = useTranslation('common');

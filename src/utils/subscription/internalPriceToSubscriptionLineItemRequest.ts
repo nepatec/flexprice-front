@@ -208,7 +208,7 @@ export function subscriptionLineItemToInternalPrice(
 			tiers: subscriptionPrice.tiers as InternalPrice['tiers'],
 			transform_quantity: subscriptionPrice.transform_quantity ?? undefined,
 			bucket_size: subscriptionPrice.bucket_size,
-			currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'USD',
+			currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'EUR',
 		};
 		const priceWithMeter = subscriptionPrice as SubscriptionPriceCreateRequest & { meter?: unknown };
 		if (priceWithMeter.meter) {
@@ -245,7 +245,7 @@ export function subscriptionLineItemToInternalPrice(
 			...packageAndTieredFields,
 			price_unit_config: subscriptionPrice.price_unit_config,
 			amount: subscriptionPrice.price_unit_config.amount ?? subscriptionPrice.amount,
-			currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'USD',
+			currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'EUR',
 		};
 	}
 
@@ -254,6 +254,6 @@ export function subscriptionLineItemToInternalPrice(
 		...trialFields,
 		...packageAndTieredFields,
 		amount: subscriptionPrice.amount,
-		currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'USD',
+		currency: (subscriptionPrice as { currency?: string }).currency ?? defaults?.currency ?? 'EUR',
 	};
 }

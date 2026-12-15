@@ -56,7 +56,7 @@ const SubscriptionChargeCommitmentSection: FC<Props> = ({
 	const showBuckets = showWindow && value.windowCommitment && supportsCommitmentTimeBuckets(priceLike);
 	const hasWindowCommitmentData = value.windowCommitment || value.timeBuckets.length > 0;
 	const showMeterNotSupported = !showWindow && hasWindowCommitmentData;
-	const currencySymbol = getCurrencySymbol(currency ?? 'usd');
+	const currencySymbol = getCurrencySymbol(currency ?? 'eur');
 	const resolvedBucketDefaults = bucketDefaults ?? (sourcePrice ? bucketDefaultsFromPrice(sourcePrice) : undefined);
 
 	const commitmentDurationOptions = useMemo(
@@ -85,7 +85,7 @@ const SubscriptionChargeCommitmentSection: FC<Props> = ({
 					{value.commitmentType === CommitmentType.AMOUNT ? (
 						<>
 							<label className='text-sm font-medium text-content-secondary'>
-								{t('commitmentConfig.commitmentAmount', { currency: (currency ?? 'usd').toUpperCase() })}
+								{t('commitmentConfig.commitmentAmount', { currency: (currency ?? 'eur').toUpperCase() })}
 							</label>
 							<Input
 								type='formatted-number'

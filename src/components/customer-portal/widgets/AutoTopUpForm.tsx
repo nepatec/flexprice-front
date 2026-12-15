@@ -83,7 +83,7 @@ const AutoTopUpForm = ({ wallet, hasChargeableMethod, onAddPaymentMethod, onDone
 	// switch still reads as on. Blocking Save is the honest response.
 	const hasValidCooloff = !cooldownEnabled || Number(cooldownValue) > 0;
 	const isValid = (!enabled || (Number(threshold) > 0 && Number(amount) > 0 && hasChargeableMethod)) && hasValidCooloff;
-	const currencySymbol = getCurrencySymbol(wallet.currency ?? 'USD');
+	const currencySymbol = getCurrencySymbol(wallet.currency ?? 'EUR');
 
 	return (
 		<div className='flex flex-col gap-5'>
