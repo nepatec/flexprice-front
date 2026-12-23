@@ -184,7 +184,7 @@ const FlexpriceTable: FC<FlexpriceTableProps<any>> = ({
 		const target = e.target as HTMLElement;
 
 		// Don't trigger row click if the click was on or within an interactive element
-		if (isInteractiveElement(target)) {
+		if (!e.currentTarget.contains(target) || isInteractiveElement(target)) {
 			return;
 		}
 
@@ -199,7 +199,7 @@ const FlexpriceTable: FC<FlexpriceTableProps<any>> = ({
 		const target = e.target as HTMLElement;
 
 		// Don't trigger cell click if the click was on or within an interactive element
-		if (isInteractiveElement(target)) {
+		if (!e.currentTarget.contains(target) || isInteractiveElement(target)) {
 			return;
 		}
 
