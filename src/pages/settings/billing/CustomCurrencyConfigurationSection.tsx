@@ -246,6 +246,7 @@ const CustomCurrencyConfigurationSection = () => {
 											<Input
 												key={fiat}
 												label={t('billing.customCurrencyConfiguration.fields.rate', { fiat: fiat.toUpperCase() })}
+												variant='number'
 												value={row.factors[fiat] ?? ''}
 												onChange={(value) => updateFactor(row.id, fiat, value)}
 												placeholder={t('billing.customCurrencyConfiguration.fields.ratePlaceholder')}

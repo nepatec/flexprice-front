@@ -5,6 +5,7 @@ import { getCurrencySymbol } from './helper_functions';
 import { formatAmount } from '@/components/atoms/Input/Input';
 import { ExtendedPriceOverride } from './price_override_helpers';
 import { PERCENTAGE_BILLING_MODEL, PercentageBillingModel, decimalAmountToPercentage, isPercentagePrice } from './percentage_price_helpers';
+import { localNum } from '@/utils/common/format_number';
 
 /**
  * Normalized price structure - single source of truth for price display
@@ -175,7 +176,7 @@ export const formatPercentageAmount = (amount: string): string =>
 
 const formatCurrencyAmount = (normalized: NormalizedPriceDisplay): string => {
 	const { amount, symbol, displayAmount } = normalized;
-	return displayAmount || `${symbol}${formatAmount(capDisplayDecimals(amount))}`;
+	return (displayAmount && localNum(displayAmount)) || `${symbol}${formatAmount(capDisplayDecimals(amount))}`;
 };
 
 export const formatPriceDisplay = (normalized: NormalizedPriceDisplay): string => {
@@ -260,7 +261,7 @@ export const getPriceTableCharge = (price: Price & { pricing_unit?: PriceUnit },
 			const firstTier = displayTiers?.[0];
 			return `Starts at ${normalizedPrice ? displaySymbol : displaySymbol}${formatAmount(firstTier?.unit_amount?.toString() || '0')} / unit`;
 		} else {
-			return price.display_amount || `${displaySymbol}${formatAmount(displayAmount)}`;
+			return (price.display_amount && localNum(price.display_amount)) || `${displaySymbol}${formatAmount(displayAmount)}`;
 		}
 	}
 };

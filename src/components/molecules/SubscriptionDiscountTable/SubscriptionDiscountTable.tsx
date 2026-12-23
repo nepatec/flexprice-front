@@ -10,6 +10,7 @@ import { useQuery } from '@tanstack/react-query';
 import CouponApi from '@/api/CouponApi';
 import filterValidCoupons from '@/utils/helpers/coupons';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	coupon: Coupon | null;
@@ -128,7 +129,9 @@ const SubscriptionDiscountTable: FC<Props> = ({
 						);
 					} else if (row?.type === 'percentage') {
 						return (
-							<div className='text-success font-medium'>{t('subscriptions.discountPercentOff', { percent: row.percentage_off ?? 0 })}</div>
+							<div className='text-success font-medium'>
+								{t('subscriptions.discountPercentOff', { percent: localNum(row.percentage_off ?? 0) })}
+							</div>
 						);
 					}
 					return t('common:labels.na');

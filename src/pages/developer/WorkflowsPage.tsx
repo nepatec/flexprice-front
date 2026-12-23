@@ -22,6 +22,7 @@ import { WORKFLOW_TYPE_DISPLAY_NAMES } from '@/constants/workflow';
 import type { WorkflowExecutionDTO } from '@/types/dto';
 import { useTranslation } from 'react-i18next';
 import type { TFunction } from 'i18next';
+import { localNum } from '@/utils/common/format_number';
 
 /** Maps API workflow status values to `developers.workflows.filters.*` key suffixes */
 const WORKFLOW_STATUS_TO_FILTER_KEY: Record<string, string> = {
@@ -43,9 +44,9 @@ function formatWorkflowDuration(ms: number | null | undefined, t: TFunction<'dev
 	const dash = t('labels.missingValue');
 	if (ms == null || typeof ms !== 'number' || !Number.isFinite(ms)) return dash;
 	if (ms < 1000) return `${Math.round(ms)}${t('workflows.durationUnits.ms')}`;
-	if (ms < 60_000) return `${(ms / 1000).toFixed(1)}${t('workflows.durationUnits.s')}`;
-	if (ms < 3_600_000) return `${(ms / 60_000).toFixed(1)}${t('workflows.durationUnits.min')}`;
-	return `${(ms / 3_600_000).toFixed(1)}${t('workflows.durationUnits.hr')}`;
+	if (ms < 60_000) return `${localNum((ms / 1000).toFixed(1))}${t('workflows.durationUnits.s')}`;
+	if (ms < 3_600_000) return `${localNum((ms / 60_000).toFixed(1))}${t('workflows.durationUnits.min')}`;
+	return `${localNum((ms / 3_600_000).toFixed(1))}${t('workflows.durationUnits.hr')}`;
 }
 
 const initialFilters: FilterCondition[] = [];

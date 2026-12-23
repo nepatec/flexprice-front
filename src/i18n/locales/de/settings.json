@@ -1,0 +1,1955 @@
+{
+	"page": {
+		"settings": "Einstellungen",
+		"billing": "Abrechnung"
+	},
+	"info": {
+		"ariaLabel": "Mehr Informationen zu {{field}}"
+	},
+	"docs": {
+		"docsLink": "Doku",
+		"openDocsTitle": "Doku zu {{name}} öffnen"
+	},
+	"superAdmin": {
+		"writeDeniedTooltip": "Nur ein Super Admin kann diese Einstellung ändern. Zugriff beim Mandanten-Admin anfragen."
+	},
+	"members": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Einladen von Mitgliedern. Zugriff beim Mandanten-Admin anfragen.",
+		"roleAdmin": "Admin",
+		"roleMember": "Mitglied",
+		"errors": {
+			"userLimitReached": "Benutzerlimit dieser Organisation erreicht.",
+			"userAlreadyExists": "Es gibt bereits einen Benutzer mit dieser E-Mail!",
+			"failedToAddUser": "Hinzufügen des Benutzers fehlgeschlagen",
+			"failedToLoadUsers": "Laden der Benutzer fehlgeschlagen",
+			"enterEmail": "E-Mail-Adresse eingeben",
+			"emailInvalid": "Gültige E-Mail-Adresse eingeben",
+			"copyFailed": "Kopieren in die Zwischenablage fehlgeschlagen",
+			"credentialsCopied": "Zugangsdaten in die Zwischenablage kopiert.",
+			"credentialsDownloaded": "Zugangsdaten heruntergeladen.",
+			"loadError": "Laden der Benutzer fehlgeschlagen. Erneut versuchen.",
+			"passwordLinkFailed": "Erstellen des Links fehlgeschlagen. Erneut versuchen."
+		},
+		"columns": {
+			"email": "E-Mail",
+			"role": "Rolle",
+			"joined": "Beigetreten"
+		},
+		"cardTitle": "Benutzer",
+		"usersCount_one": "{{count}} Benutzer",
+		"usersCount_other": "{{count}} Benutzer",
+		"actions": {
+			"add": "Hinzufügen",
+			"invite": "Einladen",
+			"remove": "Entfernen",
+			"editRoles": "Rollen bearbeiten",
+			"resetPassword": "Passwort zurücksetzen"
+		},
+		"editRoles": {
+			"title": "Rollen bearbeiten",
+			"description": "Zugriff dieses Benutzers verwalten.",
+			"submit": "Rollen speichern",
+			"success": "Rollen für {{email}} geändert.",
+			"failedGeneric": "Ändern der Rollen fehlgeschlagen.",
+			"activeKeysBody_one": "Dieser Benutzer hat {{count}} aktiven API-Key, der vor einer Rollenänderung deaktiviert werden muss:",
+			"activeKeysBody_other": "Dieser Benutzer hat {{count}} aktive API-Keys, die vor einer Rollenänderung deaktiviert werden müssen:",
+			"typeUser": "Benutzer",
+			"typeServiceAccount": "Service-Account",
+			"noRoles": "Keine Rollen",
+			"userFetchFailed": "Aktualisieren der Benutzerdaten fehlgeschlagen — letzter bekannter Stand wird angezeigt."
+		},
+		"filters": {
+			"title": "Benutzer filtern",
+			"role": "Rolle",
+			"status": "Status",
+			"all": "Alle",
+			"joined": "Beigetreten",
+			"pending": "Ausstehend"
+		},
+		"joinedPending": "Ausstehend",
+		"addMember": {
+			"title": "Mitglied hinzufügen",
+			"description": "Neues Mitglied per E-Mail einladen.",
+			"emailLabel": "E-Mail",
+			"emailPlaceholder": "user@example.com",
+			"addUser": "Benutzer hinzufügen",
+			"rolesLabel": "Rollen",
+			"rolesHint": "Mindestens eine Rolle für dieses Mitglied wählen. Super Admin gewährt vollen Zugriff und hebt die übrige Auswahl auf.",
+			"rolesLoading": "Rollen werden geladen...",
+			"rolesUnavailable": "Laden der verfügbaren Rollen fehlgeschlagen.",
+			"rolesRetry": "Erneut versuchen",
+			"rolesRequired": "Mindestens eine Rolle wählen"
+		},
+		"addUser": {
+			"title": "Benutzer hinzufügen",
+			"description": "Neuen Benutzer hinzufügen und Zugangsdaten erzeugen.",
+			"nameLabel": "Name",
+			"namePlaceholder": "Erika Mustermann",
+			"emailLabel": "E-Mail",
+			"emailPlaceholder": "user@example.com",
+			"submit": "Benutzer hinzufügen"
+		},
+		"invite": {
+			"title": "Benutzer einladen",
+			"description": "Benutzer per E-Mail einladen und Zugangsdaten zum Weitergeben erzeugen.",
+			"nameLabel": "Name",
+			"namePlaceholder": "Erika Mustermann",
+			"submit": "Benutzer einladen"
+		},
+		"passwordLink": {
+			"inviteTitle": "Einladungslink",
+			"resetTitle": "Link für neues Passwort",
+			"description": "Diesen Link an {{email}} senden. Er funktioniert einmal und läuft am {{expiry}} ab.",
+			"copy": "Link kopieren",
+			"copied": "Link kopiert",
+			"note": "Dieser Link wird nicht erneut angezeigt. Bei Verlust im Menü des Mitglieds einen neuen erstellen."
+		},
+		"credentials": {
+			"title": "Zugangsdaten",
+			"description": "Zur Anmeldung an den neuen Benutzer weitergeben.",
+			"emailCopied": "E-Mail kopiert",
+			"copyEmail": "E-Mail kopieren",
+			"password": "Passwort",
+			"hidePassword": "Passwort verbergen",
+			"showPassword": "Passwort anzeigen",
+			"copyPassword": "Passwort kopieren",
+			"downloadCsv": "CSV herunterladen",
+			"copyAll": "Alles kopieren",
+			"passwordResetNote": "Dieses Passwort kann später zurückgesetzt werden.",
+			"signInMethodsNote": "Anmeldung mit E-Mail/Passwort oder Google möglich.",
+			"csvHeader": "email,password",
+			"copyBlockEmailLine": "E-Mail: {{email}}",
+			"copyBlockPasswordLine": "Passwort: {{password}}"
+		},
+		"tabs": {
+			"team": "Team"
+		},
+		"unitUsers_one": "Benutzer",
+		"unitUsers_other": "Benutzer"
+	},
+	"organization": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Bearbeiten der Organisation. Zugriff beim Mandanten-Admin anfragen.",
+		"title": "Organisation",
+		"workspaceOwner": "Workspace-Inhaber",
+		"editOrganization": "Organisation bearbeiten"
+	},
+	"billing": {
+		"tabs": {
+			"billing": "Abrechnung"
+		},
+		"actions": {
+			"resetToDefaults": "Auf Standard zurücksetzen"
+		},
+		"invoiceConfiguration": {
+			"actions": {
+				"docs": "Doku",
+				"docsTitle": "Doku zur Rechnungskonfiguration öffnen"
+			},
+			"title": "Rechnungskonfiguration",
+			"previewLabel": "Vorschau",
+			"nextInvoiceNumber": "Nächste Rechnungsnummer",
+			"infoAria": "Mehr Informationen zu {{field}}",
+			"saveSuccess": "Rechnungskonfiguration gespeichert",
+			"saveError": "Speichern der Rechnungskonfiguration fehlgeschlagen",
+			"resetSuccess": "Rechnungskonfiguration auf Standard zurückgesetzt",
+			"resetError": "Zurücksetzen der Rechnungskonfiguration fehlgeschlagen",
+			"validation": {
+				"prefixRequired": "Präfix erforderlich",
+				"timezoneRequired": "Zeitzone erforderlich",
+				"invalidSequenceDigits": "Stellenanzahl muss eine ganze Zahl sein",
+				"sequenceDigitsMin": "Stellenanzahl muss mindestens 1 sein",
+				"sequenceDigitsMax": "Stellenanzahl darf höchstens 10 sein"
+			},
+			"fields": {
+				"prefix": "Präfix",
+				"separator": "Trennzeichen",
+				"dateFormat": "Datumsformat",
+				"timezone": "Zeitzone",
+				"startSequence": "Startnummer",
+				"sequenceDigits": "Stellenanzahl",
+				"paymentDueDays": "Zahlungsziel (Tage ab Ausstellung)",
+				"finalizationDelay": "Finalisierungsverzögerung"
+			},
+			"hints": {
+				"prefix": "Nicht leer. Z. B. INV, ACME, FP",
+				"separator": "Zeichen zwischen Präfix, Datum und laufender Nummer. Leer lassen für kein Trennzeichen.",
+				"timezone": "IANA-Zeitzonenname empfohlen (z. B. Asia/Kolkata)",
+				"dateFormat": "YYYYMM, YYYY, YYYYMMDD, YYMMDD oder YY. Wird für den Datumsteil der Rechnungsnummer verwendet.",
+				"startSequence": "Ganze Zahl ≥ 0. Startwert der laufenden Nummer.",
+				"sequenceDigits": "1–10 Stellen, mit Nullen aufgefüllt. Z. B. 5 → 00001",
+				"paymentDueDays": "Ganze Zahl ≥ 0. Tage ab Rechnungserstellung bis zur Fälligkeit. Standard: 1.",
+				"finalizationDelay": "Wartezeit, bis ein berechneter Rechnungsentwurf automatisch finalisiert wird. 0 finalisiert sofort. Standard: 2 Stunden."
+			},
+			"delayUnits": {
+				"seconds": "Sekunden",
+				"minutes": "Minuten",
+				"hours": "Stunden",
+				"days": "Tage"
+			},
+			"dateFormats": {
+				"YYYYMM": "YYYYMM — 202506",
+				"YYYY": "YYYY — 2025",
+				"YYYYMMDD": "YYYYMMDD — 20250629",
+				"YYMMDD": "YYMMDD — 250629",
+				"YY": "YY — 25"
+			}
+		},
+		"subscriptionConfiguration": {
+			"actions": {
+				"docs": "Doku",
+				"docsTitle": "Doku zur Abo-Konfiguration öffnen"
+			},
+			"title": "Abo-Konfiguration",
+			"previewLabel": "Konfigurationsvorschau",
+			"saveSuccess": "Abo-Konfiguration gespeichert",
+			"saveError": "Speichern der Abo-Konfiguration fehlgeschlagen",
+			"preview": {
+				"triggerColumn": "Auslöser",
+				"gracePeriodColumn": "Karenzzeit",
+				"actionColumn": "Aktion",
+				"triggerValue": "Rechnung nach Fälligkeit unbezahlt",
+				"gracePeriodValue": "{{count}} Tage",
+				"actionEnabled": "Abo kündigen",
+				"actionDisabled": "Nicht aktiviert"
+			},
+			"fields": {
+				"autoCancellation": "Automatische Kündigung aktivieren",
+				"gracePeriodDays": "Karenzzeit",
+				"gracePeriodSuffix": "Tage nach Fälligkeit"
+			},
+			"hints": {
+				"autoCancellation": "Überfällige Abos automatisch kündigen",
+				"disabledState": "Wenn aktiviert, werden Abos nach der Karenzzeit automatisch gekündigt.",
+				"gracePeriodDays": "Mindestens 1 Tag. Standard: 3."
+			},
+			"infoCallout": {
+				"title": "Was beim Auslösen passiert",
+				"description1": "Das Abo wird sofort gekündigt - nicht erst zum Periodenende",
+				"description2": "Ein subscription.cancelled-Webhook wird gesendet, damit nachgelagerte Systeme synchron bleiben",
+				"description3": "Künftige Credit-Zuteilungen entfallen, für den Teilzeitraum wird eine Schlussrechnung erstellt"
+			}
+		},
+		"taxConfiguration": {
+			"title": "Steuerkonfiguration",
+			"description": "Steuern auf Rechnungen und Gutschriften von einer externen Steuer-Engine statt mit den Flexprice-Steuersätzen berechnen lassen.",
+			"fields": {
+				"enabled": "Externe Steuer-Engine verwenden",
+				"provider": "Steuer-Engine"
+			},
+			"hints": {
+				"enabled": "Wenn deaktiviert, berechnet Flexprice die Steuer anhand der konfigurierten Steuersätze.",
+				"provider": "Engine für die Steuerberechnung. Als externe Engine wird derzeit nur Stripe unterstützt."
+			},
+			"providers": {
+				"flexprice": "Flexprice (nativ)",
+				"stripe": "Stripe Tax"
+			},
+			"warnings": {
+				"overridesNativeRates": "Solange eine externe Engine aktiv ist, gelten die Flexprice-Steuersätze nicht mehr; neue Steuerzuordnungen und Anpassungen werden abgelehnt. Gutschriften behalten die Steuerbehandlung der zugehörigen Rechnung.",
+				"missingConnection": "Keine Stripe-Verbindung in dieser Umgebung gefunden. Ohne sie schlägt die Steuerberechnung fehl — es wird nicht auf die Flexprice-Steuersätze zurückgegriffen. Vor dem Aktivieren die Verbindung hinzufügen.",
+				"nativeSelected": "Flexprice ist die native Engine, diese Auswahl ändert daher nichts. Stattdessen die Option deaktivieren oder eine externe Engine wählen."
+			},
+			"actions": {
+				"docs": "Doku",
+				"docsTitle": "Doku zur Steuerkonfiguration öffnen",
+				"superAdminOnly": "Nur ein Super Admin kann diese Einstellung ändern."
+			},
+			"saveSuccess": "Steuerkonfiguration gespeichert.",
+			"saveError": "Speichern der Steuerkonfiguration fehlgeschlagen."
+		},
+		"customCurrencyConfiguration": {
+			"title": "Konfiguration eigener Währungen",
+			"saveSuccess": "Konfiguration eigener Währungen gespeichert",
+			"saveError": "Speichern der Konfiguration eigener Währungen fehlgeschlagen",
+			"fields": {
+				"settlementCurrency": "Abrechnungswährung",
+				"settlementPlaceholder": "Währung wählen",
+				"conversionCurrencies": "Umrechnungswährungen",
+				"defaultBadge": "Standard",
+				"code": "Code",
+				"name": "Name",
+				"symbol": "Symbol",
+				"rate": "Kurs zu {{fiat}}",
+				"codePlaceholder": "crd",
+				"namePlaceholder": "Credits",
+				"symbolPlaceholder": "CR",
+				"ratePlaceholder": "0,00"
+			},
+			"hints": {
+				"settlementCurrency": "Rechnungen werden in dieser Währung ausgestellt und bezahlt. Beträge in eigener Währung werden in sie umgerechnet.",
+				"conversionCurrencies": "Jede eigene Währung braucht einen Kurs zu jeder dieser Währungen. Anzugeben ist der Wert einer Einheit der eigenen Währung, nicht umgekehrt.",
+				"conversionFormula": "1 CRD = 0,10 USD, der Kurs ist also 0,10",
+				"code": "Wird überall verwendet, wo eine Währung für Preis, Abo oder Wallet festgelegt wird. Später nicht änderbar."
+			},
+			"actions": {
+				"addCurrency": "Währung hinzufügen",
+				"addConversionCurrency": "Währung hinzufügen",
+				"docs": "Doku",
+				"docsTitle": "Doku zu eigenen Währungen öffnen",
+				"removeCurrency": "{{currency}} entfernen",
+				"removeConversionCurrency": "{{currency}} entfernen"
+			},
+			"errors": {
+				"loadFailed": "Laden der aktuellen Konfiguration fehlgeschlagen. Vor Änderungen neu laden.",
+				"defaultFiatRequired": "Abrechnungswährung wählen.",
+				"codeLength": "Währungscodes müssen 3 Zeichen lang sein.",
+				"codeDuplicate": "Jeder Währungscode darf nur einmal vorkommen.",
+				"codeMatchesFiat": "Ein Währungscode darf keiner Umrechnungswährung entsprechen.",
+				"nameRequired": "Jede Währung braucht einen Namen.",
+				"symbolRequired": "Jede Währung braucht ein Symbol.",
+				"factorInvalid": "Jeder Kurs muss größer als 0 sein."
+			}
+		},
+		"forexRates": {
+			"modal": {
+				"titleAdd": "Wechselkurs hinzufügen",
+				"titleEdit": "Wechselkurs bearbeiten",
+				"from": "Von Währung",
+				"to": "In Währung",
+				"pair": "Währungspaar",
+				"selectCurrency": "Währung wählen",
+				"rate": "Kurs",
+				"ratePlaceholder": "83,00",
+				"start": "Gültig ab",
+				"end": "Gültig bis",
+				"startPlaceholder": "Immer",
+				"endPlaceholder": "Kein Ende",
+				"clear": "Leeren",
+				"windowHint": "Ohne Beginn gilt der Kurs seit jeher, ohne Ende unbefristet. Maßgeblich ist der Zeitpunkt, zu dem eine Rechnung finalisiert oder ein Checkout erstellt wird.",
+				"editWindowHint": "Gespeicherte Daten sind änderbar, aber nicht löschbar. Um ein Datum zu entfernen, diese Anpassung löschen und eine neue hinzufügen.",
+				"cancel": "Abbrechen",
+				"save": "Speichern",
+				"errors": {
+					"pairRequired": "Beide Währungen wählen.",
+					"pairSame": "Ausgangs- und Zielwährung müssen verschieden sein.",
+					"rateRequired": "Kurs eingeben.",
+					"ratePositive": "Kurs muss eine Zahl größer als 0 sein.",
+					"windowOrder": "„Gültig ab“ muss vor „Gültig bis“ liegen.",
+					"windowOverlap": "Überschneidet sich mit einer anderen Anpassung in dieser Liste."
+				}
+			},
+			"title": "Globale Wechselkurse",
+			"description": "Standard-Wechselkurse für Kunden, deren Abrechnungswährung von der des Plans abweicht.",
+			"addRate": "Kurs hinzufügen",
+			"empty": "Noch keine Wechselkurse",
+			"loadError": "Laden der Wechselkurse fehlgeschlagen.",
+			"paginationUnit": "Kurse",
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Wechselkursen. Zugriff beim Mandanten-Admin anfragen.",
+			"columns": {
+				"rate": "Kurs",
+				"updated": "Zuletzt geändert"
+			},
+			"toast": {
+				"created": "Wechselkurs hinzugefügt",
+				"updated": "Wechselkurs geändert"
+			}
+		}
+	},
+	"customerPortal": {
+		"tabs": {
+			"customerPortal": "Kundenportal"
+		},
+		"portal": {
+			"title": "Portal",
+			"description": "Festlegen, welche Bereiche und Tabs Kunden im Self-Service-Portal sehen.",
+			"showInvoices": "Rechnungen anzeigen",
+			"showInvoicesDescription": "Kunden können ihre Rechnungen ansehen und herunterladen",
+			"showWalletBalance": "Wallet-Saldo anzeigen",
+			"showWalletBalanceDescription": "Kunden sehen ihren Credit-Saldo und Transaktionsverlauf",
+			"showUsage": "Verbrauch anzeigen",
+			"showUsageDescription": "Kunden sehen die Verbrauchsdaten ihres Abos",
+			"showSubscriptions": "Abos anzeigen",
+			"showSubscriptionsDescription": "Kunden sehen die Details ihres aktiven Abos",
+			"saveSuccess": "Portaleinstellungen gespeichert",
+			"saveError": "Speichern der Portaleinstellungen fehlgeschlagen",
+			"showPaymentMethods": "Zahlungsarten anzeigen",
+			"showPaymentMethodsDescription": "Kunden können im Portal gespeicherte Karten ansehen und neue hinzufügen",
+			"showUsageProperties": "Verbrauch nach Eigenschaften gruppieren und filtern",
+			"showUsagePropertiesDescription": "Kunden können den Verbrauch nach Event-Eigenschaften wie Region oder Modell gruppieren und filtern",
+			"allowedKeys": "Nur diese Eigenschaften anzeigen",
+			"allowedKeysDescription": "Leer lassen, um alle Eigenschaften anzuzeigen.",
+			"hiddenKeys": "Diese Eigenschaften immer ausblenden",
+			"hiddenKeysDescription": "Eigenschaften mit Mengenwerten sind standardmäßig ausgeblendet",
+			"addKey": "Eigenschaft hinzufügen",
+			"searchKeys": "Eigenschaft suchen oder eingeben",
+			"addTypedKey": "„{{key}}“ hinzufügen",
+			"removeKey": "{{key}} entfernen",
+			"loadingKeys": "Eigenschaften werden geladen…",
+			"noKeysFound": "Keine Eigenschaften in den letzten 7 Tagen gefunden",
+			"invalidKeys": "Eigenschaften dürfen nur Buchstaben, Ziffern, _ und . enthalten"
+		}
+	},
+	"customerOnboarding": {
+		"tabs": {
+			"customerOnboarding": "Kunden-Onboarding"
+		},
+		"workflow": {
+			"title": "Kunden-Onboarding",
+			"description": "Aktionen konfigurieren, die nach dem Anlegen eines Kunden automatisch laufen. Ohne Aktionen wird das Onboarding übersprungen.",
+			"summaryLabel": "Workflow-Status",
+			"noActionsConfigured": "Keine Onboarding-Aktionen konfiguriert.",
+			"actionConfigured": "{{count}} Onboarding-Aktion konfiguriert",
+			"actionsConfigured": "{{count}} Onboarding-Aktionen konfiguriert",
+			"advancedActionsPreserved": "Diese Konfiguration enthält erweiterte Aktionen, die hier nicht bearbeitbar sind. Sie bleiben beim Speichern erhalten.",
+			"selectedPlanUnavailable": "Dieser Plan ist im Workflow gespeichert, fehlt aber in der aktuellen Liste veröffentlichter Pläne.",
+			"saveSuccess": "Einstellungen zum Kunden-Onboarding gespeichert",
+			"saveError": "Speichern des Kunden-Onboardings fehlgeschlagen",
+			"resetSuccess": "Kunden-Onboarding auf Standard zurückgesetzt",
+			"resetError": "Zurücksetzen des Kunden-Onboardings fehlgeschlagen",
+			"validation": {
+				"walletCurrencyRequired": "Wallet-Währung erforderlich",
+				"walletConversionRateInvalid": "Wallet-Umrechnungskurs muss größer als 0 sein",
+				"walletInitialCreditsInvalid": "Start-Credits müssen eine Zahl größer oder gleich 0 sein",
+				"walletCreditsExpirationIncomplete": "Bei ablaufenden Credits Dauer und Einheit des Ablaufs angeben",
+				"walletCreditsExpirationInvalid": "Ablaufdauer muss eine positive ganze Zahl mit gültiger Einheit sein",
+				"walletCreditsExpirationWithoutCredits": "Ablauf nur möglich, wenn die Start-Credits größer als 0 sind",
+				"subscriptionPlanRequired": "Vor dem Aktivieren der Abo-Erstellung einen Plan wählen",
+				"subscriptionStartDateInvalid": "Startdatum muss ein ISO-Zeitpunkt wie 2026-07-04T00:00:00Z oder leer sein",
+				"customWorkflowNameRequired": "Jeder eigene Workflow braucht einen Namen",
+				"customWorkflowNameInvalid": "Namen eigener Workflows dürfen höchstens 100 Zeichen lang sein",
+				"customWorkflowNameDuplicate": "Namen eigener Workflows müssen eindeutig sein"
+			},
+			"customWorkflows": {
+				"title": "Eigene Workflows",
+				"description": "Optionale benannte Workflows, um für verschiedene Kunden unterschiedliche Onboarding-Abläufe auszulösen.",
+				"empty": "Noch keine eigenen Workflows.",
+				"add": "Eigenen Workflow hinzufügen",
+				"remove": "Eigenen Workflow entfernen",
+				"name": "Name",
+				"nameHint": "Name des Workflows. Bis zu 100 Zeichen.",
+				"namePlaceholder": "Enterprise-Testphase",
+				"untitled": "Unbenannter Workflow",
+				"noActionsSummary": "Keine Aktionen aktiviert",
+				"advancedCount": "{{count}} erweiterte Aktion(en) beibehalten"
+			},
+			"wallet": {
+				"title": "Wallet erstellen",
+				"description": "Für jeden neuen Kunden ein Wallet erstellen.",
+				"type": "Wallet-Typ",
+				"typeHint": "Prepaid-Wallets buchen vom Saldo ab; Postpaid-Wallets werden mit Rechnungen verrechnet.",
+				"typePlaceholder": "Wallet-Typ wählen",
+				"types": {
+					"prePaid": "Prepaid",
+					"prePaidHint": "Kunden laden Credits im Voraus auf. Verbrauch wird in Echtzeit vom Saldo abgebucht.",
+					"postPaid": "Postpaid",
+					"postPaidHint": "Credits werden am Ende des Abrechnungszyklus mit Rechnungen verrechnet."
+				},
+				"currency": "Währung",
+				"currencyHint": "Währung des zu erstellenden Wallets.",
+				"conversionRate": "Umrechnungskurs",
+				"conversionRateHint": "Optional. Leer entspricht 1.",
+				"initialCredits": "Start-Credits",
+				"initialCreditsHint": "Optionale kostenlose Willkommens-Credits. Leer oder 0 für keine.",
+				"initialCreditsPlaceholder": "0",
+				"expireCredits": "Credits ablaufen lassen",
+				"expireCreditsHint": "Wenn deaktiviert, laufen Willkommens-Credits nie ab. Wenn aktiviert, relative Dauer und Einheit angeben.",
+				"expirationDuration": "Ablaufdauer der Credits",
+				"expirationDurationHint": "Zeit ab Zuteilung bis zum Ablauf der Willkommens-Credits. Bei aktiviertem Ablauf samt Einheit erforderlich.",
+				"expirationDurationPlaceholder": "30",
+				"expirationUnit": "Ablaufeinheit der Credits",
+				"expirationUnitHint": "Einheit der Ablaufdauer. Bei aktiviertem Ablauf samt Dauer erforderlich.",
+				"expirationUnitPlaceholder": "Einheit wählen",
+				"expirationUnits": {
+					"day": "Tag",
+					"week": "Woche",
+					"month": "Monat",
+					"year": "Jahr"
+				}
+			},
+			"subscription": {
+				"title": "Abo erstellen",
+				"description": "Für jeden neuen Kunden ein Abo erstellen.",
+				"plan": "Plan",
+				"planPlaceholder": "Plan wählen",
+				"plansLoading": "Pläne werden geladen...",
+				"noPlans": "Keine veröffentlichten Pläne gefunden",
+				"planHint": "Plan, den neu angelegte Kunden abonnieren.",
+				"billingCycle": "Abrechnungszyklus",
+				"billingCycleHint": "„Anniversary“ rechnet ab Registrierung des Kunden ab, „Calendar“ nach Kalenderzeiträumen.",
+				"startDate": "Startdatum",
+				"startDatePlaceholder": "2026-07-04T00:00:00Z",
+				"startDateHint": "Optionaler RFC3339-Zeitstempel. Leer lassen, um start_date wegzulassen."
+			}
+		}
+	},
+	"alerts": {
+		"tabs": {
+			"alerts": "Warnungen"
+		},
+		"walletAlerts": {
+			"title": "Wallet-Warnungen",
+			"description": "Wallet-Saldo anhand konfigurierter Schwellenwerte überwachen",
+			"amountPlaceholder": "0,00",
+			"saveChanges": "Speichern",
+			"saveSuccess": "Wallet-Warnungen gespeichert",
+			"saveError": "Speichern der Wallet-Warnungen fehlgeschlagen",
+			"levels": {
+				"critical": "Kritisch",
+				"warning": "Warnung",
+				"info": "Info"
+			},
+			"validation": {
+				"atLeastOneThreshold": "Bei aktivierten Warnungen mindestens einen Schwellenwert konfigurieren",
+				"invalidCriticalThreshold": "Gültigen kritischen Schwellenwert eingeben",
+				"invalidWarningThreshold": "Gültigen Warn-Schwellenwert eingeben",
+				"invalidInfoThreshold": "Gültigen Info-Schwellenwert eingeben",
+				"criticalThresholdOutOfRange": "Kritischer Schwellenwert muss zwischen 0 und 100 liegen.",
+				"warningThresholdOutOfRange": "Warn-Schwellenwert muss zwischen 0 und 100 liegen.",
+				"infoThresholdOutOfRange": "Info-Schwellenwert muss zwischen 0 und 100 liegen.",
+				"criticalRequiredForWarning": "Ein Warn-Schwellenwert erfordert einen kritischen Schwellenwert",
+				"warningMustBeGreaterThanCritical": "Der Warn-Schwellenwert muss größer als der kritische Schwellenwert sein",
+				"infoMustBeGreaterThanWarning": "Der Info-Schwellenwert muss größer als der Warn-Schwellenwert sein",
+				"infoMustBeGreaterThanCritical": "Der Info-Schwellenwert muss größer als der kritische Schwellenwert sein"
+			},
+			"rowDescription": "Saldo unter",
+			"thresholdTypeLabel": "Schwellenwerttyp",
+			"thresholdTypeAbsolute": "Absolut",
+			"thresholdTypePercentage": "Prozentual",
+			"thresholdTypeTooltipAbsolute": "Absolut: Warnung, wenn der Wallet-Saldo unter einen festen Betrag fällt.",
+			"thresholdTypeTooltipPercentage": "Prozentual: Warnung anhand des laufenden Saldos in Prozent der im aktuellen Abrechnungszeitraum zugeteilten Credits. Ohne aktives Abo zählen alle jemals zugeteilten Credits."
+		}
+	},
+	"appearance": {
+		"tabs": {
+			"appearance": "Darstellung"
+		},
+		"theme": {
+			"title": "Dunkelmodus",
+			"description": "Zwischen hellem und dunklem Farbschema wechseln. Die Auswahl wird auf diesem Gerät gespeichert.",
+			"toggleAriaLabel": "Dunkelmodus umschalten",
+			"rolloutNote": "Der Dunkelmodus wird noch eingeführt — einige Ansichten sind noch nicht umgestellt und bleiben vorerst hell."
+		}
+	},
+	"billingPage": {
+		"errorFetchBilling": "Laden der Abrechnungsdaten fehlgeschlagen",
+		"labels": {
+			"name": "Name",
+			"billingEmail": "Rechnungs-E-Mail",
+			"billingAddress": "Rechnungsadresse",
+			"billingCity": "Ort (Rechnung)",
+			"billingState": "Bundesland (Rechnung)",
+			"billingCountry": "Land (Rechnung)",
+			"billingPostalCode": "PLZ (Rechnung)"
+		},
+		"tabs": {
+			"usage": "Verbrauch",
+			"subscriptions": "Abos",
+			"general": "Allgemein"
+		},
+		"cards": {
+			"usage": "Verbrauch",
+			"subscriptions": "Abos",
+			"billingDetails": "Abrechnungsdaten"
+		}
+	},
+	"tenant": {
+		"validation": {
+			"organizationNameRequired": "Name der Organisation erforderlich"
+		},
+		"errors": {
+			"tenantIdRequired": "Mandanten-ID erforderlich",
+			"updateFailed": "Ändern der Mandantendaten fehlgeschlagen. Erneut versuchen."
+		},
+		"toast": {
+			"updated": "Mandantendaten geändert"
+		},
+		"drawer": {
+			"title": "Mandantendaten ändern",
+			"description": "Rechnungsadresse ändern.",
+			"organizationName": "Name der Organisation",
+			"organizationNamePlaceholder": "Name der Organisation eingeben",
+			"billingSection": "Abrechnungsdaten",
+			"metadata": "Metadaten",
+			"editMetadata": "Metadaten bearbeiten",
+			"billingEmail": "Rechnungs-E-Mail",
+			"helpEmail": "Support-E-Mail",
+			"phone": "Telefon",
+			"country": "Land",
+			"selectCountry": "Land wählen",
+			"noCountries": "Keine Länder verfügbar",
+			"addressLine1": "Adresszeile 1",
+			"addressLine1Placeholder": "Straße, Postfach, Firmenname, c/o",
+			"addressLine2": "Adresszeile 2",
+			"addressLine2Placeholder": "Wohnung, Einheit, Gebäude, Etage usw.",
+			"state": "Bundesland",
+			"selectState": "Bundesland wählen",
+			"noStates": "Keine Bundesländer verfügbar",
+			"city": "Stadt",
+			"selectCity": "Stadt wählen",
+			"noCities": "Keine Städte verfügbar",
+			"postalCode": "PLZ",
+			"postalCodePlaceholder": "PLZ eingeben",
+			"saving": "Speichern...",
+			"saveChanges": "Speichern"
+		}
+	},
+	"integrationDrawer": {
+		"validation": {
+			"nameRequired": "Verbindungsname erforderlich",
+			"apiSecretRequired": "API-Secret-Key erforderlich"
+		},
+		"title": {
+			"edit": "{{providerName}}-Verbindung bearbeiten",
+			"connect": "Mit {{providerName}} verbinden"
+		},
+		"description": "Verbindungsdaten eingeben und anschließend speichern.",
+		"connectionName": "Verbindungsname",
+		"connectionNamePlaceholder": "Name eingeben",
+		"connectionNameHint": "Ein beliebiger Name für diese Integration",
+		"apiSecretKey": "API-Secret-Key",
+		"apiSecretPlaceholder": "API-Secret-Key eingeben",
+		"apiSecretHint": "API-Secret-Key des Anbieters"
+	},
+	"import": {
+		"entityTypes": {
+			"events": "Events",
+			"customers": "Kunden",
+			"features": "Features",
+			"prices": "Preise"
+		},
+		"fileTypes": {
+			"csv": "CSV",
+			"json": "JSON"
+		},
+		"taskTypes": {
+			"import": "Import",
+			"export": "Export"
+		},
+		"taskStatus": {
+			"successful": "Erfolgreich",
+			"failed": "Fehlgeschlagen",
+			"queued": "In Warteschlange"
+		},
+		"detailLabels": {
+			"type": "Typ",
+			"status": "Status",
+			"importStartedAt": "Import gestartet am",
+			"importCompletedAt": "Import abgeschlossen am"
+		},
+		"rowStats": {
+			"totalRows": "Zeilen gesamt",
+			"failedRows": "Fehlgeschlagene Zeilen",
+			"successfulRows": "Erfolgreiche Zeilen"
+		},
+		"validation": {
+			"uploadFile": "Datei hochladen",
+			"selectEntityType": "Entitätstyp wählen"
+		},
+		"toast": {
+			"uploadSuccess": "{{filename}} hochgeladen",
+			"uploadFailed": "Upload von {{filename}} fehlgeschlagen"
+		},
+		"errors": {
+			"notConfigured": "Import ist für diese Umgebung nicht aktiviert. Support kontaktieren.",
+			"invalidUploadId": "Beim Einrichten des Uploads ist ein Fehler aufgetreten. Seite neu laden und erneut versuchen.",
+			"missingTenantOrEnv": "Mandant und Umgebung werden geladen…",
+			"downloadFailedHint": "Die hochgeladene Datei konnte nicht gelesen werden. Meist wurde „Import“ geklickt, bevor der Upload fertig war. Erneut versuchen."
+		},
+		"importFileLabel": "Importdatei",
+		"chooseFile": "Datei zum Hochladen wählen",
+		"maxFileSizeHint": "Max. 5 MB. Nur .csv-Dateien."
+	},
+	"bulkImports": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Erstellen von Importaufgaben. Zugriff beim Mandanten-Admin anfragen.",
+		"title": "Massenimporte",
+		"columns": {
+			"fileName": "Dateiname",
+			"entityType": "Entitätstyp",
+			"status": "Status",
+			"startedAt": "Gestartet am",
+			"updatedAt": "Geändert am"
+		},
+		"errors": {
+			"fetchFailed": "Laden der Daten fehlgeschlagen"
+		},
+		"empty": {
+			"readyTitle": "Bereit für den Datenimport?",
+			"readyDescription": "Erste Importdatei hochladen, um Kunden- oder Event-Daten zu übernehmen.",
+			"createTaskButton": "Importaufgabe erstellen"
+		},
+		"importFile": "Datei importieren",
+		"paginationUnit": "Importaufgaben",
+		"placeholders": {
+			"noFileName": "--"
+		}
+	},
+	"exportDrawer": {
+		"validation": {
+			"bucketRequired": "S3-Bucket-Name erforderlich",
+			"regionRequired": "AWS-Region erforderlich",
+			"keyPrefixRequired": "Key-Präfix erforderlich",
+			"metadataFieldKeys": "Alle Metadatenfelder brauchen einen Feldschlüssel"
+		},
+		"toast": {
+			"created": "Exportaufgabe erstellt",
+			"updated": "Exportaufgabe geändert",
+			"createFailed": "Erstellen der Exportaufgabe fehlgeschlagen",
+			"updateFailed": "Ändern der Exportaufgabe fehlgeschlagen"
+		},
+		"title": {
+			"edit": "Exportaufgabe bearbeiten",
+			"create": "Exportaufgabe erstellen"
+		},
+		"description": "Exporteinstellungen für die S3-Datenpipeline konfigurieren und anschließend speichern.",
+		"entityType": "Entitätstyp",
+		"entityTypeHint": "Zu exportierende Datenart wählen",
+		"entityTypes": {
+			"events": "Events",
+			"invoice": "Rechnung",
+			"creditTopups": "Credit-Aufladungen",
+			"walletDebits": "Wallet-Abbuchungen",
+			"walletLedger": "Wallet-Buchungen",
+			"creditUsage": "Credit-Verbrauch",
+			"usageAnalytics": "Verbrauchsanalyse"
+		},
+		"interval": {
+			"label": "Exportintervall",
+			"hint": "Wie oft der Export läuft",
+			"hourly": "Stündlich",
+			"daily": "Täglich"
+		},
+		"s3": {
+			"bucket": "S3-Bucket-Name",
+			"bucketPlaceholder": "S3-Bucket-Name eingeben",
+			"bucketHint": "Name des S3-Buckets",
+			"region": "AWS-Region",
+			"regionPlaceholder": "AWS-Region eingeben",
+			"regionHint": "AWS-Region des S3-Buckets",
+			"keyPrefix": "Key-Präfix",
+			"keyPrefixPlaceholder": "Key-Präfix eingeben",
+			"keyPrefixHint": "Präfix für Dateien im S3-Bucket"
+		},
+		"compression": {
+			"label": "Komprimierung",
+			"hint": "Komprimierungsformat der exportierten Dateien",
+			"none": "Keine",
+			"gzip": "GZIP"
+		},
+		"encryption": {
+			"label": "Verschlüsselung",
+			"hint": "Verschlüsselungsmethode der exportierten Dateien",
+			"aes256": "AES256"
+		},
+		"metadata": {
+			"title": "Zusätzliche Metadatenfelder",
+			"optional": "(optional)",
+			"tooltip": "Eigene Metadatenfelder als zusätzliche CSV-Spalten exportieren. Kommt derselbe Feldschlüssel bei mehreren Entitätstypen vor, über „Spaltenname“ eindeutige Überschriften vergeben.",
+			"columnName": "Spaltenname",
+			"summary": "{{count}} Feld konfiguriert",
+			"summaryPlural": "{{count}} Felder konfiguriert",
+			"emptyHint": "Klicken, um Metadatenfelder zum Export hinzuzufügen",
+			"entityTypeCol": "Entitätstyp",
+			"fieldKeyCol": "Feldschlüssel *",
+			"fieldKeyPlaceholder": "z. B. account_id",
+			"columnNamePlaceholder": "CSV-Spaltenüberschrift, z. B. Account ID",
+			"setColumnName": "+ Spaltenname festlegen",
+			"addField": "Metadatenfeld hinzufügen",
+			"entityTypes": {
+				"customer": "Kunde",
+				"wallet": "Wallet"
+			}
+		},
+		"endpoint": {
+			"label": "Endpunkt-URL (optional)",
+			"placeholder": "Eigene S3-Endpunkt-URL eingeben",
+			"description": "Eigene Endpunkt-URL für S3-kompatiblen Speicher (z. B. MinIO, DigitalOcean Spaces)"
+		},
+		"flexpriceManaged": {
+			"title": "Von Flexprice verwalteter Speicher",
+			"body": "Exporte werden automatisch in von Flexprice verwalteten S3-Buckets gespeichert. Keine weitere Exportkonfiguration nötig. Die exportierten Dateien stehen in der Tabelle der jeweiligen Aufgabenläufe zum Download bereit."
+		},
+		"enabled": "Diese Exportaufgabe aktivieren",
+		"buttons": {
+			"create": "Erstellen"
+		}
+	},
+	"exportRuns": {
+		"emptyTitle": "Keine Exportläufe",
+		"emptyDescription": "Diese Exportaufgabe ist noch nicht gelaufen.",
+		"recentTitle": "Letzte Exportläufe",
+		"notStarted": "Nicht gestartet",
+		"started": "Gestartet: {{time}}",
+		"completed": "Abgeschlossen: {{time}}",
+		"errorPrefix": "Fehler:",
+		"processed": "verarbeitet",
+		"exported": "exportiert",
+		"sizeUnits": {
+			"bytes": "Bytes",
+			"kb": "KB",
+			"mb": "MB",
+			"gb": "GB"
+		},
+		"notAvailable": "k. A.",
+		"runStatus": {
+			"completed": "Abgeschlossen",
+			"failed": "Fehlgeschlagen",
+			"running": "Läuft",
+			"pending": "Ausstehend",
+			"cancelled": "Abgebrochen"
+		}
+	},
+	"connection": {
+		"awsMarketplace": {
+			"titleConnect": "AWS-Marketplace-Konto verbinden",
+			"titleEdit": "AWS-Marketplace-Verbindung bearbeiten",
+			"description": "Kunden, Abos und Abrechnungsdaten aus AWS Marketplace sicher über eine IAM-Rolle synchronisieren. Flexprice nutzt nur ausdrücklich gewährte Zugriffsrechte und prüft die Verbindung, bevor der Sync aktiviert wird.",
+			"connectionNameLabel": "Verbindungsname",
+			"connectionNameInfo": "Name, an dem diese AWS-Marketplace-Verbindung im Workspace erkennbar ist.",
+			"connectionNamePlaceholder": "AWS Marketplace Produktion",
+			"connectionNameHint": "Aussagekräftiger Name für diese Verbindung.",
+			"step1Title": "Schritt 1 — IAM-Rolle in AWS erstellen",
+			"step1Hint": "Im AWS-Konto mit den folgenden Richtlinien eine neue IAM-Rolle erstellen. Sie gewähren Flexprice nur die Zugriffsrechte, die zum Synchronisieren der Abos, Kunden und Abrechnungsdaten aus AWS Marketplace nötig sind.",
+			"iamPolicyLabel": "Zugriffsrichtlinie",
+			"iamPolicyInfo": "Legt genau fest, auf welche AWS-Marketplace-Ressourcen Flexprice zugreifen kann.",
+			"trustPolicyLabel": "Vertrauensbeziehung",
+			"trustPolicyInfo": "Erlaubt Flexprice, diese IAM-Rolle mit der externen ID unten sicher anzunehmen.",
+			"externalIdLabel": "Externe ID",
+			"externalIdInfo": "Diese eindeutige ID schützt vor dem Confused-Deputy-Problem: Nur Ihr Flexprice-Workspace kann diese IAM-Rolle annehmen. Separates Kopieren ist nicht nötig — sie ist bereits in der Vertrauensbeziehung oben enthalten.",
+			"accountIdLabel": "AWS-Konto-ID von Flexprice",
+			"accountIdInfo": "AWS-Konto von Flexprice, dem die IAM-Rolle vertraut. Bereits in der Vertrauensbeziehung oben enthalten.",
+			"accountIdMissing": "Nicht konfiguriert. VITE_FLEXPRICE_AWS_ACCOUNT_ID setzen, damit die Vertrauensrichtlinie erzeugt werden kann.",
+			"step2Title": "Schritt 2 — ARN der IAM-Rolle eingeben",
+			"roleArnLabel": "Rollen-ARN",
+			"roleArnInfo": "Vollständigen ARN der im AWS-Konto erstellten IAM-Rolle einfügen. Vor dem Speichern wird geprüft, ob sie angenommen werden kann.",
+			"roleArnPlaceholder": "arn:aws:iam::<AWS_ACCOUNT_ID>:role/flexprice-marketplace-role",
+			"roleArnHint": "Die Rolle wird vor dem Speichern der Verbindung geprüft.",
+			"regionLabel": "AWS-Marketplace-Region",
+			"regionInfo": "AWS-Region, in der der Marketplace Metering Service für das Produkt aktiviert ist. Standard ist us-east-1 — diese Region weist AWS Marketplace jedem SaaS-Produkt zu, sofern keine andere angefordert wurde.",
+			"regionPlaceholder": "us-east-1",
+			"regionHint": "Nur ändern, wenn AWS für das Produkt eine andere Metering-Region bestätigt hat.",
+			"variablesTitle": "Variablen",
+			"variablesHint": "Werte kopieren und für die passenden {VARIABLE}-Platzhalter in der Vertrauensbeziehung oben einsetzen. Sie bleiben hier verborgen und werden erst nach dem Einfügen sichtbar.",
+			"infoAriaLabel": "Mehr Informationen",
+			"copyIamPolicy": "Zugriffsrichtlinie in die Zwischenablage kopiert",
+			"copyTrustPolicy": "Vertrauensbeziehung in die Zwischenablage kopiert",
+			"copyExternalId": "Externe ID in die Zwischenablage kopiert",
+			"copyAccountId": "Konto-ID in die Zwischenablage kopiert"
+		},
+		"gcpMarketplace": {
+			"titleConnect": "Mit GCP Marketplace verbinden",
+			"titleEdit": "GCP-Marketplace-Verbindung bearbeiten",
+			"description": "Setup-Skript im GCP-Projekt ausführen und das erzeugte Credentials-JSON hier einfügen. Flexprice prüft es vor dem Speichern.",
+			"connectionNameLabel": "Verbindungsname",
+			"connectionNameInfo": "Name, an dem diese GCP-Marketplace-Verbindung im Workspace erkennbar ist.",
+			"connectionNamePlaceholder": "z. B. GCP Marketplace",
+			"connectionNameHint": "Aussagekräftiger Name für diese Verbindung. Gilt für alle Produkte im selben GCP-Projekt.",
+			"step1Title": "1. Dieses Skript in der Cloud Shell des GCP-Projekts ausführen",
+			"step1Hint": "Es erstellt einen Workload-Identity-Federation-Pool und einen Service-Account, der nur das zum Melden des Verbrauchs nötige Zugriffsrecht erhält. Vor dem Kopieren zum Prüfen aufklappen.",
+			"scriptLabel": "Setup-Skript",
+			"scriptInfo": "Erstellt im GCP-Projekt Pool, Provider und Service-Account für Workload Identity Federation, beschränkt auf das Melden des Verbrauchs.",
+			"copyScript": "Setup-Skript in die Zwischenablage kopiert",
+			"variablesTitle": "Variablen",
+			"variablesHint": "Werte kopieren und für die passenden {VARIABLE}-Platzhalter im Setup-Skript oben einsetzen. Sie bleiben hier verborgen und werden erst nach dem Einfügen sichtbar.",
+			"accountIdInfo": "AWS-Konto von Flexprice, dem der Workload-Identity-Federation-Provider vertraut. Bereits im Setup-Skript oben enthalten.",
+			"roleNameInfo": "Name der AWS-Rolle, den die Attributbedingung des Workload-Identity-Federation-Providers prüft. Bereits im Setup-Skript oben enthalten.",
+			"copyAccountId": "Konto-ID in die Zwischenablage kopiert",
+			"copyRoleName": "Rollenname in die Zwischenablage kopiert",
+			"infoAriaLabel": "Mehr Informationen",
+			"accountIdMissing": "Nicht konfiguriert. VITE_FLEXPRICE_AWS_ACCOUNT_ID und VITE_FLEXPRICE_AWS_ROLE_NAME setzen, damit das Skript erzeugt werden kann.",
+			"step2Title": "2. Vom Skript erzeugtes Credentials-JSON einfügen",
+			"credentialsJsonLabel": "Credentials-JSON",
+			"credentialsJsonInfo": "Die vom Skript erzeugte Credentials-Datei. Flexprice authentifiziert sich damit im GCP-Projekt, ohne einen langlebigen Schlüssel zu speichern.",
+			"credentialsJsonPlaceholder": "{\"type\": \"external_account\", ...}",
+			"credentialsJsonHint": "Vollständiger Inhalt der vom Skript erzeugten Datei (flexprice-gcp-creds.json)",
+			"credentialsJsonRequired": "Credentials-JSON erforderlich",
+			"credentialsJsonInvalid": "Dies scheint keine Credentials-Datei für Workload Identity Federation zu sein — sie muss \"type\": \"external_account\" enthalten"
+		},
+		"azureMarketplace": {
+			"titleConnect": "Mit Azure Marketplace verbinden",
+			"titleEdit": "Azure-Marketplace-Verbindung bearbeiten",
+			"description": "Abos und Verbrauch aus Azure Marketplace über eine im eigenen Mandanten registrierte Entra-ID-App synchronisieren. Flexprice prüft die Zugangsdaten vor dem Speichern.",
+			"connectionNameLabel": "Verbindungsname",
+			"connectionNameInfo": "Name, an dem diese Azure-Marketplace-Verbindung im Workspace erkennbar ist.",
+			"connectionNamePlaceholder": "z. B. Azure Marketplace",
+			"connectionNameHint": "Aussagekräftiger Name für diese Verbindung.",
+			"infoAriaLabel": "Mehr Informationen",
+			"step1Title": "Schritt 1. App im Microsoft-Entra-ID-Mandanten registrieren",
+			"step1Hint": "App-Registrierung im eigenen Microsoft-Entra-ID-Mandanten erstellen und ihr Zugriff auf die SaaS-Marketplace-Ressourcen gewähren.",
+			"technicalConfigWarning": "Dieselbe Entra-Mandanten-ID und Anwendungs-ID verwenden, die im Partner Center auf der Seite „Technical Configuration“ jedes Angebots hinterlegt sind, für das Verbrauch gemeldet werden soll.",
+			"step2Title": "Schritt 2. Zugangsdaten der App eingeben",
+			"tenantIdLabel": "Mandanten-ID",
+			"tenantIdInfo": "Verzeichnis-ID (Mandant) des Microsoft-Entra-ID-Mandanten, in dem die App registriert ist.",
+			"tenantIdPlaceholder": "Mandanten-ID eingeben",
+			"tenantIdHint": "Zu finden auf der Übersichtsseite der App-Registrierung in Azure.",
+			"tenantIdRequired": "Mandanten-ID erforderlich",
+			"clientIdLabel": "Client-ID",
+			"clientIdInfo": "Anwendungs-ID (Client) der registrierten App.",
+			"clientIdPlaceholder": "Client-ID eingeben",
+			"clientIdHint": "Zu finden auf der Übersichtsseite der App-Registrierung in Azure.",
+			"clientIdRequired": "Client-ID erforderlich",
+			"clientSecretLabel": "Client-Secret",
+			"clientSecretInfo": "Ein für die App erzeugtes Client-Secret. Flexprice verschlüsselt es und fordert damit nur ein Access-Token an.",
+			"clientSecretPlaceholder": "Client-Secret eingeben",
+			"clientSecretHint": "Wird in der App-Registrierung unter „Zertifikate und Geheimnisse“ erzeugt.",
+			"clientSecretRequired": "Client-Secret erforderlich"
+		},
+		"validation": {
+			"nameRequired": "Verbindungsname erforderlich",
+			"roleArnRequired": "Rollen-ARN erforderlich",
+			"roleArnInvalid": "Gültigen ARN einer IAM-Rolle eingeben (arn:aws:iam::<account-id>:role/<name>)",
+			"regionRequired": "Region erforderlich",
+			"awsAccessKeyRequired": "AWS Access Key ID erforderlich",
+			"awsSecretRequired": "AWS Secret Access Key erforderlich",
+			"accessTokenRequired": "Access-Token erforderlich",
+			"clientSecretRequired": "Client-Secret erforderlich",
+			"apiKeyRequired": "API-Key erforderlich",
+			"apiKeyRequiredUpper": "API-Key erforderlich",
+			"siteRequired": "Site erforderlich",
+			"webhookUsernameRequired": "Webhook-Benutzername erforderlich",
+			"webhookPasswordRequired": "Webhook-Passwort erforderlich",
+			"secretKeyRequired": "Secret Key erforderlich",
+			"webhookSecretRequired": "Webhook-Secret erforderlich",
+			"paymentGatewayRequired": "Mindestens ein Zahlungs-Gateway wählen",
+			"keyIdRequired": "Key-ID erforderlich",
+			"clientSideTokenRequired": "Client-seitiges Token erforderlich",
+			"organizationIdRequired": "Organisations-ID erforderlich",
+			"accountsServerRequired": "Accounts-Server erforderlich",
+			"clientIdRequired": "Client-ID erforderlich",
+			"redirectUrlInvalid": "Muss eine gültige URL sein, die mit http:// oder https:// beginnt"
+		},
+		"toast": {
+			"created": "{{provider}}-Verbindung erstellt",
+			"updated": "{{provider}}-Verbindung geändert",
+			"failedToCreate": "Erstellen der Verbindung fehlgeschlagen",
+			"failedToUpdate": "Ändern der Verbindung fehlgeschlagen",
+			"externalIdUnavailable": "Erstellen der Verbindung nicht möglich — Mandant oder Umgebung fehlt",
+			"webhookUrlCopied": "Webhook-URL in die Zwischenablage kopiert!",
+			"redirectUriCopied": "Redirect-URI in die Zwischenablage kopiert!",
+			"failedOAuth": "Starten von OAuth fehlgeschlagen",
+			"failedZohoOAuth": "Starten von Zoho OAuth fehlgeschlagen",
+			"oauthGeneric": "Starten von OAuth fehlgeschlagen"
+		},
+		"buttons": {
+			"createConnection": "Verbindung erstellen",
+			"updateConnection": "Verbindung ändern",
+			"cancel": "Abbrechen"
+		},
+		"sync": {
+			"title": "Sync-Konfiguration",
+			"description": "Festlegen, welche Daten zwischen {{partner}} und Flexprice synchronisiert werden",
+			"pushTo": "An {{partner}} übertragen",
+			"pushToHubSpot": "An HubSpot übertragen",
+			"inboundWebhook": "Eingehender Sync (Webhook-Konfiguration erforderlich)"
+		},
+		"labels": {
+			"invoices": "Rechnungen",
+			"deals": "Deals",
+			"quotes": "Angebote",
+			"payments": "Zahlungen",
+			"environment": "Umgebung",
+			"apiKey": "API-Key",
+			"secretKey": "Secret Key"
+		},
+		"webhook": {
+			"sectionTitle": "Webhook-Konfiguration",
+			"url": "Webhook-URL",
+			"eventsToSubscribe": "Zu abonnierende Webhook-Events",
+			"setupInstructions": "Einrichtung:",
+			"copy": "Kopieren",
+			"copied": "Kopiert!",
+			"secretLabel": "Webhook-Secret",
+			"secretPlaceholder": "Webhook-Secret eingeben",
+			"secretDescription": "Webhook-Secret zur Prüfung der Echtheit von Webhooks"
+		},
+		"scopes": {
+			"requiredScopes": "Erforderliche Scopes",
+			"hubspotHint": "Für diese Sync-Konfiguration müssen folgende Scopes in der HubSpot-App aktiviert sein:"
+		},
+		"hubSpot": {
+			"description": "HubSpot-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionNamePlaceholder": "z. B. HubSpot Produktion, HubSpot Test",
+			"connectionNameHint": "Name zur Erkennung dieser HubSpot-Verbindung",
+			"accessToken": "Access-Token",
+			"accessTokenPlaceholder": "pat-...",
+			"accessTokenHint": "Access-Token der privaten HubSpot-App",
+			"clientSecret": "Client-Secret",
+			"clientSecretPlaceholder": "Client-Secret eingeben",
+			"clientSecretHint": "Client-Secret der HubSpot-App",
+			"webhookIntro": "Diese Webhook-URL im Dashboard der HubSpot-Legacy-App einrichten, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Diese Events in der HubSpot-Webhook-Konfiguration abonnieren:"
+		},
+		"s3": {
+			"titleEdit": "S3-Verbindung bearbeiten",
+			"titleConnect": "Mit Amazon S3 verbinden",
+			"description": "AWS-Zugangsdaten für S3 eingeben und anschließend speichern.",
+			"connectionNameHint": "Aussagekräftiger Name für diese S3-Verbindung",
+			"connectionNamePlaceholder": "Verbindungsname eingeben",
+			"flexpriceManaged": "Von Flexprice verwalteter Speicher",
+			"flexpriceManagedHint": "Keine AWS-Konfiguration nötig",
+			"awsAccessKey": "AWS Access Key ID",
+			"awsAccessKeyPlaceholder": "AWS Access Key ID eingeben",
+			"awsAccessKeyHint": "Ihre AWS Access Key ID",
+			"awsSecretKey": "AWS Secret Access Key",
+			"awsSecretKeyPlaceholder": "AWS Secret Access Key eingeben",
+			"awsSecretKeyHint": "Ihr AWS Secret Access Key",
+			"sessionToken": "AWS Session Token (optional)",
+			"sessionTokenPlaceholder": "AWS Session Token eingeben",
+			"sessionTokenHint": "Nur für temporäre Zugangsdaten erforderlich",
+			"securityNote": "Sicherheitshinweis",
+			"securityFlexprice": "Die Daten werden sicher in von Flexprice verwalteten S3-Buckets gespeichert. Dateien sind im Ruhezustand verschlüsselt und über sichere Download-Links abrufbar.",
+			"securityAws": "Die AWS-Zugangsdaten werden verschlüsselt und sicher gespeichert. Empfohlen: IAM-Rollen mit minimalen Zugriffsrechten für S3."
+		},
+		"zohoBooks": {
+			"description": "Zoho-Books-Integration konfigurieren und per OAuth autorisieren.",
+			"connectionPlaceholder": "z. B. Zoho Books Produktion",
+			"clientIdPlaceholder": "Zoho OAuth Client-ID",
+			"clientSecretPlaceholder": "Zoho OAuth Client-Secret",
+			"organizationId": "Organisations-ID",
+			"organizationIdPlaceholder": "Zoho Books organization_id",
+			"organizationIdHint": "Für API-Aufrufe an Zoho Books erforderlich.",
+			"accountsServer": "Accounts-Server",
+			"accountsServerPlaceholder": "https://accounts.zoho.in",
+			"accountsServerHint": "Standard ist Indien (.in). Bei Bedarf andere Region verwenden (z. B. accounts.zoho.com, accounts.zoho.eu).",
+			"webhookSection": "Webhook-Konfiguration",
+			"webhookBody": "In Zoho Books je einen Webhook für Rechnungen und Kontakte erstellen und dort diese URL eintragen. Hier und in Zoho dasselbe Secret verwenden, damit Flexprice X-Zoho-Webhook-Signature prüfen kann.",
+			"webhookSecret": "Webhook-Secret",
+			"webhookSecretPlaceholderEdit": "Leer lassen, um das Secret zu behalten, oder neues Secret eingeben",
+			"webhookSecretPlaceholderCreate": "Gleicher Wert wie in den Webhook-Einstellungen von Zoho Books",
+			"webhookSecretDescEdit": "Wird verschlüsselt gespeichert. Beim Ändern leer lassen, um das aktuelle Secret zu behalten.",
+			"webhookSecretDescCreate": "Erforderlich. Muss mit dem Secret in Zoho Books übereinstimmen, damit Flexprice X-Zoho-Webhook-Signature prüfen kann. Wird verschlüsselt mit der Verbindung gespeichert.",
+			"oauthRedirectTitle": "OAuth-Redirect-URI",
+			"oauthRedirectBody": "Diese URI muss exakt mit der „Authorized Redirect URI“ der Zoho-App und der OAuth-Redirect-Konfiguration im Backend übereinstimmen.",
+			"webhookBodyHtml": "In Zoho Books je einen Webhook für Rechnungen und Kontakte erstellen und dort diese URL eintragen. Hier und in Zoho dasselbe Secret verwenden, damit Flexprice <header>X-Zoho-Webhook-Signature</header> prüfen kann.",
+			"credentialsHidden": "OAuth-Zugangsdaten sind verschlüsselt und verborgen. Zum Ändern die Verbindung löschen und neu erstellen.",
+			"selectTenantForUrl": "Mandant und Umgebung wählen, um die URL zu erzeugen",
+			"toastUpdated": "Zoho-Books-Verbindung geändert",
+			"attachPaymentGateways": "Zahlungs-Gateways an Rechnungen anhängen",
+			"attachPaymentGatewaysDesc": "Ergänzt synchronisierte Rechnungen um Online-Zahlungslinks.",
+			"paymentGateways": "Zahlungs-Gateways",
+			"paymentGatewaysDesc": "Gateways für synchronisierte Rechnungen wählen. Jedes muss in Zoho Books unter „Online Payments“ eingerichtet sein.",
+			"paypalPaymentMethod": "PayPal-Zahlungsart",
+			"paypalPaymentMethodDesc": "Wie Kunden synchronisierte Rechnungen über PayPal bezahlen.",
+			"paypalPaymentMethodStandard": "Standard",
+			"paypalPaymentMethodAdaptive": "Adaptive"
+		},
+		"quickBooks": {
+			"descriptionEdit": "Einstellungen der QuickBooks-Verbindung ändern.",
+			"descriptionCreate": "QuickBooks-Integration konfigurieren. Zur Autorisierung der Verbindung erfolgt eine Weiterleitung zu QuickBooks.",
+			"connectionNamePlaceholder": "z. B. QuickBooks Produktion, QuickBooks Sandbox",
+			"connectionNameHint": "Name zur Erkennung dieser QuickBooks-Verbindung",
+			"clientId": "Client-ID",
+			"clientIdPlaceholder": "QuickBooks OAuth Client-ID eingeben",
+			"clientIdHint": "QuickBooks OAuth Client-ID aus dem Developer Dashboard (Tab „Keys & Credentials“)",
+			"qbClientSecret": "Client-Secret",
+			"qbClientSecretPlaceholder": "QuickBooks OAuth Client-Secret eingeben",
+			"qbClientSecretHint": "QuickBooks OAuth Client-Secret aus dem Developer Dashboard (Tab „Keys & Credentials“)",
+			"incomeAccountOptional": "Erlöskonto-ID (optional)",
+			"incomeAccountPlaceholder": "79",
+			"incomeAccountHint": "ID des QuickBooks-Erlöskontos für Artikel. Leer gilt das Standard-Erlöskonto von QuickBooks (ID: 79).",
+			"pushToQb": "An QuickBooks übertragen",
+			"webhookPaymentEnabled": "Webhooks in der QuickBooks-App konfigurieren, um Zahlungen aus QuickBooks mit Flexprice abzugleichen.",
+			"webhookPaymentDisabled": "Zahlungs-Sync aktivieren, um Webhooks für den Zahlungsabgleich zu konfigurieren.",
+			"webhookVerifierOptional": "Webhook-Verifier-Token (optional)",
+			"webhookVerifierPlaceholder": "Webhook-Verifier-Token aus QuickBooks eingeben",
+			"webhookVerifierHint": "Webhook-Verifier-Token aus dem Intuit Developer Portal zur Signaturprüfung (für Produktion empfohlen)",
+			"qbWebhookIntro": "Diese Webhook-URL in der QuickBooks-App (Intuit Developer Portal) einrichten, um Zahlungsbenachrichtigungen zu erhalten:",
+			"qbWebhookEventsIntro": "Dieses Event in der QuickBooks-App (Intuit Developer Portal) abonnieren:",
+			"oauthTitle": "🔒 OAuth-Autorisierung erforderlich",
+			"oauthBody": "Nach Klick auf „Verbindung erstellen“ erfolgt die Weiterleitung zu QuickBooks, um diese Verbindung zu autorisieren.",
+			"oauthClientReady": "Client-ID und Client-Secret aus dem QuickBooks-Dashboard bereithalten.",
+			"oauthImportant": "WICHTIG: Diese Redirect-URI muss in den Einstellungen der QuickBooks-App konfiguriert werden.",
+			"oauthImportantRich": "<important>WICHTIG:</important> Diese Redirect-URI muss in den Einstellungen der QuickBooks-App konfiguriert werden.",
+			"noteEditing": "Hinweis: OAuth-Zugangsdaten sind verschlüsselt und werden aus Sicherheitsgründen nicht angezeigt. Zum Ändern diese Verbindung löschen und neu erstellen.",
+			"qbSetupStep1": "QuickBooks-App im Intuit Developer Portal öffnen",
+			"qbSetupStep2": "Zum Bereich „Webhooks“ wechseln",
+			"qbSetupStep3": "Webhook-URL von oben hinzufügen",
+			"qbSetupStep4": "Events der Entität „Payment“ abonnieren (Create/Update)",
+			"qbSetupStep5Optional": "Webhook-Verifier-Token kopieren und oben einfügen (optional, aber empfohlen)"
+		},
+		"chargebee": {
+			"description": "Chargebee-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionNamePlaceholder": "z. B. Chargebee Produktion, Chargebee Test",
+			"connectionNameHint": "Name zur Erkennung dieser Chargebee-Verbindung",
+			"apiKeyHint": "Chargebee-API-Key aus dem Bereich „API keys“",
+			"site": "Site",
+			"sitePlaceholder": "z. B. flexpriceio-test",
+			"siteHint": "Name der Chargebee-Site",
+			"webhookUsername": "Webhook-Benutzername",
+			"webhookUsernamePlaceholder": "Webhook-Benutzername eingeben",
+			"webhookUsernameHint": "Benutzername zur Authentifizierung von Webhook-Anfragen",
+			"webhookPassword": "Webhook-Passwort",
+			"webhookPasswordPlaceholder": "Webhook-Passwort eingeben",
+			"webhookPasswordHint": "Passwort zur Authentifizierung von Webhook-Anfragen",
+			"pushToChargebee": "An Chargebee übertragen",
+			"webhookIntro": "Diese Webhook-URL im Chargebee-Dashboard einrichten, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Diese Events im Chargebee-Dashboard abonnieren:"
+		},
+		"nomod": {
+			"description": "Nomod-Integration für Zahlungslinks und Rechnungs-Sync konfigurieren.",
+			"apiKey": "API-Key",
+			"connectionPlaceholder": "z. B. Nomod Produktion, Nomod Test",
+			"connectionHint": "Name zur Erkennung dieser Nomod-Verbindung",
+			"webhookSecret": "Webhook-Secret",
+			"webhookSecretPlaceholder": "Webhook-Secret eingeben",
+			"apiKeyPlaceholder": "API-Key eingeben",
+			"apiKeyHint": "Ihr Nomod-API-Key (z. B. sk_live_...)",
+			"pushToNomod": "An Nomod übertragen",
+			"webhookIntro": "Diese Webhook-URL bei Bedarf im Zapier-Webhook verwenden:",
+			"webhookSecretHint": "Webhook-Secret zur Prüfung der Echtheit von Webhooks"
+		},
+		"moyasar": {
+			"description": "Moyasar-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionPlaceholder": "z. B. Moyasar Produktion, Moyasar Test",
+			"connectionHint": "Name zur Erkennung dieser Moyasar-Verbindung",
+			"secretKey": "Secret Key",
+			"secretKeyPlaceholder": "sk_...",
+			"secretKeyHint": "Moyasar-Secret-Key aus dem Bereich „API keys“",
+			"publishableKey": "Publishable Key",
+			"publishableKeyPlaceholder": "pk_live_... oder pk_test_...",
+			"publishableKeyHint": "Für das sichere Kartenformular bei automatischer Zahlung. Zu finden im Moyasar-Dashboard.",
+			"successUrl": "Erfolgs-URL",
+			"successUrlPlaceholder": "https://your-app.com/billing/success",
+			"successUrlHint": "Weiterleitungs-URL für Kunden nach erfolgreicher Zahlung (optional)",
+			"cancelUrl": "Abbruch-URL",
+			"cancelUrlPlaceholder": "https://your-app.com/billing/cancel",
+			"cancelUrlHint": "Weiterleitungs-URL für Kunden bei Abbruch der Zahlung (optional)",
+			"webhookIntro": "Diese Webhook-URL im Moyasar-Dashboard einrichten, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Diese Events im Moyasar-Dashboard abonnieren:",
+			"webhookEventPaymentPaid": "payment_paid",
+			"webhookEventPaymentFailed": "payment_failed",
+			"webhookEventPaymentRefunded": "payment_refunded",
+			"webhookEventPaymentVoided": "payment_voided",
+			"webhookEventPaymentCaptured": "payment_captured"
+		},
+		"razorpay": {
+			"description": "Razorpay-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionPlaceholder": "z. B. Razorpay Produktion, Razorpay Test",
+			"connectionHint": "Name zur Erkennung dieser Razorpay-Verbindung",
+			"keyId": "Key-ID",
+			"keyIdHint": "Razorpay-Key-ID aus dem Bereich „API keys“",
+			"secretKeyPlaceholder": "Secret Key eingeben",
+			"secretKeyHint": "Razorpay-Secret-Key aus dem Bereich „API keys“",
+			"pushToRazorpay": "An Razorpay übertragen",
+			"webhookIntro": "Diese Webhook-URL im Razorpay-Dashboard einrichten, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Diese Events im Razorpay-Dashboard abonnieren:"
+		},
+		"paddle": {
+			"description": "Paddle-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionPlaceholder": "z. B. Paddle Produktion, Paddle Sandbox",
+			"connectionHint": "Name zur Erkennung dieser Paddle-Verbindung",
+			"apiKeyPlaceholder": "Paddle-API-Key eingeben",
+			"apiKeyHint": "Paddle-API-Key aus Developer Tools > Authentication",
+			"clientSideToken": "Client-seitiges Token",
+			"clientSidePlaceholder": "live_... oder test_...",
+			"clientSideHint": "Client-seitiges Paddle-Token aus Developer Tools > Authentication. Initialisiert Paddle.js auf der Checkout-Seite.",
+			"redirectUrl": "Redirect-URL",
+			"redirectUrlPlaceholder": "https://your-app.com/payment-success",
+			"redirectUrlHint": "Weiterleitungs-URL für Kunden nach erfolgreicher Zahlung (optional)",
+			"webhookSecretPlaceholder": "pdl_ntfset_...",
+			"webhookIntro": "Diese Webhook-URL im Paddle-Dashboard einrichten, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Diese Events im Paddle-Dashboard abonnieren:"
+		},
+		"whop": {
+			"description": "Flexprice mit Whop verbinden, um Rechnungen zu synchronisieren.",
+			"connectionPlaceholder": "Name der Whop-Verbindung",
+			"connectionHint": "Name zur Erkennung dieser Verbindung.",
+			"apiKeyPlaceholder": "apik_...",
+			"apiKeyHint": "Bearer-Token aus dem Whop-Entwickler-Dashboard.",
+			"companyId": "Unternehmens-ID",
+			"companyIdPlaceholder": "biz_...",
+			"companyIdHint": "Ihre Whop-Unternehmens-ID (biz_...).",
+			"companyIdRequired": "Unternehmens-ID erforderlich",
+			"productIdOptional": "Produkt-ID (optional)",
+			"productIdPlaceholder": "prod_... — leer lassen für automatische Erstellung",
+			"productIdHint": "Whop-Produkt für Rechnungen. Leer lassen, damit Flexprice automatisch eines erstellt.",
+			"invoiceSyncHint": "Flexprice-Rechnungen als send_invoice-Zahlungen an Whop übertragen",
+			"webhookSecret": "Webhook-Secret",
+			"webhookSecretPlaceholderCreate": "Webhook-Signatur-Secret aus Whop",
+			"webhookSecretPlaceholderEdit": "Leer lassen, um das Secret zu behalten, oder neues Secret eingeben",
+			"webhookSecretDescCreate": "Zur Webhook-Prüfung erforderlich. Muss mit dem in Whop konfigurierten Secret übereinstimmen. Wird verschlüsselt gespeichert.",
+			"webhookSecretDescEdit": "Wird verschlüsselt gespeichert. Beim Ändern leer lassen, um das aktuelle Secret zu behalten."
+		},
+		"tabs": {
+			"description": "Tabs-Integration mit den erforderlichen Zugangsdaten konfigurieren.",
+			"connectionPlaceholder": "z. B. Tabs Produktion, Tabs Test",
+			"connectionHint": "Name zur Erkennung dieser Tabs-Verbindung",
+			"apiKeyPlaceholder": "Tabs-API-Key eingeben",
+			"apiKeyHint": "Ihr Tabs-API-Key (z. B. tabs_sk_...)",
+			"pushToTabs": "An Tabs übertragen"
+		}
+	},
+	"insightsTools": {
+		"exports": {
+			"pageHeading": "Datenexporte",
+			"s3PageHeading": "S3-Datenexporte",
+			"exportNotFound": "Export nicht gefunden",
+			"exportNotFoundDescription": "Der angeforderte Exportauftrag wurde nicht gefunden oder gelöscht.",
+			"backToExports": "Zurück zu Exporten",
+			"backToS3Connections": "Zurück zu S3-Verbindungen",
+			"pause": "Pausieren",
+			"resume": "Fortsetzen",
+			"manualExport": "Manueller Export",
+			"overviewTab": "Übersicht",
+			"runsTab": "Läufe",
+			"basicInformation": "Allgemeine Angaben",
+			"statusLabel": "Status",
+			"intervalLabel": "Intervall",
+			"connectionLabel": "Verbindung",
+			"s3Configuration": "S3-Konfiguration",
+			"bucketLabel": "Bucket",
+			"regionLabel": "Region",
+			"keyPrefixLabel": "Key-Präfix",
+			"compressionLabel": "Komprimierung",
+			"encryptionLabel": "Verschlüsselung",
+			"fallbackEncryptionDisplay": "AES256",
+			"timestamps": "Zeitstempel",
+			"createdAt": "Erstellt am",
+			"lastUpdated": "Geändert am",
+			"exportTasksTitle": "Exportaufträge",
+			"entityExportSuffix": "Export: {{entity}}",
+			"exportDetailsDocumentTitle": "Exportdetails - {{entity}}",
+			"exportManagementDocumentTitle": "Exportverwaltung - {{name}}",
+			"fallbackS3ConnectionName": "S3-Verbindung",
+			"noExportTasks": "Keine Exportaufträge",
+			"noExportTasksHint": "Ersten Exportauftrag erstellen, um Daten mit S3 zu synchronisieren.",
+			"addExportTask": "Exportauftrag hinzufügen",
+			"connectionsTitle": "Verbindungen",
+			"providerS3Suffix": "S3",
+			"exportCountSingular": "{{count}} Export",
+			"exportCountPlural": "{{count}} Exporte",
+			"viewExports": "Exporte anzeigen",
+			"noS3Connections": "Keine S3-Verbindungen",
+			"noS3ConnectionsHint": "Erste S3-Verbindung erstellen, um Daten zu exportieren.",
+			"addS3Connection": "S3-Verbindung hinzufügen",
+			"s3FeaturesTitle": "Funktionen des S3-Exports",
+			"s3FeatureDataExportTitle": "Datenexport",
+			"s3FeatureDataExportBody": "Events, Rechnungen und weitere Flexprice-Daten automatisch nach Zeitplan in Ihren S3-Bucket exportieren.",
+			"s3FeatureSchedulingTitle": "Flexible Planung",
+			"s3FeatureSchedulingBody": "Stündlicher oder täglicher Export, passend zu Ihrer Datenverarbeitung.",
+			"s3FeatureSecureTitle": "Sichere Speicherung",
+			"s3FeatureSecureBody": "Ihre Daten liegen verschlüsselt und sicher in Ihrem eigenen S3-Bucket, mit konfigurierbarer Verschlüsselung.",
+			"s3FeatureFormatsTitle": "Datenformate",
+			"s3FeatureFormatsBody": "Export in verschiedenen Formaten, mit konfigurierbarer Komprimierung und Dateigröße für effiziente Speicherung.",
+			"overviewSectionTitle": "Übersicht",
+			"overviewIntro": "Flexprice-Daten für Data Warehousing, Analysen und Backups in externe Speichersysteme exportieren. Automatische Exporte mit flexibler Planung und sicherer Übertragung konfigurieren.",
+			"highlightAutomatedExportsTitle": "Automatische Exporte",
+			"highlightAutomatedExportsBody": "Regelmäßige Datenexporte planen",
+			"highlightMultipleFormatsTitle": "Mehrere Formate",
+			"highlightMultipleFormatsBody": "Export in verschiedenen Datenformaten",
+			"highlightSecureStorageTitle": "Sichere Speicherung",
+			"highlightSecureStorageBody": "Verschlüsselte Übertragung und Speicherung",
+			"exportProvidersTitle": "Exportanbieter",
+			"providerAmazonS3Name": "Amazon S3",
+			"providerAmazonS3Description": "Flexprice-Daten für Data Warehousing, Analysen und Backups nach Amazon S3 exportieren.",
+			"tagStorage": "Speicher",
+			"tagDataWarehouse": "Data Warehouse",
+			"tagAnalytics": "Analysen",
+			"premiumBadge": "Premium",
+			"taskRunsHeading": "Auftragsläufe",
+			"backToExportDetails": "Zurück zu Exportdetails"
+		},
+		"usageSyncs": {
+			"pageHeading": "Verbrauchs-Syncs",
+			"paginationUnit": "Verbrauchsdatensätze",
+			"notSynced": "Noch keine Syncs",
+			"entityName": "Verbrauchsdatensatz",
+			"emptyDescription": "Noch keine Verbrauchsdatensätze. Cloud-Marketplace verbinden und Abo verknüpfen, um Verbrauchs-Syncs zu sehen.",
+			"errors": {
+				"fetchFailed": "Laden der Verbrauchsdatensätze fehlgeschlagen"
+			},
+			"columns": {
+				"subscription": "Abo",
+				"customer": "Kunde",
+				"plan": "Plan",
+				"amount": "Betrag",
+				"currency": "Währung",
+				"periodStart": "Zeitraumbeginn",
+				"periodEnd": "Zeitraumende",
+				"syncs": "Syncs"
+			},
+			"filterLabels": {
+				"customerId": "Kunden-ID",
+				"subscriptionId": "Abo-ID",
+				"periodStart": "Zeitraumbeginn",
+				"periodEnd": "Zeitraumende"
+			},
+			"sortLabels": {
+				"createdAt": "Erstellt am",
+				"periodStart": "Zeitraumbeginn",
+				"periodEnd": "Zeitraumende"
+			},
+			"drawer": {
+				"title": "Syncs",
+				"empty": "Noch keine Syncs.",
+				"synced": "Synchronisiert",
+				"skipped": "Übersprungen"
+			}
+		},
+		"integrations": {
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Verbindungen. Zugriff beim Mandanten-Admin anfragen.",
+			"pageHeading": "Integrationen",
+			"availableSection": "Verfügbar",
+			"premiumAddonsSection": "Premium-Add-ons",
+			"previewConnectionName": "Vorschau-Verbindung",
+			"badgeConnected": "Verbunden",
+			"badgePremium": "Premium",
+			"docsLink": "Doku",
+			"openDocsTitle": "{{name}}-Doku öffnen",
+			"disconnectTitle": "{{name}} trennen?",
+			"disconnectDescription": "Die Verbindung wird entfernt. Sie lässt sich auf der Integrationsseite jederzeit neu herstellen.",
+			"disconnect": "Trennen",
+			"disconnecting": "Wird getrennt…",
+			"notFound": "Integration nicht gefunden",
+			"comingSoon": "Demnächst",
+			"addConnection": "Verbindung hinzufügen",
+			"connectedAccountsTitle": "Verbundene Konten",
+			"deleteConnectionConfirmTitle": "Verbindung „{{name}}“ wirklich löschen?",
+			"deleteConnectionIrreversible": "Dies kann nicht rückgängig gemacht werden.",
+			"deleteConnection": "Verbindung löschen",
+			"toastDisconnected": "{{name}} getrennt",
+			"toastDisconnectFailed": "Trennen fehlgeschlagen",
+			"toastPreviewDisconnectMock": "Nur Vorschau — die Verbindung ist simuliert.",
+			"toastConnectionDeleted": "Verbindung gelöscht",
+			"toastConnectionDeleteFailed": "Löschen der Verbindung fehlgeschlagen",
+			"catalog": {
+				"tags": {
+					"payments": "Zahlungen",
+					"invoices": "Rechnungen",
+					"crm": "CRM",
+					"sales": "Vertrieb",
+					"marketing": "Marketing",
+					"customerService": "Kundenservice",
+					"accounting": "Buchhaltung",
+					"payment": "Zahlung",
+					"invoiceCustomer": "Rechnungskunde",
+					"marketplace": "Marketplace",
+					"usageMetering": "Verbrauchsmessung"
+				},
+				"mode": {
+					"test": "Testmodus"
+				},
+				"stripe": {
+					"name": "Stripe",
+					"description": "Rechnungen senden, Steuern berechnen und Zahlungen einziehen über unsere native Stripe-Anbindung.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": ["Die Flexprice-App für Stripe ermöglicht Rechnungsstellung, Steuererhebung und Zahlung über Stripe."]
+						},
+						"stripeInvoicing": {
+							"title": "Stripe-Rechnungen",
+							"paragraphs": [
+								"Rechnungen direkt aus Flexprice über Stripe Invoicing erstellen und senden und Zahlungen automatisch einziehen."
+							]
+						},
+						"automaticTax": {
+							"title": "Automatische Steuerberechnung",
+							"paragraphs": [
+								"Stripe Tax verarbeitet komplexe Steuerregeln und -sätze für jede Region. Die Integration sorgt für genaue, aktuelle Steuerberechnungen auf jeder Rechnung und senkt Compliance-Risiken."
+							]
+						},
+						"securePayments": {
+							"title": "Sichere und flexible Zahlungen",
+							"paragraphs": [
+								"Zahlungen schnell und sicher über das bewährte Zahlungsgateway von Stripe einziehen. Ihre Kunden wählen aus verschiedenen Zahlungsarten - Kreditkarte, ACH und mehr. Das verbessert das Kundenerlebnis und beschleunigt den Zahlungseingang."
+							]
+						}
+					}
+				},
+				"razorpay": {
+					"name": "Razorpay",
+					"description": "Zahlungen annehmen, verarbeiten und auszahlen über unsere native Razorpay-Anbindung.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für Razorpay ermöglicht Rechnungsstellung, Steuerberechnung und Zahlungseinzug direkt über Razorpay. Sie lässt sich nahtlos in Flexprice (oder Ihr Abrechnungssystem) einbinden und vereinfacht Ihre Zahlungsabläufe."
+							]
+						},
+						"razorpayInvoicing": {
+							"title": "Razorpay-Rechnungen",
+							"paragraphs": [
+								"Rechnungen mit wenigen Klicks direkt aus Flexprice über Razorpay erstellen und senden. Der Zahlungseinzug lässt sich automatisieren, das spart manuelles Nachfassen."
+							]
+						},
+						"automaticTax": {
+							"title": "Automatische Steuerberechnung",
+							"paragraphs": [
+								"Razorpay unterstützt regionale Steuerregeln (z. B. GST in Indien). Die Integration sorgt für genaue, aktuelle Steuersätze auf jeder Rechnung und reduziert Compliance-Risiken und manuelle Berechnungen."
+							]
+						},
+						"securePayments": {
+							"title": "Sichere und flexible Zahlungen",
+							"paragraphs": [
+								"Zahlungen schnell und sicher über das bewährte Zahlungsgateway von Razorpay einziehen. Ihre Kunden wählen aus verschiedenen Zahlungsarten - Kreditkarte, Debitkarte, Netbanking, UPI und Wallets. Das verbessert das Zahlungserlebnis und beschleunigt den Zahlungseingang."
+							]
+						}
+					}
+				},
+				"chargebee": {
+					"name": "Chargebee",
+					"description": "Rechnungen und Gebühren/Preise zwischen Flexprice und Chargebee synchronisieren.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für Chargebee synchronisiert Rechnungen und Gebühren/Preise nahtlos zwischen Flexprice und Chargebee und vereinfacht Ihre Abrechnungsabläufe."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": ["Rechnungen von Flexprice nach Chargebee synchronisieren, damit Ihr Abrechnungssystem immer aktuell ist."]
+						},
+						"chargePriceSync": {
+							"title": "Gebühren- und Preis-Sync",
+							"paragraphs": [
+								"Gebühren und Preise zwischen Flexprice und Chargebee synchronisieren, damit Ihre Abrechnungsdaten einheitlich bleiben."
+							]
+						}
+					}
+				},
+				"hubspot": {
+					"name": "Hubspot",
+					"description": "Hubspot ist eine Plattform für CRM, Vertrieb, Marketing und Kundenservice.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für HubSpot synchronisiert Deals, Rechnungen, Kunden und Zahlungen nahtlos zwischen HubSpot und Flexprice."
+							]
+						},
+						"dealLineItems": {
+							"title": "Sync von Deal-Positionen",
+							"paragraphs": [
+								"Deal-Positionen automatisch von HubSpot nach Flexprice synchronisieren, für genaue Umsatzverfolgung und Abrechnung."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": ["Rechnungen von Flexprice an HubSpot übertragen, damit Ihr CRM aktuelle Abrechnungsdaten enthält."]
+						},
+						"customerSync": {
+							"title": "Kunden-Sync",
+							"paragraphs": ["Kundendaten zwischen HubSpot und Flexprice synchronisieren, für einen einheitlichen Datenbestand."]
+						},
+						"paymentsSync": {
+							"title": "Zahlungs-Sync",
+							"paragraphs": ["Zahlungsdaten auf beiden Plattformen synchron halten, für genaue Finanzberichte."]
+						},
+						"revenueReporting": {
+							"title": "Umsatzberechnung in HubSpot",
+							"paragraphs": ["HubSpot-Berichte mit genauen, aus Flexprice synchronisierten Umsatzdaten nutzen."]
+						}
+					}
+				},
+				"salesforce": {
+					"name": "Salesforce",
+					"description": "Salesforce ist eine Plattform für Kundenbeziehungsmanagement (CRM)."
+				},
+				"paypal": {
+					"name": "PayPal",
+					"description": "PayPal ist ein Online-Bezahlsystem für Geldtransfers im Internet."
+				},
+				"zoho": {
+					"name": "Zoho",
+					"description": "Mit der Zoho-Books-Integration erledigen Sie wichtige Buchhaltungsaufgaben direkt in Flexprice.",
+					"sections": {
+						"createCustomer": {
+							"title": "Kunden in Zoho Books anlegen",
+							"paragraphs": [
+								"Kunden in Zoho Books automatisch anlegen oder aktualisieren, sobald sie in Flexprice hinzugefügt oder geändert werden."
+							]
+						},
+						"createInvoice": {
+							"title": "Rechnung in Zoho Books erstellen",
+							"paragraphs": [
+								"Zoho-Books-Rechnungen nahtlos aus Flexprice-Verbrauchsdaten oder Abrechnungsauslösern erstellen, mit weniger Handarbeit."
+							]
+						},
+						"transformInvoice": {
+							"title": "Flexprice-Rechnung in Zoho-Books-Rechnung umwandeln",
+							"paragraphs": [
+								"Ein Flexprice-Rechnungsobjekt in das Rechnungsformat von Zoho Books umwandeln - für einfachen Datenfluss und korrekte Daten."
+							]
+						}
+					}
+				},
+				"quickbooks": {
+					"name": "QuickBooks",
+					"description": "Pläne, Kunden und Rechnungen von Flexprice nach QuickBooks Online synchronisieren, für eine reibungslose Buchhaltung.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die QuickBooks-Integration synchronisiert in eine Richtung, von Flexprice nach QuickBooks Online. Pläne, Kunden und Rechnungen werden automatisch übertragen und halten Ihre Buchhaltung aktuell."
+							]
+						},
+						"planPriceSync": {
+							"title": "Plan-/Preis-Sync",
+							"paragraphs": [
+								"QuickBooks-Artikel (Typ Service) automatisch anlegen, wenn Pläne in Flexprice erstellt werden. Jeder Preis wird einem QuickBooks-Artikel zugeordnet, für korrekte Rechnungspositionen."
+							]
+						},
+						"customerSync": {
+							"title": "Kunden-Sync",
+							"paragraphs": [
+								"Kunden werden beim Rechnungs-Sync automatisch in QuickBooks angelegt. Synchronisiert werden Kundendaten wie Name, E-Mail und Rechnungsadresse."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": [
+								"Rechnungen automatisch von Flexprice nach QuickBooks Online synchronisieren. Rechnungspositionen werden QuickBooks-Artikeln zugeordnet, für eine korrekte Buchhaltung."
+							]
+						},
+						"tokenRefresh": {
+							"title": "Automatische Token-Erneuerung",
+							"paragraphs": [
+								"Abgelaufene OAuth-Tokens erneuert das Backend automatisch. So läuft der Sync ohne manuelles Eingreifen weiter."
+							]
+						}
+					}
+				},
+				"nomod": {
+					"name": "Nomod",
+					"description": "Rechnungen senden und Zahlungen über Zahlungslinks von Nomod einziehen.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für Nomod ermöglicht Rechnungsstellung und Zahlungseinzug über Nomod-Zahlungslinks. Sie lässt sich nahtlos in Flexprice einbinden und vereinfacht Ihre Zahlungsabläufe."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": [
+								"Rechnungen mit Nomod-Zahlungslinks direkt aus Flexprice erstellen und senden. Der Zahlungseinzug lässt sich über die Zahlungslinks automatisieren."
+							]
+						},
+						"paymentLinks": {
+							"title": "Zahlungslinks",
+							"paragraphs": [
+								"Sichere Zahlungslinks für Ihre Rechnungen mit Nomod erstellen. Ihre Kunden zahlen schnell und sicher mit den von Nomod unterstützten Zahlungsarten."
+							]
+						},
+						"webhooks": {
+							"title": "Webhook-Integration",
+							"paragraphs": [
+								"Benachrichtigungen zu Rechnungen und Zahlungslinks in Echtzeit per Webhook erhalten, z. B. zu Zahlungsstatus und Rechnungserstellung."
+							]
+						}
+					}
+				},
+				"moyasar": {
+					"name": "Moyasar",
+					"description": "Rechnungen senden und Zahlungen über das Zahlungsgateway Moyasar einziehen.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für Moyasar ermöglicht Rechnungsstellung und Zahlungseinzug über das Zahlungsgateway Moyasar. Sie lässt sich nahtlos in Flexprice einbinden und vereinfacht Ihre Zahlungsabläufe."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": [
+								"Rechnungen direkt aus Flexprice über Moyasar erstellen und senden. Der Zahlungseinzug lässt sich über das Zahlungsgateway Moyasar automatisieren."
+							]
+						},
+						"securePayments": {
+							"title": "Sichere Zahlungen",
+							"paragraphs": [
+								"Zahlungen schnell und sicher über das Zahlungsgateway Moyasar einziehen. Ihre Kunden wählen aus verschiedenen Zahlungsarten. Das verbessert das Kundenerlebnis und beschleunigt den Zahlungseingang."
+							]
+						},
+						"webhooks": {
+							"title": "Webhook-Integration",
+							"paragraphs": [
+								"Benachrichtigungen zu Zahlungsereignissen in Echtzeit per Webhook erhalten. Event payment_paid abonnieren, um den Zahlungsstatus zu verfolgen."
+							]
+						}
+					}
+				},
+				"paddle": {
+					"name": "Paddle",
+					"description": "Rechnungen senden und Zahlungen über das Zahlungsgateway Paddle einziehen.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Die Flexprice-App für Paddle ermöglicht Rechnungsstellung und Zahlungseinzug über das Zahlungsgateway Paddle. Sie lässt sich nahtlos in Flexprice einbinden und vereinfacht Ihre Zahlungsabläufe."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": [
+								"Rechnungen direkt aus Flexprice über Paddle erstellen und senden. Der Zahlungseinzug lässt sich über das Zahlungsgateway Paddle automatisieren."
+							]
+						},
+						"securePayments": {
+							"title": "Sichere Zahlungen",
+							"paragraphs": [
+								"Zahlungen schnell und sicher über das Zahlungsgateway Paddle einziehen. Ihre Kunden wählen aus verschiedenen Zahlungsarten. Das verbessert das Kundenerlebnis und beschleunigt den Zahlungseingang."
+							]
+						},
+						"webhooksPaddle": {
+							"title": "Webhook-Integration",
+							"paragraphs": [
+								"Benachrichtigungen zu Zahlungsereignissen in Echtzeit per Webhook erhalten. Event transactions.completed abonnieren, um den Zahlungsstatus zu verfolgen."
+							]
+						}
+					}
+				},
+				"whop": {
+					"name": "Whop",
+					"description": "Rechnungen nach Whop synchronisieren, mit automatischer Aktualisierung des Zahlungsstatus.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Mit der Whop-Integration übertragen Sie Rechnungen direkt als einmalige send_invoice-Zahlungen an Whop. Kunden zahlen auf der von Whop gehosteten Checkout-Seite, und Flexprice wird bei Zahlungseingang automatisch aktualisiert."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": [
+								"Bei aktivem Rechnungs-Sync erstellt Flexprice für jede finalisierte Rechnung automatisch eine entsprechende Rechnung in Whop. Die Integration stellt sicher, dass Ihr Whop-Produkt existiert (und legt es bei Bedarf an).",
+								"Sie können eine Whop-Rechnung auch in Flexprice als bezahlt markieren. Dabei wird die Whop-API mark_paid in Ihrem Namen aufgerufen."
+							]
+						},
+						"webhooks": {
+							"title": "Webhooks",
+							"paragraphs": [
+								"Flexprice-Webhook-URL in den Whop-Entwicklereinstellungen eintragen, invoice.paid abonnieren und dasselbe Webhook-Signatur-Secret in Flexprice verwenden. Löst Whop dieses Event aus, prüft Flexprice die Signatur, markiert die zugehörige Rechnung als bezahlt und erfasst die Zahlung."
+							]
+						}
+					}
+				},
+				"tabs": {
+					"name": "Tabs",
+					"description": "Rechnungen mit Ihrem Tabs-API-Key nach Tabs synchronisieren.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Mit der Tabs-Integration übertragen Sie Rechnungen über Ihren Tabs-API-Key direkt an Tabs. Zum Start Verbindungsname, API-Key und Rechnungs-Sync konfigurieren."
+							]
+						},
+						"invoiceSync": {
+							"title": "Rechnungs-Sync",
+							"paragraphs": ["Bei aktivem Rechnungs-Sync überträgt Flexprice finalisierte Rechnungen automatisch an Tabs."]
+						}
+					}
+				},
+				"aws_marketplace": {
+					"name": "AWS Marketplace",
+					"description": "Gemessenen Verbrauch an AWS Marketplace melden, damit Ihre AWS-Käufer nach Verbrauch abgerechnet werden.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Flexprice meldet den bereits gemessenen Verbrauch in Ihrem Namen an AWS Marketplace. Verbinden Sie die IAM-Rolle für Marketplace-Metering aus Ihrem AWS-Konto, und Flexprice sendet BatchMeterUsage für jede registrierte Vereinbarung."
+							]
+						},
+						"setup": {
+							"title": "Einrichtung",
+							"paragraphs": [
+								"IAM-Rolle in Ihrem AWS-Konto mit der im Verbindungsbereich gezeigten IAM-Policy und Trust-Policy erstellen. Die Trust-Policy erlaubt dem AWS-Konto von Flexprice, die Rolle zu übernehmen, beschränkt auf eine eindeutige externe ID. Die Role ARN in Flexprice einfügen und speichern — Flexprice prüft die Rolle durch Übernahme, bevor die Verbindung gespeichert wird."
+							]
+						},
+						"usageReporting": {
+							"title": "Verbrauchsmeldung",
+							"paragraphs": [
+								"Nach dem Verbinden summiert ein stündlicher Job den Verbrauch je Vereinbarung und meldet ihn über BatchMeterUsage an AWS. Ein täglicher Abgleich dient als Absicherung."
+							]
+						}
+					}
+				},
+				"gcp_marketplace": {
+					"name": "GCP Marketplace",
+					"description": "Gemessenen Verbrauch an GCP Marketplace melden, damit Ihre GCP-Käufer nach Verbrauch abgerechnet werden.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Flexprice meldet den bereits gemessenen Verbrauch in Ihrem Namen an GCP Marketplace. Flexprice authentifiziert sich per Workload Identity Federation bei Ihrem GCP-Projekt — ein langlebiger GCP-Schlüssel wird nie gespeichert — und sendet den Verbrauchsbericht für jedes registrierte GCP-Entitlement."
+							]
+						},
+						"setup": {
+							"title": "Einrichtung",
+							"paragraphs": [
+								"Das im Verbindungsbereich gezeigte Setup-Skript in der Cloud Shell Ihres GCP-Projekts ausführen. Es erstellt einen Workload-Identity-Pool, der der AWS-Identität von Flexprice vertraut, und einen Service-Account, der nur Verbrauch melden darf. Die erzeugte Credentials-Datei in Flexprice einfügen und speichern — Flexprice prüft die Verbindung vor dem Speichern durch Austausch gegen ein echtes Token."
+							]
+						},
+						"usageReporting": {
+							"title": "Verbrauchsmeldung",
+							"paragraphs": [
+								"Nach dem Verbinden summiert ein geplanter Job den Verbrauch je GCP-Entitlement und meldet ihn über services.report der Service Control API an GCP."
+							]
+						}
+					}
+				},
+				"azure_marketplace": {
+					"name": "Azure Marketplace",
+					"description": "Gemessenen Verbrauch an Azure Marketplace melden, damit Ihre Azure-Käufer nach Verbrauch abgerechnet werden.",
+					"sections": {
+						"overview": {
+							"title": "Übersicht",
+							"paragraphs": [
+								"Flexprice meldet den bereits gemessenen Verbrauch in Ihrem Namen an Azure Marketplace. Verbinden Sie eine in Ihrem Azure-Mandanten registrierte Entra-ID-App, und Flexprice sendet das Verbrauchs-Event für jedes registrierte Abo."
+							]
+						},
+						"setup": {
+							"title": "Einrichtung",
+							"paragraphs": [
+								"App in Ihrem Microsoft-Entra-ID-Mandanten registrieren und ein Client Secret dafür erzeugen. Mandanten-ID und Anwendungs-ID der App müssen auf der Seite „Technical Configuration“ jedes Angebots eingetragen sein, dessen Verbrauch gemeldet werden soll. Mandanten-ID, Client-ID und Client Secret in Flexprice einfügen und speichern. Flexprice prüft die Zugangsdaten durch Anfordern eines Access Tokens, bevor die Verbindung gespeichert wird."
+							]
+						},
+						"usageReporting": {
+							"title": "Verbrauchsmeldung",
+							"paragraphs": [
+								"Nach dem Verbinden meldet ein geplanter Job den Verbrauch je Abo an die Usage Event API von Azure Marketplace."
+							]
+						}
+					}
+				}
+			}
+		},
+		"oauthCallback": {
+			"authorizationFailed": "❌ Autorisierung fehlgeschlagen",
+			"redirectingToIntegrations": "Zurück zu den Integrationen...",
+			"completingAuthorization": "{{provider}}-Autorisierung wird abgeschlossen...",
+			"exchangingTokens": "🔒 Autorisierungscode wird sicher gegen Tokens getauscht"
+		},
+		"revenue": {
+			"pageHeading": "Umsatz",
+			"metricNetRevenue": "Nettoumsatz",
+			"metricContractRevenue": "Vertragsumsatz",
+			"metricUsageRevenue": "Verbrauchsumsatz",
+			"metricVoiceMinutes": "Gesprächsminuten",
+			"metricCostPerMinute": "Kosten / Minute",
+			"emptyRangeTitle": "Keine Daten im Zeitraum",
+			"emptyRangeBody": "Für diese Statistik liegen im gewählten Zeitraum nicht genug Umsatzdaten vor.",
+			"viewLatestData": "Neueste Daten anzeigen",
+			"searchCustomersPlaceholder": "Kunden suchen...",
+			"colCustomer": "Kunde",
+			"colCurrency": "Währung",
+			"noSearchMatches": "Keine passenden Kunden gefunden.",
+			"loadingEllipsis": "...",
+			"filterThisMonth": "Dieser Monat",
+			"filterThisQuarter": "Dieses Quartal",
+			"filterThisYear": "Dieses Jahr",
+			"filterLastMonth": "Letzter Monat",
+			"filterLastQuarter": "Letztes Quartal",
+			"filterLastYear": "Letztes Jahr"
+		}
+	},
+	"integrations": {
+		"stripe": {
+			"description": "Stripe-Integration mit den nötigen Zugangsdaten konfigurieren.",
+			"connectionPlaceholder": "z. B. Stripe Produktion, Stripe Test",
+			"connectionNameHint": "Anzeigename für diese Stripe-Verbindung",
+			"secretKeyLabel": "Secret Key",
+			"secretKeyPlaceholder": "sk_...",
+			"secretKeyHint": "Ihr Stripe Secret Key aus dem Bereich „API keys“",
+			"pullFromStripe": "Aus Stripe abrufen",
+			"pushToStripe": "An Stripe übertragen",
+			"customerSyncHint": "An Stripe übertragen. Nötig für Stripe Tax — für Kunden, die in Stripe nicht existieren, ist keine Steuerberechnung möglich.",
+			"webhookSecretDescription": "Das Webhook-Secret, das Stripe nach Einrichtung des Webhook-Endpunkts anzeigt",
+			"webhookSecretPlaceholder": "whsec_...",
+			"webhookIntro": "Diese Webhook-URL im Stripe-Dashboard eintragen, um Event-Benachrichtigungen zu erhalten:",
+			"webhookEventsIntro": "Passend zur Sync-Konfiguration diese Events im Stripe-Dashboard abonnieren:",
+			"labels": {
+				"customers": "Kunden",
+				"plans": "Pläne",
+				"invoices": "Rechnungen",
+				"prices": "Preise",
+				"subscriptions": "Abos"
+			},
+			"toast": {
+				"stripeCreated": "Stripe-Verbindung erstellt",
+				"stripeUpdated": "Stripe-Verbindung aktualisiert"
+			}
+		}
+	},
+	"environment": {
+		"types": {
+			"sandbox": "Sandbox",
+			"production": "Produktion",
+			"sandboxDescription": "Für Entwicklung und Tests",
+			"productionDescription": "Für den Produktivbetrieb"
+		},
+		"copy": {
+			"title": "Umgebung kopieren",
+			"fallbackDescription": "Gesamte veröffentlichte Konfiguration in eine Umgebung kopieren.",
+			"introBeforeBadge": "Kopie von",
+			"intoNew": "in eine neue Umgebung.",
+			"intoSelected": "in die gewählte Umgebung.",
+			"cleanupTitle": "Vor dem Kopieren aufräumen",
+			"cleanupBodyLead": "Alle aktiven Features und Pläne werden unverändert kopiert. Nicht Benötigtes ",
+			"cleanupBefore": "vorher",
+			"cleanupBodyTrail": " archivieren oder entfernen.",
+			"copyIntoLabel": "Kopieren nach",
+			"selectTargetPlaceholder": "Zielumgebung wählen",
+			"createNewOption": "Neue Umgebung erstellen",
+			"createNewOptionDescription": "Für die Kopie wird eine neue Umgebung erstellt",
+			"newEnvironmentName": "Name der neuen Umgebung",
+			"namePlaceholder": "z. B. Staging, Produktionskopie",
+			"typeLabel": "Typ",
+			"typePlaceholder": "Umgebungstyp wählen",
+			"whatCopiedHeading": "Was wird kopiert",
+			"featuresTitle": "Alle aktiven Features",
+			"featuresDescription": "Statische, boolesche und verbrauchsbasierte Features samt Zählern",
+			"plansTitle": "Alle aktiven Pläne",
+			"plansDescription": "Mit allen Preisen, Leistungen und Credit-Zuteilungen des Plans",
+			"excludedLead": "Entwürfe, archivierte Objekte, Kunden, Abos, Rechnungen und Wallet-Salden werden ",
+			"excludedBold": "nicht",
+			"excludedTail": " kopiert.",
+			"noteAsyncNewEnv": "Die Umgebung wird sofort erstellt. Features und Pläne werden im Hintergrund kopiert und erscheinen nach einigen Sekunden.",
+			"noteAsyncOnly": "Features und Pläne werden im Hintergrund kopiert und erscheinen nach einigen Sekunden.",
+			"copyingEllipsis": "Kopieren...",
+			"buttonCopy": "Umgebung kopieren",
+			"toastStarted": "Kopieren gestartet — Features und Pläne werden im Hintergrund kopiert.",
+			"toastCloneFailed": "Kopieren der Umgebung fehlgeschlagen",
+			"errorNameRequired": "Name der Umgebung erforderlich",
+			"errorNoSource": "Keine Quellumgebung gewählt"
+		},
+		"creator": {
+			"title": "Umgebung erstellen",
+			"description": "Neue Umgebung für Ihre Anwendung erstellen",
+			"nameLabel": "Name",
+			"namePlaceholder": "Name der Umgebung eingeben",
+			"typeLabel": "Typ",
+			"typePlaceholder": "Umgebungstyp wählen",
+			"sandboxCancellationNote": "Sandbox-Abos werden nach {{days}} Tagen automatisch gekündigt",
+			"productionBodyLine1": "Produktionsumgebungen erfordern eine Freigabe.",
+			"productionContactPrompt": "Kontakt aufnehmen:",
+			"brandSlack": "Slack",
+			"brandEmail": "E-Mail",
+			"bookACall": "Termin buchen",
+			"ariaSlackContact": "Kontakt per Slack",
+			"ariaEmailContact": "Kontakt per E-Mail",
+			"ariaBookCall": "Termin buchen",
+			"slackAlt": "Slack",
+			"toastCreated": "Umgebung erstellt",
+			"toastCreateFailed": "Erstellen der Umgebung fehlgeschlagen",
+			"errorNameRequired": "Name der Umgebung erforderlich",
+			"errorCreateUnknown": "Erstellen der Umgebung fehlgeschlagen",
+			"savingEllipsis": "Erstellen...",
+			"submitCreate": "Umgebung erstellen"
+		},
+		"editor": {
+			"title": "Umgebung umbenennen",
+			"description": "Namen dieser Umgebung ändern",
+			"nameLabel": "Name",
+			"namePlaceholder": "Name der Umgebung eingeben",
+			"savingEllipsis": "Speichern...",
+			"submitSave": "Speichern",
+			"toastUpdated": "Umgebung aktualisiert",
+			"toastUpdateFailed": "Aktualisieren der Umgebung fehlgeschlagen",
+			"errorNameRequired": "Name der Umgebung erforderlich",
+			"errorNoEnvironment": "Keine Umgebung gewählt",
+			"errorUpdateUnknown": "Aktualisieren der Umgebung fehlgeschlagen"
+		},
+		"selector": {
+			"noneAvailable": "Keine Umgebungen verfügbar",
+			"noEnvironment": "Keine Umgebung",
+			"fallbackTenantLetters": "UN",
+			"unknownTenant": "Unbekannt",
+			"addEnvironment": "Umgebung hinzufügen",
+			"copyEnvironment": "Umgebung kopieren",
+			"renameAria": "{{name}} umbenennen",
+			"suspendedTitle": "Umgebung gesperrt",
+			"suspendedDescription": "Diese Umgebung ist vorübergehend geschlossen. Zum Fortfahren Kontakt aufnehmen.",
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Umgebungen"
+		},
+		"restrictedBanner": {
+			"productionAccount": "Produktionsumgebung",
+			"sandboxAccount": "Sandbox",
+			"grace": "Ihre {{envType}} ist noch {{count}} {{dayWord}} aktiv. Für die weitere Nutzung ",
+			"dayWordOne": "Tag",
+			"dayWordPlural": "Tage",
+			"contactUs": "Kontakt aufnehmen",
+			"suspended": "Ihre {{envType}} ist vorübergehend geschlossen. Zum Fortfahren "
+		}
+	},
+	"debug": {
+		"tooltipTitle": "Verbrauchsbasierte Preise live testen",
+		"sampleEventsCreated": "Beispiel-Events erstellt",
+		"loading": "Laden...",
+		"titleStreamSamples": "Beispiel-Events streamen",
+		"noCustomers": "Keine Kunden gefunden. Zuerst einen Kunden erstellen.",
+		"needSubscriptionLead": "Abo zuweisen für Beispiel-Events an",
+		"eventsFiredSentence": "{{count}} Events wurden für ",
+		"eventsFiredMiddle": " im Plan ",
+		"eventsFiredTrailing": " ausgelöst.",
+		"viewEvents": "Events anzeigen",
+		"streamAgain": "Erneut streamen",
+		"streamIntro": "Zähler, Abrechnung und Leistungen in Echtzeit erleben. Beispiel-Events werden für ",
+		"planBridge": " im Plan ",
+		"planEnd": " ausgelöst.",
+		"progress": "{{current}} von {{total}} Events ausgelöst",
+		"streaming": "Streamen...",
+		"startStreaming": "Streaming starten"
+	},
+	"saml": {
+		"tabs": {
+			"saml": "SAML SSO"
+		},
+		"config": {
+			"title": "SAML Single Sign-on",
+			"description": "Ihr Team meldet sich über Ihren Identity Provider statt mit Passwort an.",
+			"onboardingOrder": "Metadaten-URL unten in Ihren Identity Provider kopieren und dort zuerst die App erstellen. Danach die Felder unten mit den erhaltenen Werten ausfüllen.",
+			"metadataUrlLabel": "SP-Metadaten-URL",
+			"metadataUrlDescription": "Beim Erstellen der App im Identity Provider einfügen.",
+			"copyMetadataUrl": "Metadaten-URL kopieren",
+			"copiedMetadataUrl": "Metadaten-URL kopiert",
+			"enabled": "SAML SSO aktivieren",
+			"enabledDescription": "SSO für diesen Mandanten einschalten. Anmeldung erst nach Freigabe durch Flexprice möglich.",
+			"statusApproved": "Freigegeben",
+			"statusPending": "Freigabe durch Flexprice ausstehend",
+			"statusDescription": "Flexprice prüft und genehmigt den SSO-Zugang je Mandant, unabhängig vom Schalter oben.",
+			"enforceSso": "SSO bei Anmeldung erzwingen",
+			"enforceSsoWarning": "Deaktiviert die Passwort-Anmeldung für alle in diesem Mandanten außer Super-Admins.",
+			"idpEntityId": "IdP-Entity-ID",
+			"idpEntityIdDescription": "Muss mit dem Issuer in der SAML-Assertion übereinstimmen.",
+			"idpEntityIdPlaceholder": "https://idp.example.com/metadata",
+			"idpSsoUrl": "IdP-SSO-URL",
+			"idpSsoUrlDescription": "Muss eine absolute https://-URL sein. http:// ist nur für localhost / 127.0.0.1 / ::1 erlaubt.",
+			"idpSsoUrlPlaceholder": "https://idp.example.com/sso",
+			"idpCertificate": "IdP-Zertifikat",
+			"idpCertificateDescription": "PEM-codiertes X.509-Zertifikat, beginnt mit -----BEGIN CERTIFICATE-----.",
+			"idpCertificatePlaceholder": "-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----",
+			"emailAttribute": "E-Mail-Attribut",
+			"emailAttributeDescription": "Assertion-Attribut mit der E-Mail des Benutzers. Leer lassen, um die NameID zu verwenden.",
+			"emailAttributePlaceholder": "email",
+			"defaultRole": "Standardrolle",
+			"defaultRoleDescription": "Rolle, die Benutzer bei der ersten Anmeldung über SSO erhalten.",
+			"defaultRolePlaceholder": "Rolle wählen",
+			"roleAllReader": "Alles lesen",
+			"roleAllWriter": "Alles schreiben",
+			"validation": {
+				"idpEntityIdRequired": "IdP-Entity-ID bei aktivem SAML SSO erforderlich",
+				"idpSsoUrlRequired": "IdP-SSO-URL bei aktivem SAML SSO erforderlich",
+				"idpSsoUrlInvalid": "IdP-SSO-URL muss eine absolute https://-URL sein (http:// nur für localhost erlaubt)",
+				"idpCertificateRequired": "IdP-Zertifikat bei aktivem SAML SSO erforderlich",
+				"defaultRoleRequired": "Standardrolle bei aktivem SAML SSO erforderlich"
+			},
+			"saveSuccess": "SAML-SSO-Einstellungen gespeichert",
+			"saveSuccessPendingApproval": "Gespeichert. Anmeldung erst nach Freigabe durch Flexprice möglich.",
+			"saveError": "Speichern der SAML-SSO-Einstellungen fehlgeschlagen",
+			"saveErrorForbidden": "SAML SSO kann nur ein Super-Admin-Benutzer konfigurieren. Mit einem Super-Admin-API-Key lässt sich die Anmeldung nicht ändern.",
+			"saveErrorDisabled": "Diese Installation bietet kein SSO.",
+			"ssoLoginUrlLabel": "SSO-Anmeldelink",
+			"ssoLoginUrlDescription": "Link mit Ihrem Team teilen. Er führt zur Anmeldung direkt zu Ihrem Identity Provider.",
+			"copySsoLoginUrl": "SSO-Anmeldelink kopieren",
+			"copiedSsoLoginUrl": "SSO-Anmeldelink kopiert",
+			"unsupportedSigning": "Flexprice signiert keine Authentifizierungsanfragen und akzeptiert keine verschlüsselten Assertions. Das Zertifikat oben ist das öffentliche Zertifikat Ihres Identity Providers — Flexprice hat keinen eigenen Signaturschlüssel. Verlangt Ihr Identity Provider signierte Anfragen oder verschlüsselte Assertions, diese Optionen für diese Anwendung ausschalten, sonst schlägt die Anmeldung fehl.",
+			"saveConflict": "Diese Einstellungen wurden zwischenzeitlich von jemand anderem geändert. Die neuesten Werte sind geladen — prüfen und erneut speichern."
+		}
+	},
+	"region": {
+		"dataRegion": "Datenregion",
+		"selectPlaceholder": "Region wählen",
+		"tooltipLearnMore": "Mehr über Regionen erfahren",
+		"dialogTitle": "Welche Region möchten Sie wählen?",
+		"dialogDescription": "Region sorgfältig wählen. Ein späterer Umzug in eine andere Region ist möglich, aber nur manuell, nicht automatisch.",
+		"sectionUs": "Hosting in den USA",
+		"benefitUs1": "Schneller, wenn Sie und Ihre Benutzer in den USA sind",
+		"benefitUs2": "Erleichtert die Einhaltung mancher US-Vorschriften",
+		"benefitUs3": "Gehostet in Oregon, USA (us-west-2)",
+		"sectionIndia": "Hosting in Indien",
+		"benefitIn1": "Schneller, wenn Sie und Ihre Benutzer in Indien sind",
+		"benefitIn2": "Gehostet in Mumbai, Indien (ap-south-1)"
+	}
+}

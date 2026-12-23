@@ -14,6 +14,7 @@ export { AUTH_TEMPLATE, LandingTheme, LandingContentAlign };
 export type { AuthPageConfig, Template2Config, RegionOption, RegionsConfig };
 
 export enum Locale {
+	De = 'de',
 	En = 'en',
 	Ar = 'ar',
 	He = 'he',
@@ -39,7 +40,7 @@ export interface I18nConfig {
 	direction: Direction;
 }
 
-export const SUPPORTED_LOCALES: Locale[] = [Locale.En, Locale.Ar];
+export const SUPPORTED_LOCALES: Locale[] = [Locale.En, Locale.De, Locale.Ar];
 
 export const RTL_LOCALES = new Set<Locale>([Locale.Ar, Locale.He, Locale.Fa, Locale.Ur]);
 
@@ -139,7 +140,9 @@ export const regionsConfig: RegionsConfig = parseRegionsConfig(_authRaw, {
 	selectionEnabled: import.meta.env.VITE_DATA_REGION_SELECTION_ENABLED === 'true',
 });
 export const allowedLocalesConfig: Locale[] = parseAllowedLocales(_authRaw);
-export const i18nConfig: I18nConfig = parseI18nConfig(import.meta.env.VITE_DEFAULT_LOCALE);
+// First of the browser's preferred languages that is available, e.g. de for de-AT
+const browserLocale = navigator.languages.map((l) => l.split('-')[0]).find((l) => allowedLocalesConfig.includes(l as Locale));
+export const i18nConfig: I18nConfig = parseI18nConfig(import.meta.env.VITE_DEFAULT_LOCALE || browserLocale);
 
 /** Returns the app's active brand config. Not a React hook — safe to call anywhere. */
 export function useBrand(): BrandConfig {

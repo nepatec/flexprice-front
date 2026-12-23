@@ -6,6 +6,7 @@ import { SubscriptionLineItemOverrideRequest, getPriceOverridesSummary } from '@
 import { Button, Chip } from '@/components/atoms';
 import { AlertCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	prices: Price[];
@@ -94,7 +95,7 @@ const SubscriptionWithOverrides: FC<Props> = ({ prices, onCreateSubscription, cl
 													{price.meter?.name || price.description || t('organisms.subscriptionWithOverrides.chargeFallback')}
 												</span>
 												<span className='text-info-strong font-medium'>
-													{price.currency} {price.amount} → {price.currency} {override.amount || price.amount}
+													{price.currency} {localNum(price.amount)} → {price.currency} {localNum(override.amount || price.amount)}
 												</span>
 											</div>
 											{/* Show package details only when relevant */}

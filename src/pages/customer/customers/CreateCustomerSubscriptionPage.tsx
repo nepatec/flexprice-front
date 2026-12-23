@@ -971,7 +971,7 @@ const CreateCustomerSubscriptionPage: React.FC = () => {
 							{t('subscriptionCreate.sandboxNotice', {
 								date: new Date(
 									new Date(subscriptionState.startDate).getTime() + SANDBOX_AUTO_CANCELLATION_DAYS * 24 * 60 * 60 * 1000,
-								).toLocaleDateString('en-US', SANDBOX_END_DATE_FORMAT),
+								).toLocaleDateString(undefined, SANDBOX_END_DATE_FORMAT),
 								days: SANDBOX_AUTO_CANCELLATION_DAYS,
 							})}
 						</span>

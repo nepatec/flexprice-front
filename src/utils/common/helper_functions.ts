@@ -5,6 +5,7 @@ import { getAllISOCodes } from 'iso-country-currency';
 import { v4 as uuidv4 } from 'uuid';
 import { getCustomCurrencyName, getCustomCurrencySymbol } from './custom_currency';
 import toast from 'react-hot-toast';
+import { localNum } from '@/utils/common/format_number';
 
 export function getCurrencySymbol(currency: string): string {
 	// A tenant-defined currency is not an ISO code, so its symbol comes from config.
@@ -151,7 +152,7 @@ export const getTotalPayableText = (fixedCharges: Price[], usageCharges: Price[]
 	let text = '';
 
 	if (fixedCharges.length > 0) {
-		text += `${getCurrencySymbol(fixedCharges[0].currency)}${recurringTotal}`;
+		text += `${getCurrencySymbol(fixedCharges[0].currency)}${localNum(recurringTotal)}`;
 	}
 
 	if (usageCharges.length > 0) {
@@ -170,7 +171,7 @@ export const getTotalPayableInfo = (fixedCharges: Price[], usageCharges: Price[]
 	let text = '';
 
 	if (fixedCharges.length > 0) {
-		text += `${getCurrencySymbol(fixedCharges[0].currency)}${recurringTotal}`;
+		text += `${getCurrencySymbol(fixedCharges[0].currency)}${localNum(recurringTotal)}`;
 	}
 
 	if (usageCharges.length > 0) {
@@ -187,7 +188,7 @@ export const getTotalPayableInfo = (fixedCharges: Price[], usageCharges: Price[]
 export const formatDateShort = (dateString: string): string => {
 	const date = new Date(dateString);
 	const options: Intl.DateTimeFormatOptions = { month: 'short', day: 'numeric', year: 'numeric' };
-	return date.toLocaleDateString('en-US', options);
+	return date.toLocaleDateString(undefined, options);
 };
 
 /**
@@ -225,12 +226,12 @@ export const calculateTotalCouponDiscount = (
 
 export const formatPayableAmount = (amount: number): string => {
 	if (!Number.isFinite(amount) || amount === 0) {
-		return '0.00';
+		return localNum('0.00');
 	}
 
 	const formatted = amount.toFixed(8).replace(/\.?0+$/, '');
 
-	return formatted.includes('.') ? formatted.replace(/(\.\d)$/, '$10') : `${formatted}.00`;
+	return localNum(formatted.includes('.') ? formatted.replace(/(\.\d)$/, '$10') : `${formatted}.00`);
 };
 
 /**
@@ -293,7 +294,7 @@ export const getCouponBreakdownText = (
 		const discount = calculateCouponDiscount(coupon, originalAmount);
 		if (discount > 0) {
 			if (index > 0) breakdown += ', ';
-			breakdown += `${coupon.name || 'Coupon'}: -${getCurrencySymbol(currency)}${discount.toFixed(2)}`;
+			breakdown += `${coupon.name || 'Coupon'}: -${getCurrencySymbol(currency)}${localNum(discount.toFixed(2))}`;
 		}
 	});
 

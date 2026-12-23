@@ -4,6 +4,7 @@ import CustomerApi from '@/api/CustomerApi';
 import formatDate from '@/utils/common/format_date';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 const fetchCustomer = async (customerId: string) => {
 	return await CustomerApi.getCustomerById(customerId);
@@ -77,7 +78,9 @@ const CustomerCard: React.FC<CustomerCardProps> = ({ customerId, subscriptionDat
 							{subscriptionData && (
 								<>
 									<div className='text-sm font-light text-content-tertiary'>{t('overview.labels.subscriptionAmount')}</div>
-									<div className='text-sm font-normal text-content-heading text-end'>{subscriptionData.display_amount || emptyDisplay}</div>
+									<div className='text-sm font-normal text-content-heading text-end'>
+										{subscriptionData.display_amount ? localNum(subscriptionData.display_amount) : emptyDisplay}
+									</div>
 
 									<div className='text-sm font-light text-content-tertiary'>{t('overview.labels.subscriptionStartDate')}</div>
 									<div className='text-sm font-normal text-content-heading text-end'>

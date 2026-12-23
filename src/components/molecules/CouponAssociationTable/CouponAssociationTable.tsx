@@ -12,6 +12,7 @@ import { CouponAssociation } from '@/models/CouponAssociation';
 import { COUPON_TYPE } from '@/types/common/Coupon';
 import { TrashIcon } from 'lucide-react';
 import { useCurrentUserPermissions } from '@/hooks/useCurrentUserPermissions';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	subscriptionId: string;
@@ -22,8 +23,8 @@ interface Props {
 const formatDiscount = (association: CouponAssociation): string => {
 	const c = association.coupon;
 	if (!c) return '—';
-	if (c.type === COUPON_TYPE.PERCENTAGE) return `${c.percentage_off ?? 0}%`;
-	return `${getCurrencySymbol(c.currency)}${c.amount_off ?? '0.00'}`;
+	if (c.type === COUPON_TYPE.PERCENTAGE) return `${localNum(c.percentage_off ?? 0)}%`;
+	return `${getCurrencySymbol(c.currency)}${localNum(c.amount_off ?? '0.00')}`;
 };
 
 interface RowActionsProps {

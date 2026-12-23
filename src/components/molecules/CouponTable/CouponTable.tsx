@@ -11,6 +11,7 @@ import CouponDrawer from '../CouponDrawer';
 import { RouteNames } from '@/core/routes/Routes';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 export interface CouponTableProps {
 	data: Coupon[];
@@ -49,9 +50,9 @@ const CouponTable: FC<CouponTableProps> = ({ data, onEdit }) => {
 			title: t('coupons.table.discount'),
 			render: (row) => {
 				if (row.type === COUPON_TYPE.FIXED) {
-					return row.amount_off ? `${getCurrencySymbol(row.currency)} ${row.amount_off}` : '—';
+					return row.amount_off ? `${getCurrencySymbol(row.currency)} ${localNum(row.amount_off)}` : '—';
 				} else {
-					return row.percentage_off ? `${row.percentage_off}%` : '—';
+					return row.percentage_off ? `${localNum(row.percentage_off)}%` : '—';
 				}
 			},
 		},

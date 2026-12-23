@@ -1,5 +1,6 @@
 import formatNumber from './format_number';
 import { getCurrencySymbol } from './helper_functions';
+import { localNum } from '@/utils/common/format_number';
 
 interface FormatCurrencyAmountOptions {
 	decimals?: number;
@@ -20,7 +21,7 @@ export function formatCurrencyAmount(
 
 	const decimals = options.decimals ?? 2;
 	const currencySymbol = getCurrencySymbol(currency);
-	const formatted = amount === 0 ? (decimals > 0 ? `0.${'0'.repeat(decimals)}` : '0') : formatNumber(Math.abs(amount), decimals);
+	const formatted = amount === 0 ? (decimals > 0 ? localNum(`0.${'0'.repeat(decimals)}`) : '0') : formatNumber(Math.abs(amount), decimals);
 	const prefix = options.showSign && amount < 0 ? '-' : '';
 
 	return `${prefix}${currencySymbol}${formatted}`;

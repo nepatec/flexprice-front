@@ -3,6 +3,7 @@ import { CreditNoteLineItem } from '@/models/CreditNote';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { FC } from 'react';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	data: CreditNoteLineItem[];
@@ -15,7 +16,7 @@ interface Props {
 }
 
 const formatAmount = (amount: number, currency: string): string => {
-	return `${getCurrencySymbol(currency)}${amount}`;
+	return `${getCurrencySymbol(currency)}${localNum(amount)}`;
 };
 
 const CreditNoteLineItemTable: FC<Props> = ({ data, total_amount, currency, title, sub_total, tax, total_label }) => {
@@ -58,7 +59,7 @@ const CreditNoteLineItemTable: FC<Props> = ({ data, total_amount, currency, titl
 						{sub_total !== undefined && (
 							<div className='flex justify-between'>
 								<span>{t(`${li}.subtotal`)}</span>
-								<span className='text-accent-teal-brand '>{`${getCurrencySymbol(currency ?? '')}${sub_total}`}</span>
+								<span className='text-accent-teal-brand '>{`${getCurrencySymbol(currency ?? '')}${localNum(sub_total)}`}</span>
 							</div>
 						)}
 						{tax !== undefined && (

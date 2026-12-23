@@ -7,6 +7,7 @@ import { RefreshCw, Info } from 'lucide-react';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { useTranslation } from 'react-i18next';
 import LineItemGrantInfo from './LineItemGrantInfo';
+import { localNum } from '@/utils/common/format_number';
 interface Props {
 	data: LineItem[];
 	currency?: string;
@@ -26,7 +27,7 @@ interface Props {
 }
 
 const formatAmount = (amount: number, currency: string): string => {
-	return `${getCurrencySymbol(currency)}${amount}`;
+	return `${getCurrencySymbol(currency)}${localNum(amount)}`;
 };
 
 const SubscriptionPreviewLineItemTable: FC<Props> = ({
@@ -119,7 +120,7 @@ const SubscriptionPreviewLineItemTable: FC<Props> = ({
 										</td>
 									)}
 									<td className='py-4 px-4 text-center text-sm text-content-tertiary'>
-										{item.quantity ? item.quantity : t('common:labels.na')}
+										{item.quantity ? localNum(item.quantity) : t('common:labels.na')}
 									</td>
 									<td className='py-4 px-0 text-end text-sm text-content '>
 										<LineItemGrantInfo item={item}>{formatAmount(item.amount ?? 0, item.currency)}</LineItemGrantInfo>

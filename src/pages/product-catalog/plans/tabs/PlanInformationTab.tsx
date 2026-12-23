@@ -46,12 +46,12 @@ const PlanInformationTab = () => {
 	}, [planData?.metadata]);
 
 	const planDetails = [
-		{ label: 'Name', value: planData?.name },
-		{ label: 'Lookup Key', value: planData?.lookup_key || '--' },
-		{ label: 'Description', value: planData?.description || '--' },
-		{ label: 'Created Date', value: formatDate(planData?.created_at ?? '') },
+		{ label: t('plans.listPage.columns.name'), value: planData?.name },
+		{ label: t('shared.lookupKey'), value: planData?.lookup_key || '--' },
+		{ label: t('shared.description'), value: planData?.description || '--' },
+		{ label: t('plans.information.createdDate', 'Created Date'), value: formatDate(planData?.created_at ?? '') },
 		{
-			label: 'Status',
+			label: t('plans.listPage.columns.status'),
 			value: (
 				<Chip label={formatChips(planData?.status || '')} variant={planData?.status === ENTITY_STATUS.PUBLISHED ? 'success' : 'default'} />
 			),
@@ -65,10 +65,10 @@ const PlanInformationTab = () => {
 			setLocalMetadata(newMetadata);
 			setShowMetadataModal(false);
 			refetchQueries(['fetchPlan', planId]);
-			toast.success('Metadata updated successfully');
+			toast.success(t('plans.detailsPage.metadataUpdated', 'Metadata updated successfully'));
 		} catch (e) {
 			logger.error('Failed to update metadata', e);
-			toast.error('Failed to update metadata');
+			toast.error(t('plans.detailsPage.metadataUpdateFailed', 'Failed to update metadata'));
 		}
 	};
 
@@ -83,7 +83,7 @@ const PlanInformationTab = () => {
 	}
 
 	if (isError || !planData) {
-		toast.error('Error loading plan data');
+		toast.error(t('plans.detailsPage.loadError', 'Error loading plan data'));
 		return null;
 	}
 
@@ -147,7 +147,7 @@ const PlanInformationTab = () => {
 							data={
 								localMetadata && Object.keys(localMetadata).length > 0
 									? Object.entries(localMetadata).map(([key, value]) => ({ label: key, value }))
-									: [{ label: 'No metadata available.', value: '' }]
+									: [{ label: t('plans.information.noMetadata', 'No metadata available.'), value: '' }]
 							}
 							cardStyle='borderless'
 						/>

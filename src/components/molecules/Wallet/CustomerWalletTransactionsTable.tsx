@@ -6,6 +6,7 @@ import { formatDateShort, getCurrencySymbol } from '@/utils/common/helper_functi
 import { FC, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { transactionAmountToneClass } from './transactionStatusTone';
+import { localNum } from '@/utils/common/format_number';
 
 const TX_AMOUNT_PRIMARY = 'text-base font-medium';
 const TX_AMOUNT_SECONDARY = 'text-sm';
@@ -36,7 +37,7 @@ const CustomerWalletTransactionsTable: FC<Props> = ({ data }) => {
 			return (
 				<span className={cn(colorClass, className)}>
 					{type === 'credit' ? '+' : '-'}
-					{amount}
+					{localNum(amount)}
 					{currency ? ` ${getCurrencySymbol(currency)}` : ` ${t('payments.transactions.creditsSuffix')}`}
 				</span>
 			);

@@ -1,0 +1,351 @@
+{
+	"wrapper": {
+		"invalidLinkTitle": "Ungültiger Link zum Kundenportal",
+		"invalidLinkDescription": "In der URL fehlt das Sitzungstoken. Link prüfen und erneut versuchen.",
+		"refreshPage": "Seite neu laden"
+	},
+	"footer": {
+		"poweredBy": "Powered by",
+		"brand": "Flexprice"
+	},
+	"header": {
+		"defaultInitials": "KU"
+	},
+	"errors": {
+		"fetchCustomer": "Laden der Kundendaten fehlgeschlagen",
+		"loadSubscriptions": "Laden der Abos fehlgeschlagen",
+		"loadUsage": "Laden der Verbrauchsdaten fehlgeschlagen",
+		"loadUsageAnalytics": "Laden der Verbrauchsanalysen fehlgeschlagen",
+		"loadWallet": "Laden des Wallets fehlgeschlagen",
+		"loadInvoices": "Laden der Rechnungen fehlgeschlagen",
+		"downloadInvoice": "Herunterladen der Rechnung fehlgeschlagen",
+		"exportInvoice": "Export der Rechnung fehlgeschlagen",
+		"loadEvents": "Laden der Events fehlgeschlagen",
+		"loadWallets": "Laden der Wallets fehlgeschlagen",
+		"loadTransactions": "Laden der Transaktionen fehlgeschlagen",
+		"loadAnalytics": "Laden der Analysen fehlgeschlagen",
+		"loadCostAnalytics": "Laden der Kostenanalysen fehlgeschlagen",
+		"loadUsageBreakdown": "Laden der Verbrauchsaufschlüsselung fehlgeschlagen",
+		"topUp": "Starten der Aufladung fehlgeschlagen",
+		"saveAutoTopUp": "Speichern der Auto-Aufladung fehlgeschlagen",
+		"loadPaymentMethods": "Laden der Zahlungsarten fehlgeschlagen",
+		"addPaymentMethod": "Hinzufügen einer Zahlungsart fehlgeschlagen",
+		"payInvoice": "Bezahlen der Rechnung fehlgeschlagen",
+		"setDefaultPaymentMethod": "Ändern der Standardzahlungsart fehlgeschlagen",
+		"deletePaymentMethod": "Entfernen der Zahlungsart fehlgeschlagen",
+		"checkoutUnavailable": "Öffnen der Zahlungsseite fehlgeschlagen. Erneut versuchen."
+	},
+	"toast": {
+		"invoiceDownloaded": "Rechnung heruntergeladen",
+		"invoiceCsvDownloaded": "Rechnungs-CSV heruntergeladen",
+		"noBillableLineItems": "Keine abrechenbaren Positionen zum Exportieren",
+		"invoicePaymentStarted": "Zahlung übermittelt"
+	},
+	"datePreset": {
+		"today": "Heute",
+		"last_7_days": "7 T",
+		"last_30_days": "30 T",
+		"current_month": "Dieser Monat",
+		"last_month": "Letzter Monat"
+	},
+	"datePicker": {
+		"startDate": "Startdatum",
+		"endDate": "Enddatum"
+	},
+	"timePeriod": {
+		"1d": "1 T",
+		"7d": "7 T",
+		"30d": "30 T"
+	},
+	"billingOverview": {
+		"title": "Abrechnungsübersicht",
+		"totalInvoiced": "Gesamt berechnet",
+		"totalOverdue": "Gesamt überfällig",
+		"overdueTooltip": "Unbezahlte Rechnungen nach Fälligkeit"
+	},
+	"subscriptionStatus": {
+		"active": "Aktiv",
+		"trialing": "Testphase",
+		"cancelled": "Gekündigt",
+		"incomplete": "Unvollständig",
+		"draft": "Entwurf"
+	},
+	"walletStatus": {
+		"active": "Aktiv",
+		"frozen": "Gesperrt",
+		"closed": "Geschlossen"
+	},
+	"invoiceChip": {
+		"paid": "Bezahlt",
+		"voided": "Storniert",
+		"draft": "Entwurf",
+		"overdue": "Überfällig",
+		"pending": "Ausstehend"
+	},
+	"subscriptions": {
+		"title": "Abos",
+		"emptyTitle": "Keine aktiven Abos",
+		"emptyDescription": "Sie haben derzeit keine aktiven Abos",
+		"unknownPlan": "Unbekannter Plan",
+		"nextBilling": "Nächste Abrechnung {{date}}",
+		"trialEnds": "Testphase endet {{date}}",
+		"count_one": "{{count}} Abo",
+		"count_other": "{{count}} Abos"
+	},
+	"usage": {
+		"title": "Verbrauch",
+		"currentTitle": "Aktueller Verbrauch",
+		"quotaTitle": "Kontingent",
+		"breakdownTitle": "Verbrauchsaufschlüsselung",
+		"trendTitle": "Verbrauchstrend",
+		"unknownFeature": "Unbekanntes Feature",
+		"unlimited": "Unbegrenzt"
+	},
+	"events": {
+		"columnEventName": "Event-Name",
+		"columnTimestamp": "Zeitstempel",
+		"columnEventId": "Event-ID",
+		"columnProperties": "Eigenschaften",
+		"propertyCount_one": "{{count}} Eigenschaft",
+		"propertyCount_other": "{{count}} Eigenschaften",
+		"noProperties": "Keine Eigenschaften"
+	},
+	"invoices": {
+		"searchPlaceholder": "Rechnungen suchen...",
+		"columnDate": "Datum",
+		"columnInvoiceNumber": "Rechnungsnr.",
+		"columnStatus": "Status",
+		"columnAmount": "Betrag",
+		"columnDownload": "Download",
+		"emptyTitle": "Keine Rechnungen",
+		"emptyDescription": "Es wurden noch keine Rechnungen erstellt",
+		"noMatchTitle": "Keine Rechnungen gefunden",
+		"noMatchDescription": "Keine Rechnungen entsprechen Ihrer Suche",
+		"numberPrefix": "INV-{{id}}",
+		"pay": "Bezahlen",
+		"columnInvoice": "Rechnung",
+		"columnAction": "Aktion",
+		"payNow": "Jetzt bezahlen",
+		"view": "Ansehen",
+		"viewInvoice": "Rechnung ansehen",
+		"downloadInvoice": "Rechnung herunterladen",
+		"notPayable": "Für diese Rechnung steht keine Zahlung aus.",
+		"notDownloadable": "Nur finalisierte Rechnungen können heruntergeladen werden.",
+		"rowActions": "Aktionen für Rechnung {{invoice}}",
+		"title": "Rechnungen"
+	},
+	"wallet": {
+		"defaultName": "Wallet",
+		"fallbackName": "Wallet {{id}}",
+		"balance": "Saldo",
+		"credits": "Credits",
+		"valueSuffix": "Wert",
+		"emptyTitle": "Kein Wallet",
+		"emptyDescription": "Für dieses Konto ist kein Wallet eingerichtet",
+		"transactionHistory": "Transaktionsverlauf",
+		"noTransactionsTitle": "Keine Transaktionen",
+		"noTransactionsDescription": "Ihr Transaktionsverlauf erscheint hier",
+		"moreActions": "Weitere Wallet-Aktionen"
+	},
+	"usageAnalytics": {
+		"noDataTitle": "Keine Verbrauchsdaten gefunden",
+		"noDataDescription": "Ihr Verbrauch erscheint hier (Zeitraum: {{period}})"
+	},
+	"usageEvents": {
+		"unableTitle": "Laden der Events fehlgeschlagen",
+		"unableDescription": "Kundeninformationen fehlen",
+		"noEventsTitle": "Keine Events gefunden",
+		"noEventsDescription": "Ihre Events erscheinen hier (Zeitraum: {{period}})"
+	},
+	"usageBreakdown": {
+		"feature": "Feature",
+		"totalUsage": "Gesamtverbrauch",
+		"unitPrice": "Einzelpreis",
+		"totalCost": "Gesamtkosten",
+		"noGroup": "Keine Gruppe",
+		"expandAllAria": "Alle ausklappen",
+		"collapseAllAria": "Alle einklappen",
+		"unknownRow": "Unbekannt",
+		"cellEmDash": "—",
+		"cellEmpty": "--"
+	},
+	"metrics": {
+		"revenue": "Umsatz",
+		"margin": "Marge",
+		"marginPercent": "Marge %",
+		"cpm": "CPM"
+	},
+	"topUp": {
+		"title": "Credits hinzufügen",
+		"description": "Saldo mit den für Ihr Konto verfügbaren Zahlungsoptionen aufladen.",
+		"creditsLabel": "Credits",
+		"creditsPlaceholder": "Betrag eingeben",
+		"chargeSummary": "Ihnen werden {{amount}} berechnet",
+		"action": "Weiter zum Checkout",
+		"successPending": "Aufladung angefordert — Ihr Saldo wird nach Zahlungseingang aktualisiert",
+		"descriptionLabel": "Beschreibung (optional)",
+		"descriptionPlaceholder": "Wofür ist diese Aufladung?",
+		"payNow": "Jetzt bezahlen",
+		"useSavedMethod": "Mit gespeicherter Karte zahlen ({{method}})",
+		"useSavedMethodTitle": "Gespeicherte Karte",
+		"useSavedMethodHint": "Hinterlegte Karte belasten, statt eine Checkout-Seite zu öffnen.",
+		"useSavedMethodEmptyLabel": "Gespeicherte Karte verwenden",
+		"savedMethodUnsupported": "Ihr Zahlungsanbieter unterstützt keine Zahlung mit gespeicherter Karte.",
+		"savedMethodNone": "Noch keine Karte gespeichert — im Tab „Zahlungen“ hinzufügen.",
+		"cardSavedNotice": "Ihre Karte ist für künftige Zahlungen sicher gespeichert.",
+		"providerLabel": "Zahlungsanbieter",
+		"providerHint": "Anbieter für diese Zahlung wählen.",
+		"paid": "Zahlung abgeschlossen — Ihre Credits wurden hinzugefügt."
+	},
+	"pendingCheckout": {
+		"title": "Es läuft bereits eine Zahlung",
+		"description": "Eine Aufladung für dieses Wallet ist noch nicht abgeschlossen. Schließen Sie diese Zahlung ab oder brechen Sie sie ab und starten Sie eine neue.",
+		"continueExisting": "Zahlung fortsetzen",
+		"noLink": "Diese Zahlung wird verarbeitet und kann hier nicht erneut geöffnet werden.",
+		"startNew": "Abbrechen und neu starten",
+		"startNewHint": "Die frühere Zahlung wird abgebrochen. Falls sie bereits abgebucht wurde, nicht neu starten — diese Credits sind unterwegs."
+	},
+	"autoTopUp": {
+		"title": "Auto-Aufladung",
+		"description": "Credits bei niedrigem Saldo automatisch hinzufügen.",
+		"on": "Ein",
+		"off": "Aus",
+		"thresholdLabel": "Aufladen, wenn Saldo unter",
+		"thresholdHelp": "Saldo, der eine automatische Aufladung auslöst",
+		"amountLabel": "Aufladebetrag",
+		"amountHelp": "Betrag pro Aufladung",
+		"save": "Speichern",
+		"saved": "Auto-Aufladung gespeichert",
+		"summary": "Automatisch {{amount}} aufladen, wenn der Saldo unter {{threshold}} fällt.",
+		"offSummary": "Auto-Aufladung ist aus.",
+		"manage": "Verwalten",
+		"enable": "Aktivieren",
+		"cancel": "Abbrechen",
+		"enableLabel": "Auto-Aufladung aktivieren",
+		"cooloffLabel": "Wartezeit bis zur nächsten Auto-Aufladung",
+		"cooloffHelp": "Mindestabstand zwischen zwei Aufladungen",
+		"cooloffPlaceholder": "Keine Wartezeit",
+		"cooloffUnitLabel": "Einheit",
+		"cooloffUnits": {
+			"second": "Sekunden",
+			"minute": "Minuten",
+			"hour": "Stunden",
+			"day": "Tage"
+		},
+		"noSavedCard": "Keine gespeicherte Zahlungsart gefunden.",
+		"enableHint": "Wir laden Ihren Saldo automatisch auf, damit der Dienst nie unterbrochen wird.",
+		"needsCardHint": "Zahlungsart hinzufügen, um automatische Aufladungen zu aktivieren.",
+		"enableTitle": "Auto-Aufladung",
+		"thresholdPlaceholder": "z. B. 20",
+		"amountPlaceholder": "z. B. 100",
+		"cooloffTitle": "Wartezeit",
+		"cooloffValueLabel": "Dauer",
+		"cooloffOnHint": "Nach einer Aufladung warten wir so lange bis zur nächsten, auch wenn der Saldo noch niedrig ist.",
+		"cooloffOffHint": "Ohne Wartezeit können automatische Aufladungen direkt aufeinander folgen."
+	},
+	"paymentMethods": {
+		"title": "Zahlungsarten",
+		"description": "Gespeicherte Karten für Rechnungen und automatische Aufladungen.",
+		"add": "Karte hinzufügen",
+		"cardLabel": "{{brand}} •••• {{last4}}",
+		"expires": "Gültig bis {{expiry}}",
+		"default": "Standard",
+		"emptyTitle": "Keine Zahlungsarten",
+		"emptyDescription": "Karte hinzufügen, um Rechnungen zu bezahlen und automatische Aufladungen zu aktivieren",
+		"setDefault": "Als Standard festlegen",
+		"defaultUpdated": "Standardzahlungsart geändert",
+		"expired": "Abgelaufen",
+		"remove": "Entfernen",
+		"removeTitle": "Zahlungsart entfernen",
+		"removeConfirm": "Diese Karte ist dann nicht mehr für Zahlungen oder automatische Aufladungen verfügbar.",
+		"cancel": "Abbrechen",
+		"removed": "Zahlungsart entfernt",
+		"added": "Zahlungsart hinzugefügt",
+		"providerUnavailable": "Ihre gespeicherten Karten konnten gerade nicht geladen werden.",
+		"retryHint": "Seite neu laden, um es erneut zu versuchen.",
+		"unsupportedTitle": "Zahlungsarten nicht verfügbar",
+		"unsupportedDescription": "Dieses Konto hat keinen Zahlungsanbieter, der gespeicherte Karten unterstützt.",
+		"rowActions": "Aktionen für {{method}}",
+		"alreadyDefault": "Dies ist bereits Ihre Standardkarte.",
+		"setDefaultUnsupported": "Ihr Zahlungsanbieter unterstützt keine Standardkarte.",
+		"expiredCannotDefault": "Eine abgelaufene Karte kann nicht Standard sein.",
+		"allProviders": "Alle Anbieter",
+		"addForProvider": "Karte hinzufügen ({{provider}})",
+		"providerEmptyTitle": "Keine {{provider}}-Karten",
+		"providerEmptyDescription": "Karte für {{provider}} hinzufügen, um Rechnungen zu bezahlen und automatische Aufladungen zu aktivieren"
+	},
+	"invoiceDetail": {
+		"title": "Rechnung",
+		"amountDue": "Fälliger Betrag",
+		"amountTotal": "Gesamt",
+		"billingPeriod": "Abrechnungszeitraum",
+		"issued": "Rechnungsdatum",
+		"dueDate": "Fällig am",
+		"lineItems": "Positionen",
+		"quantity": "Menge {{quantity}}",
+		"noLineItems": "Keine Positionen auf dieser Rechnung",
+		"subtotal": "Zwischensumme",
+		"discount": "Rabatt",
+		"tax": "Steuer",
+		"total": "Gesamt",
+		"amountPaid": "Bezahlter Betrag",
+		"download": "Herunterladen",
+		"payUnavailableHint": "Onlinezahlung ist noch nicht verfügbar. Wenden Sie sich zum Begleichen dieser Rechnung an den Support."
+	},
+	"accountSummary": {
+		"balance": "Saldo",
+		"amountDue": "Fälliger Betrag",
+		"nextBilling": "Nächste Abrechnung"
+	},
+	"checkoutLink": {
+		"copy": "Link kopieren",
+		"copied": "Link kopiert",
+		"copyFailed": "Kopieren des Links fehlgeschlagen",
+		"paymentTitle": "Zahlung abschließen",
+		"paymentDescription": "Falls sich die Zahlungsseite nicht geöffnet hat, den Link unten verwenden.",
+		"paymentOpen": "Zahlungsseite öffnen",
+		"setupTitle": "Karte hinzufügen",
+		"setupDescription": "Falls sich das sichere Kartenformular nicht geöffnet hat, den Link unten verwenden.",
+		"setupOpen": "Kartenformular öffnen"
+	},
+	"checkoutReturn": {
+		"completed": "Zahlung abgeschlossen — Ihr Saldo wurde aktualisiert.",
+		"failed": "Zahlung wurde nicht abgeschlossen.",
+		"expired": "Diese Zahlungssitzung ist abgelaufen. Erneut versuchen."
+	},
+	"paymentProviders": {
+		"chargebee": "Chargebee",
+		"razorpay": "Razorpay",
+		"stripe": "Stripe",
+		"nomod": "Nomod",
+		"moyasar": "Moyasar",
+		"paddle": "Paddle",
+		"whop": "Whop"
+	},
+	"section": {
+		"emptyTitle": "Nichts anzuzeigen",
+		"emptyDescription": "Für diesen Bereich sind noch keine Inhalte konfiguriert."
+	},
+	"usageFilters": {
+		"groupBy": "Gruppieren nach",
+		"groupByKey": "Gruppieren nach: {{key}}",
+		"noGrouping": "Keine",
+		"filter": "Filter",
+		"filterCount": "Filter ({{count}})",
+		"allFeatures": "Alle Features",
+		"featureCount_one": "{{count}} Feature",
+		"featureCount_other": "{{count}} Features",
+		"searchFeatures": "Features suchen",
+		"searchProperties": "Eigenschaften suchen",
+		"searchValues": "Werte suchen",
+		"noResults": "Keine Ergebnisse",
+		"noValues": "Keine Werte gefunden",
+		"loading": "Laden…",
+		"apply": "Anwenden",
+		"back": "Zurück",
+		"clearAll": "Alle löschen",
+		"removeFilter": "Filter {{key}} entfernen",
+		"noValue": "(ohne)",
+		"other": "Sonstige"
+	}
+}

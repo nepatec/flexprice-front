@@ -11,6 +11,7 @@ import { formatBillingPeriodLong } from '@/utils/common/format_date';
 import { portalInvoiceQueryKey } from '../queryKeys';
 import { isPayable } from '../invoiceStatus';
 import { cn } from '@/lib/utils';
+import { localNum } from '@/utils/common/format_number';
 
 interface InvoiceDetailDrawerProps {
 	/** Row the drawer was opened from; used for an instant header before the full fetch lands. */
@@ -137,7 +138,9 @@ const InvoiceDetailDrawer = ({
 											{/* Clearly secondary, so it reads as a detail of the line above
 											    rather than a second, unrelated item. */}
 											{item.quantity && (
-												<p className='mt-0.5 text-xs text-content-tertiary'>{t('invoiceDetail.quantity', { quantity: item.quantity })}</p>
+												<p className='mt-0.5 text-xs text-content-tertiary'>
+													{t('invoiceDetail.quantity', { quantity: localNum(item.quantity) })}
+												</p>
 											)}
 										</div>
 										<span className='shrink-0 text-sm text-content'>{money(item.amount)}</span>

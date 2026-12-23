@@ -140,6 +140,7 @@ const ForexRateForm = ({
 				<Input
 					label={t('billing.forexRates.modal.rate')}
 					placeholder={t('billing.forexRates.modal.ratePlaceholder')}
+					variant='number'
 					value={values.rate}
 					onChange={(value) => {
 						setValues((prev) => ({ ...prev, rate: value }));

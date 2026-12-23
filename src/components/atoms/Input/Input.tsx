@@ -2,6 +2,7 @@ import * as React from 'react';
 import { cn } from '@/lib/utils';
 import Label from '../Label';
 import { sizes, SizeVariant } from '@/lib/sizing';
+import { localNum, usesDecimalComma } from '@/utils/common/format_number';
 
 type InputVariant = 'text' | 'number' | 'formatted-number' | 'integer';
 
@@ -44,8 +45,10 @@ export const formatAmount = (amount: string, options: NumberFormatOptions = DEFA
 		result += decimalSeparator + decimalPart;
 	}
 
-	return isNegative ? '-' + result : result;
+	return localNum(isNegative ? '-' + result : result);
 };
+
+const GROUP_SEPARATOR = usesDecimalComma ? /\./g : /,/g;
 
 export const removeFormatting = (amount: string, options: NumberFormatOptions = DEFAULT_FORMAT_OPTIONS): string => {
 	const { thousandSeparator } = { ...DEFAULT_FORMAT_OPTIONS, ...options };
@@ -113,7 +116,8 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 			value,
 			inputPrefix,
 			labelClassName,
-			variant = 'text',
+			// Some callers pass type='formatted-number' instead of the variant; without it a typed decimal comma would get lost.
+			variant = type === 'formatted-number' && usesDecimalComma ? 'number' : 'text',
 			size = 'default',
 			formatOptions = DEFAULT_FORMAT_OPTIONS,
 			englishOnly = true,
@@ -150,7 +154,7 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 		}, [cursorPosition]);
 
 		const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-			let newValue = e.target.value;
+			let newValue = variant === 'text' || type === 'number' ? e.target.value : localNum(e.target.value);
 			const oldValue = (value as string) || '';
 			const currentCursorPosition = e.target.selectionStart || 0;
 
@@ -175,7 +179,8 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 				// Handle cursor position for formatted variants
 				if (isFormattedVariant) {
 					const oldFormatCharCount = (oldValue.slice(0, currentCursorPosition).match(/,/g) || []).length;
-					const newFormatCharCount = (formatAmount(newValue, formatOptions).slice(0, currentCursorPosition).match(/,/g) || []).length;
+					const newFormatCharCount = (formatAmount(newValue, formatOptions).slice(0, currentCursorPosition).match(GROUP_SEPARATOR) || [])
+						.length;
 					const cursorAdjustment = newFormatCharCount - oldFormatCharCount;
 					setCursorPosition(currentCursorPosition + cursorAdjustment);
 				}
@@ -197,7 +202,7 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 					allowDecimals: variant !== 'integer',
 				});
 			}
-			return displayValue;
+			return variant === 'number' && type !== 'number' && displayValue ? localNum(displayValue as string) : displayValue;
 		};
 
 		return (

@@ -10,6 +10,7 @@ import { v4 as uuidv4 } from 'uuid';
 import { getCurrencyAmountFromCredits } from '@/utils';
 import { DebitWalletPayload } from '@/types';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface DebitPayload extends Partial<DebitWalletPayload> {
 	credits?: number;
@@ -96,7 +97,7 @@ const DebitCard: FC<DebitCardProps> = ({ walletId, currency, conversion_rate = 1
 	const getDescriptionText = (): string => {
 		if (debitPayload.credits && debitPayload.credits > 0) {
 			return t('wallet.debit.preview', {
-				amount: `${getCurrencySymbol(currency || '')}${getCurrencyAmountFromCredits(conversion_rate, debitPayload.credits)}`,
+				amount: `${getCurrencySymbol(currency || '')}${localNum(getCurrencyAmountFromCredits(conversion_rate, debitPayload.credits))}`,
 			});
 		}
 		return '';

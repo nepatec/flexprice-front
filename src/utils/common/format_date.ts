@@ -1,4 +1,4 @@
-const formatDate = (date: string | Date, locale: string = 'en-US', options?: Intl.DateTimeFormatOptions): string => {
+const formatDate = (date: string | Date, locale?: string, options?: Intl.DateTimeFormatOptions): string => {
 	const parsedDate = new Date(date);
 
 	if (isNaN(parsedDate.getTime())) {
@@ -30,10 +30,10 @@ export const formatDateTime = (dateString: string): string => {
 		hour: '2-digit',
 		minute: '2-digit',
 		// second: '2-digit',
-		hour12: true,
+		hour12: undefined,
 	};
 
-	return date.toLocaleString('en-US', options);
+	return date.toLocaleString(undefined, options);
 };
 
 export const formatDateWithMilliseconds = (dateString: string): string => {
@@ -50,10 +50,10 @@ export const formatDateWithMilliseconds = (dateString: string): string => {
 		hour: '2-digit',
 		minute: '2-digit',
 		second: '2-digit',
-		hour12: true,
+		hour12: undefined,
 	};
 
-	const formattedDate = date.toLocaleString('en-US', options);
+	const formattedDate = date.toLocaleString(undefined, options);
 	// const milliseconds = date.getMilliseconds().toString().padStart(3, '0');
 
 	return `${formattedDate}`;
@@ -123,9 +123,9 @@ export function formatDateInZone(date: Date, zone: DateTimezone): string {
 		day: '2-digit',
 	};
 	if (zone === 'utc') {
-		return date.toLocaleDateString('en-US', { ...options, timeZone: 'UTC' });
+		return date.toLocaleDateString(undefined, { ...options, timeZone: 'UTC' });
 	}
-	return date.toLocaleDateString('en-US', options);
+	return date.toLocaleDateString(undefined, options);
 }
 
 /** Format a date and time for display in the given timezone. */
@@ -137,12 +137,12 @@ export function formatDateTimeInZone(date: Date, zone: DateTimezone): string {
 		day: '2-digit',
 		hour: '2-digit',
 		minute: '2-digit',
-		hour12: true,
+		hour12: undefined,
 	};
 	if (zone === 'utc') {
-		return date.toLocaleString('en-US', { ...options, timeZone: 'UTC' });
+		return date.toLocaleString(undefined, { ...options, timeZone: 'UTC' });
 	}
-	return date.toLocaleString('en-US', options);
+	return date.toLocaleString(undefined, options);
 }
 
 /**
@@ -199,7 +199,7 @@ export function formatBillingPeriodDate(date: string | Date, zone: DateTimezone 
 	const dateObj = typeof date === 'string' ? new Date(date) : date;
 	if (isNaN(dateObj.getTime())) return 'Invalid Date';
 	const day = zone === 'utc' ? dateObj.getUTCDate() : dateObj.getDate();
-	const month = dateObj.toLocaleDateString('en-US', { month: 'short', ...(zone === 'utc' ? { timeZone: 'UTC' } : {}) });
+	const month = dateObj.toLocaleDateString(undefined, { month: 'short', ...(zone === 'utc' ? { timeZone: 'UTC' } : {}) });
 	return `${day} ${month}`;
 }
 
@@ -244,5 +244,5 @@ export function formatBillingPeriodLong(periodStart: string, periodEnd: string):
 	const end = toInclusivePeriodEnd(periodEnd);
 	if (isNaN(start.getTime()) || isNaN(end.getTime())) return 'Invalid Date';
 	const options: Intl.DateTimeFormatOptions = { month: 'short', day: 'numeric', year: 'numeric' };
-	return `${start.toLocaleDateString('en-US', options)} – ${end.toLocaleDateString('en-US', { ...options, timeZone: 'UTC' })}`;
+	return `${start.toLocaleDateString(undefined, options)} – ${end.toLocaleDateString(undefined, { ...options, timeZone: 'UTC' })}`;
 }

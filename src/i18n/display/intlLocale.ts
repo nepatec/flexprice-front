@@ -2,7 +2,8 @@ import i18n from 'i18next';
 
 /** Maps app language codes to BCP 47 tags for Intl date/number formatting. */
 const INTL_LOCALE_BY_LANG: Record<string, string> = {
-	en: 'en-US',
+	de: navigator.language,
+	en: navigator.language,
 	ar: 'ar',
 	he: 'he-IL',
 	fa: 'fa-IR',

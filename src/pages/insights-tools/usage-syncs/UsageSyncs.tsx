@@ -20,6 +20,7 @@ import {
 	getUsageSyncsInitialSorts,
 	usageSyncsInitialFilters,
 } from './usageSyncsQueryConfig';
+import { localNum } from '@/utils/common/format_number';
 
 const USAGE_SYNCS_PAGE_SIZE = 10;
 
@@ -118,7 +119,7 @@ const UsageSyncs = () => {
 			},
 			{
 				title: t('insightsTools.usageSyncs.columns.amount'),
-				render: (row) => `${getCurrencySymbol(row.currency)}${row.amount}`,
+				render: (row) => `${getCurrencySymbol(row.currency)}${localNum(row.amount)}`,
 			},
 			{
 				title: t('insightsTools.usageSyncs.columns.currency'),

@@ -18,6 +18,7 @@ import { cn } from '@/lib/utils';
 import { Loader } from '@/components/atoms';
 import { Coins, Layers } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	value?: string;
@@ -146,7 +147,7 @@ const CurrencyPriceUnitSelector: FC<Props> = ({ value, onChange, label, descript
 												<div className='flex flex-col min-w-0'>
 													<span className='truncate'>{option.label}</span>
 													<span className='text-xs text-muted-foreground'>
-														1 {option.code} = {option.conversion_rate} {option.base_currency.toUpperCase()}
+														1 {option.code} = {localNum(option.conversion_rate)} {option.base_currency.toUpperCase()}
 													</span>
 												</div>
 											</div>

@@ -321,7 +321,7 @@ export const CustomerUsageChart: React.FC<CustomerUsageChartProps> = ({
 									domain={[zoomState.left, zoomState.right]}
 									tickFormatter={(value) => {
 										const date = new Date(value);
-										return date.toLocaleDateString('en-US', {
+										return date.toLocaleDateString(undefined, {
 											month: 'short',
 											day: 'numeric',
 										});
@@ -374,7 +374,7 @@ export const CustomerUsageChart: React.FC<CustomerUsageChartProps> = ({
 															fontSize: '12px',
 															letterSpacing: '0.025em',
 														}}>
-														{new Date(label).toLocaleDateString('en-US', {
+														{new Date(label).toLocaleDateString(undefined, {
 															month: 'short',
 															day: 'numeric',
 															year: 'numeric',
@@ -386,7 +386,7 @@ export const CustomerUsageChart: React.FC<CustomerUsageChartProps> = ({
 															fontSize: '11px',
 															marginTop: '2px',
 														}}>
-														{new Date(label).toLocaleTimeString('en-US', {
+														{new Date(label).toLocaleTimeString(undefined, {
 															hour: '2-digit',
 															minute: '2-digit',
 														})}
@@ -463,7 +463,7 @@ export const CustomerUsageChart: React.FC<CustomerUsageChartProps> = ({
 									y={Math.max(0, height - 70)}
 									tickFormatter={(value) => {
 										const date = new Date(value);
-										return date.toLocaleDateString('en-US', {
+										return date.toLocaleDateString(undefined, {
 											month: 'short',
 											day: 'numeric',
 										});

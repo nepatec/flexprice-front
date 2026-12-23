@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { DayPicker } from 'react-day-picker';
 
+import { de } from 'react-day-picker/locale';
 import { cn } from '@/lib/utils';
 import { buttonVariants } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
@@ -25,6 +26,7 @@ function Calendar({ className, classNames, showOutsideDays = true, timezone, onT
 	return (
 		<div className='flex flex-col'>
 			<DayPicker
+				locale={navigator.language.startsWith('de') ? de : undefined}
 				showOutsideDays={showOutsideDays}
 				className={cn('p-3 relative', className)}
 				classNames={{

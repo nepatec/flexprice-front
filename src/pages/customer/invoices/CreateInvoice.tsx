@@ -21,6 +21,7 @@ import TaxApi from '@/api/TaxApi';
 import { EXPAND } from '@/models/expand';
 import { useTranslation } from 'react-i18next';
 import { TAXRATE_ENTITY_TYPE } from '@/models/Tax';
+import { localNum } from '@/utils/common/format_number';
 
 interface LineItem {
 	display_name: string;
@@ -336,12 +337,12 @@ const CreateInvoicePage: FC = () => {
 						<div className='text-sm text-content-heading space-y-4 w-1/3 px-2'>
 							<div className='flex justify-between'>
 								<span>{t('invoices.details.lineItemsTable.subtotal')}</span>
-								<span>{`${getCurrencySymbol(currency)}${calculateSubtotal().toFixed(2)}`}</span>
+								<span>{`${getCurrencySymbol(currency)}${localNum(calculateSubtotal().toFixed(2))}`}</span>
 							</div>
 							{calculatedDiscount > 0 && (
 								<div className='flex justify-between text-success'>
 									<span>{t('createInvoice.couponDiscount')}</span>
-									<span>-{`${getCurrencySymbol(currency)}${calculatedDiscount.toFixed(2)}`}</span>
+									<span>-{`${getCurrencySymbol(currency)}${localNum(calculatedDiscount.toFixed(2))}`}</span>
 								</div>
 							)}
 							<div className='flex justify-between'>
@@ -351,7 +352,7 @@ const CreateInvoicePage: FC = () => {
 							<div className='border-t'></div>
 							<div className='flex justify-between font-bold'>
 								<span>{t('creditNotes.totalAmountLabel')}</span>
-								<span>{`${getCurrencySymbol(currency)}${(finalTotal - calculatedDiscount).toFixed(2)}`}</span>
+								<span>{`${getCurrencySymbol(currency)}${localNum((finalTotal - calculatedDiscount).toFixed(2))}`}</span>
 							</div>
 						</div>
 					</div>

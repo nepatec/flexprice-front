@@ -20,6 +20,7 @@ import PendingCheckoutSessionDialog from '../PendingCheckoutSessionDialog';
 import { isBlockedByExistingEntity, supersedeExistingEntity } from '@/utils/common/entityCreation';
 import type { TopupWalletResponse } from '@/types';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 // Enum for credits type with more descriptive names
 enum CreditsType {
@@ -377,7 +378,7 @@ const TopupCard: FC<TopupCardProps> = ({ walletId, currency, conversion_rate = 1
 								{topupPayload.credits_to_add && topupPayload.credits_to_add > 0 && (
 									<span>
 										{getCurrencySymbol(currency!)}
-										{getCurrencyAmountFromCredits(conversion_rate, topupPayload.credits_to_add ?? 0)}
+										{localNum(getCurrencyAmountFromCredits(conversion_rate, topupPayload.credits_to_add ?? 0))}
 										{t('wallet.topup.creditPreviewSuffix')}
 									</span>
 								)}

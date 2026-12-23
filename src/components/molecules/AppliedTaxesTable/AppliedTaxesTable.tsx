@@ -9,6 +9,7 @@ import TaxApi from '@/api/TaxApi';
 import { TaxRateResponse } from '@/types/dto/tax';
 import { formatAmount } from '@/constants/common';
 import { RouteNames } from '@/core/routes/Routes';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	data: TaxApplied[];
@@ -29,7 +30,7 @@ const formatTaxValue = (taxRate: TaxRateResponse | undefined, currency: string =
 	if (!taxRate) return '--';
 
 	if (taxRate.tax_rate_type === TAX_RATE_TYPE.PERCENTAGE && taxRate.percentage_value !== undefined) {
-		return `${taxRate.percentage_value}%`;
+		return `${localNum(taxRate.percentage_value)}%`;
 	}
 	if (taxRate.tax_rate_type === TAX_RATE_TYPE.FIXED && taxRate.fixed_value !== undefined) {
 		return formatAmount(taxRate.fixed_value, currency);
@@ -131,7 +132,7 @@ const AppliedTaxesTable: FC<Props> = ({ data: rows }) => {
 				if (isExternal(row)) {
 					// Stripe sends "18.0"; drop the trailing zero without touching a real 8.375.
 					const percentage = row.external_tax_details?.percentage;
-					return percentage ? `${parseFloat(percentage)}%` : '--';
+					return percentage ? `${localNum(parseFloat(percentage))}%` : '--';
 				}
 				return formatTaxValue(taxRatesMap.get(row.tax_rate_id!));
 			},

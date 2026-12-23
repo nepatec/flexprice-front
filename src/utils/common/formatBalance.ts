@@ -1,4 +1,5 @@
 import { formatAmount } from '@/components/atoms/Input/Input';
+import { localNum } from '@/utils/common/format_number';
 
 /**
  * Balance formatters for customer-facing surfaces.
@@ -22,6 +23,6 @@ export const formatCredits = (value: number | string | null | undefined, maxDeci
 /** Money: always two decimals, so `-17681.6234` reads as `-17,681.62`. */
 export const formatMoney = (value: number | string | null | undefined): string => {
 	const parsed = typeof value === 'number' ? value : Number(value);
-	if (value === null || value === undefined || value === '' || !Number.isFinite(parsed)) return '0.00';
+	if (value === null || value === undefined || value === '' || !Number.isFinite(parsed)) return localNum('0.00');
 	return formatAmount(parsed.toFixed(2));
 };

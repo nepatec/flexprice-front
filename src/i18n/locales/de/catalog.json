@@ -1,0 +1,1215 @@
+{
+	"shared": {
+		"description": "Beschreibung",
+		"lookupKey": "Lookup-Key",
+		"lookupKeyDescription": "Systemkennung für API-Aufrufe und Integrationen.",
+		"enterDescription": "Beschreibung eingeben",
+		"metadataOptional": "Metadaten (optional)",
+		"metadataPlaceholder": "JSON-Metadaten eingeben (Schlüssel und Werte als Strings)",
+		"metadataJsonStringsOnly": "Zusätzliche Metadaten als JSON. Alle Werte müssen Strings sein.",
+		"metadataJsonAdditional": "Zusätzliche Metadaten als JSON",
+		"metadataMustBeObject": "Metadaten müssen ein JSON-Objekt sein",
+		"metadataAllValuesStrings": "Alle Metadatenwerte müssen Strings sein",
+		"metadataInvalidFormat": "Ungültiges Metadatenformat"
+	},
+	"costAnalytics": {
+		"table": {
+			"costAttribute": "Kostenattribut",
+			"totalQuantity": "Gesamtmenge",
+			"totalCost": "Gesamtkosten"
+		}
+	},
+	"addons": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Add-ons. Zugriff beim Mandanten-Admin anfragen.",
+		"drawer": {
+			"editTitle": "Add-on bearbeiten",
+			"createTitle": "Add-on erstellen",
+			"descriptionEdit": "Details des Add-ons bearbeiten.",
+			"descriptionCreate": "Details für das neue Add-on eingeben.",
+			"namePlaceholder": "Name des Add-ons eingeben",
+			"nameHelp": "Aussagekräftiger Name für das Add-on.",
+			"addonName": "Add-on-Name",
+			"lookupPlaceholder": "Slug für das Add-on eingeben",
+			"purposeDescription": "Hilft dem Team, den Zweck des Add-ons zu verstehen.",
+			"validation": {
+				"nameRequired": "Name erforderlich",
+				"lookupKeyRequired": "Lookup-Key erforderlich"
+			},
+			"toast": {
+				"updated": "Add-on aktualisiert",
+				"created": "Add-on erstellt",
+				"failedUpdate": "Aktualisieren des Add-ons fehlgeschlagen. Erneut versuchen.",
+				"failedCreate": "Erstellen des Add-ons fehlgeschlagen. Erneut versuchen."
+			}
+		},
+		"table": {
+			"status": "Status",
+			"updatedAt": "Geändert am",
+			"statusActive": "Aktiv",
+			"statusInactive": "Inaktiv"
+		},
+		"details": {
+			"title": "Add-on-Details",
+			"charges": "Gebühren",
+			"chargesWriteDeniedTooltip": "Kein Zugriffsrecht zum Ändern von Add-on-Gebühren. Zugriff beim Mandanten-Admin anfragen.",
+			"entitlements": "Leistungen",
+			"creditGrants": "Credit-Zuteilungen",
+			"metadata": "Metadaten"
+		},
+		"subscriptionSheet": {
+			"editTitle": "Add-on bearbeiten",
+			"addTitle": "Add-on hinzufügen",
+			"descriptionEdit": "Add-on-Konfiguration bearbeiten",
+			"descriptionAdd": "Add-on zum Abo hinzufügen",
+			"addonRequired": "Add-on*",
+			"selectAddon": "Add-on wählen",
+			"startDate": "Startdatum",
+			"selectStartDate": "Startdatum wählen",
+			"updateAddAddon": "Add-on {{action}}",
+			"update": "aktualisieren",
+			"add": "hinzufügen",
+			"addonRequiredError": "Add-on erforderlich",
+			"noDescription": "Keine Beschreibung"
+		},
+		"listPage": {
+			"title": "Add-ons",
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"lookupKey": "Lookup-Key",
+				"createdAt": "Erstellt am",
+				"status": "Status"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"columns": {
+				"addonName": "Add-on-Name",
+				"lookupKey": "Lookup-Key",
+				"status": "Status",
+				"updatedAt": "Geändert am"
+			},
+			"paginationUnit": "Add-ons",
+			"emptyState": {
+				"heading": "Add-ons",
+				"description": "Erstes Add-on erstellen, um zusätzliche Leistungen zum Kauf anzubieten.",
+				"createButton": "Add-on erstellen"
+			}
+		}
+	},
+	"costSheets": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Kostenblättern. Zugriff beim Mandanten-Admin anfragen.",
+		"listPage": {
+			"title": "Kostenblätter",
+			"paginationUnit": "Kostenblätter",
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"lookupKey": "Lookup-Key",
+				"createdAt": "Erstellt am",
+				"status": "Status"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"emptyState": {
+				"heading": "Kostenblätter",
+				"description": "Erstes Kostenblatt erstellen, um Preisstrukturen und Gebühren festzulegen.",
+				"createButton": "Kostenblatt erstellen"
+			}
+		},
+		"drawer": {
+			"editTitle": "Kostenblatt bearbeiten",
+			"createTitle": "Kostenblatt erstellen",
+			"descriptionEdit": "Details des Kostenblatts bearbeiten.",
+			"descriptionCreate": "Details für das neue Kostenblatt eingeben.",
+			"namePlaceholder": "Name des Kostenblatts eingeben",
+			"nameHelp": "Aussagekräftiger Name für das Kostenblatt.",
+			"costSheetName": "Name des Kostenblatts",
+			"lookupPlaceholder": "Slug für das Kostenblatt eingeben",
+			"purposeDescription": "Hilft dem Team, den Zweck des Kostenblatts zu verstehen."
+		},
+		"details": {
+			"title": "Kostenblatt-Details",
+			"charges": "Gebühren",
+			"chargesWriteDeniedTooltip": "Kein Zugriffsrecht zum Ändern von Kostenblatt-Gebühren. Zugriff beim Mandanten-Admin anfragen.",
+			"chargeCount": "{{count}} Gebühren",
+			"searchCharges": "Gebühren suchen...",
+			"noDescription": "Keine Beschreibung",
+			"noChargesSubtitle": "Noch keine Gebühren im Kostenblatt",
+			"columns": {
+				"feature": "Feature",
+				"chargeType": "Gebührentyp",
+				"billingTiming": "Abrechnungszeitpunkt",
+				"billingPeriod": "Abrechnungszeitraum",
+				"value": "Wert"
+			},
+			"fields": {
+				"costSheetName": "Name des Kostenblatts",
+				"lookupKey": "Lookup-Key",
+				"status": "Status",
+				"description": "Beschreibung"
+			},
+			"metadata": "Metadaten"
+		},
+		"toast": {
+			"updated": "Kostenblatt aktualisiert",
+			"created": "Kostenblatt erstellt",
+			"failedUpdate": "Aktualisieren des Kostenblatts fehlgeschlagen. Erneut versuchen.",
+			"failedCreate": "Erstellen des Kostenblatts fehlgeschlagen. Erneut versuchen."
+		},
+		"validation": {
+			"nameRequired": "Name erforderlich",
+			"lookupKeyRequired": "Lookup-Key erforderlich"
+		},
+		"table": {
+			"costSheetName": "Name des Kostenblatts",
+			"lookupKey": "Lookup-Key",
+			"status": "Status",
+			"updatedAt": "Geändert am"
+		}
+	},
+	"coupons": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Gutscheinen. Zugriff beim Mandanten-Admin anfragen.",
+		"listPage": {
+			"title": "Gutscheine",
+			"paginationUnit": "Gutscheine",
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"status": "Status",
+				"type": "Typ"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"emptyState": {
+				"heading": "Gutscheine",
+				"description": "Ersten Gutschein erstellen, um Kunden Rabatte anzubieten.",
+				"createButton": "Gutschein erstellen"
+			}
+		},
+		"drawer": {
+			"editTitle": "Gutschein bearbeiten",
+			"createTitle": "Gutschein erstellen",
+			"descriptionEdit": "Details des Gutscheins bearbeiten.",
+			"descriptionCreate": "Details für den neuen Gutschein eingeben.",
+			"namePlaceholder": "Name des Gutscheins eingeben",
+			"nameHelp": "Aussagekräftiger Name für den Gutschein.",
+			"couponName": "Gutscheinname",
+			"couponType": "Gutscheintyp",
+			"selectCouponType": "Gutscheintyp wählen",
+			"couponTypeHelp": "Fester Betrag oder prozentualer Rabatt",
+			"amountOff": "Rabattbetrag",
+			"amountPlaceholder": "0,00",
+			"amountHelp": "Fester Rabattbetrag",
+			"currency": "Währung",
+			"selectCurrency": "Währung wählen",
+			"percentageOff": "Rabatt in Prozent",
+			"percentagePlaceholder": "10",
+			"percentageHelp": "Rabatt in Prozent (0–100)",
+			"cadence": "Häufigkeit",
+			"selectCadence": "Häufigkeit wählen",
+			"cadenceHelp": "Wie oft der Gutschein genutzt werden kann",
+			"redeemAfter": "Einlösbar ab (optional)",
+			"selectStartDate": "Startdatum wählen",
+			"redeemAfterHelp": "Ab wann der Gutschein gültig ist",
+			"redeemBefore": "Einlösbar bis (optional)",
+			"selectExpiryDate": "Ablaufdatum wählen",
+			"redeemBeforeHelp": "Wann der Gutschein abläuft",
+			"maxRedemptions": "Max. Einlösungen (optional)",
+			"maxRedemptionsPlaceholder": "100",
+			"maxRedemptionsHelp": "Wie oft der Gutschein höchstens eingelöst werden kann",
+			"durationInPeriods": "Dauer in Zeiträumen",
+			"durationPlaceholder": "3",
+			"durationHelp": "Anzahl der Abrechnungszeiträume mit Rabatt (erforderlich bei Häufigkeit „Wiederholt“)",
+			"fixedAmount": "Festbetrag",
+			"percentage": "Prozentsatz",
+			"cadenceOnce": "Einmal",
+			"cadenceRepeated": "Wiederholt",
+			"cadenceForever": "Dauerhaft",
+			"couponCode": "Gutscheincode",
+			"couponCodePlaceholder": "z. B. SUMMER20",
+			"couponCodeHelp": "Lesbarer Code zum Einlösen des Gutscheins per API. Nach dem Erstellen nicht mehr änderbar.",
+			"validation": {
+				"nameRequired": "Name erforderlich",
+				"couponCodeRequired": "Gutscheincode erforderlich",
+				"typeRequired": "Typ erforderlich",
+				"cadenceRequired": "Häufigkeit erforderlich",
+				"amountOffFixedRequired": "Rabattbetrag bei Gutscheinen mit festem Betrag erforderlich",
+				"percentageOffRequired": "Prozentsatz bei prozentualen Gutscheinen erforderlich",
+				"currencyFixedRequired": "Währung bei Gutscheinen mit festem Betrag erforderlich",
+				"durationRepeatedRequired": "Dauer in Zeiträumen bei Häufigkeit „Wiederholt“ erforderlich",
+				"redeemBeforeAfter": "„Einlösbar bis“ muss nach „Einlösbar ab“ liegen"
+			},
+			"toast": {
+				"updated": "Gutschein aktualisiert",
+				"created": "Gutschein erstellt",
+				"failedUpdate": "Aktualisieren des Gutscheins fehlgeschlagen. Erneut versuchen.",
+				"failedCreate": "Erstellen des Gutscheins fehlgeschlagen. Erneut versuchen."
+			},
+			"invalidMetadata": "Ungültige Metadaten"
+		},
+		"table": {
+			"name": "Name",
+			"type": "Typ",
+			"discount": "Rabatt",
+			"redemptions": "Einlösungen",
+			"status": "Status",
+			"updatedAt": "Geändert am",
+			"entityName": "Gutschein",
+			"statusActive": "Aktiv",
+			"statusInactive": "Inaktiv"
+		},
+		"modal": {
+			"title": "Gutschein verknüpfen",
+			"selectCoupon": "Gutschein wählen",
+			"chooseACoupon": "Gutschein zum Verknüpfen wählen",
+			"selectCouponRequired": "Gutschein wählen"
+		},
+		"details": {
+			"loadError": "Laden der Gutscheindetails fehlgeschlagen",
+			"detailsTitle": "Details"
+		}
+	},
+	"groups": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Gruppen. Zugriff beim Mandanten-Admin anfragen.",
+		"listPage": {
+			"title": "Gruppen",
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"lookupKey": "Lookup-Key",
+				"createdAt": "Erstellt am",
+				"entityType": "Entitätstyp"
+			},
+			"paginationUnit": "Gruppen",
+			"emptyState": {
+				"heading": "Gruppen",
+				"description": "Gruppe erstellen, um Preisentitäten zu organisieren.",
+				"createButton": "Gruppe erstellen"
+			}
+		},
+		"drawer": {
+			"editTitle": "Gruppe bearbeiten",
+			"createTitle": "Gruppe erstellen",
+			"descriptionEdit": "Details der Gruppe bearbeiten.",
+			"descriptionCreate": "Details für die neue Gruppe eingeben.",
+			"namePlaceholder": "Name der Gruppe eingeben",
+			"nameHelp": "Aussagekräftiger Name für die Gruppe.",
+			"groupName": "Gruppenname",
+			"lookupPlaceholder": "Slug für die Gruppe eingeben",
+			"entityType": "Entitätstyp",
+			"selectEntityType": "Entitätstyp wählen",
+			"entityTypeHelp": "Typ der Entitäten in dieser Gruppe wählen.",
+			"createGroup": "Gruppe erstellen",
+			"entityPrice": "Preis",
+			"entityFeature": "Feature"
+		},
+		"profile": {
+			"notFound": "Gruppe nicht gefunden.",
+			"notFoundPageTitle": "Gruppe",
+			"tabOverview": "Übersicht",
+			"tabInformation": "Informationen"
+		},
+		"information": {
+			"title": "Gruppendetails",
+			"name": "Name",
+			"entityType": "Entitätstyp",
+			"externalId": "Externe ID"
+		},
+		"overview": {
+			"urlHintAdd": "Mit",
+			"urlQueryPrice": "?entity_type=price",
+			"urlHintOr": "oder",
+			"urlQueryFeature": "?entity_type=feature",
+			"urlHintSuffix": "in der URL werden Gebühren bzw. Features dieser Gruppe angezeigt."
+		},
+		"toast": {
+			"updated": "Gruppe aktualisiert",
+			"created": "Gruppe erstellt",
+			"failedUpdate": "Aktualisieren der Gruppe fehlgeschlagen. Erneut versuchen.",
+			"failedCreate": "Erstellen der Gruppe fehlgeschlagen. Erneut versuchen."
+		},
+		"validation": {
+			"nameRequired": "Name erforderlich",
+			"lookupKeyRequired": "Lookup-Key erforderlich"
+		},
+		"table": {
+			"name": "Name",
+			"lookupKey": "Lookup-Key",
+			"entityType": "Entitätstyp",
+			"type": "Typ",
+			"status": "Status",
+			"updatedAt": "Geändert am",
+			"entityName": "Gruppe"
+		}
+	},
+	"plans": {
+		"drawer": {
+			"editTitle": "Plan bearbeiten",
+			"createTitle": "Plan erstellen",
+			"descriptionEdit": "Details des Plans bearbeiten.",
+			"descriptionCreate": "Details für den neuen Plan eingeben.",
+			"namePlaceholder": "Name des Plans eingeben",
+			"nameHelp": "Aussagekräftiger Name für den Plan.",
+			"planName": "Planname",
+			"lookupPlaceholder": "Slug für den Plan eingeben",
+			"purposeDescription": "Hilft dem Team, den Zweck des Plans zu verstehen."
+		},
+		"duplicate": {
+			"title": "Plan duplizieren",
+			"description": "Details für den duplizierten Plan eingeben. Leistungen, Credit-Zuteilungen und andere Einstellungen werden kopiert.",
+			"duplicate": "Duplizieren"
+		},
+		"archive": {
+			"title": "Plan archivieren",
+			"archiving": "Archivieren…",
+			"confirmDescription": "„{{name}}“ wirklich archivieren? Der Plan ist dann nicht mehr für neue Abos verfügbar."
+		},
+		"listPage": {
+			"title": "Pläne",
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"lookupKey": "Lookup-Key",
+				"status": "Status",
+				"createdAt": "Erstellt am"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"columns": {
+				"name": "Name",
+				"status": "Status",
+				"updatedAt": "Geändert am"
+			},
+			"entityName": "Plan",
+			"paginationUnit": "Pläne",
+			"rowActions": {
+				"edit": "Bearbeiten",
+				"duplicate": "Duplizieren",
+				"archive": "Archivieren"
+			},
+			"createWithAi": "Mit KI erstellen",
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Erstellen von Plänen. Zugriff beim Mandanten-Admin anfragen.",
+			"aiPricingWriteDeniedTooltip": "Die KI-Preiseinrichtung erstellt Pläne und Features und benötigt Schreibzugriff auf beides. Zugriff beim Mandanten-Admin anfragen.",
+			"emptyStateCustom": {
+				"heading": "Pläne",
+				"description": "Plan erstellen, um Preise anzuzeigen und Kunden abzurechnen."
+			},
+			"toast": {
+				"archiveSuccess": "Plan archiviert",
+				"archiveErrorFallback": "Archivieren des Plans fehlgeschlagen"
+			}
+		},
+		"tabs": {
+			"creditGrants": "Credit-Zuteilungen",
+			"entitlements": "Leistungen"
+		},
+		"entitlementsTab": {
+			"configSheet": {
+				"keysCount": "{{count}} Schlüssel",
+				"title": "Konfigurationswert"
+			},
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Ändern von Leistungen",
+			"emptyStateSubtitle": "Noch keine Leistungen im Plan"
+		},
+		"creditGrantsTab": {
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Ändern von Credit-Zuteilungen",
+			"empty": "Noch keine Credit-Zuteilungen im Plan"
+		},
+		"detailsPage": {
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Ändern dieses Plans. Zugriff beim Mandanten-Admin anfragen.",
+			"syncWriteDeniedTooltip": "Kein Zugriffsrecht zum Synchronisieren der Planpreise. Zugriff beim Mandanten-Admin anfragen.",
+			"syncStarted": "Synchronisierung gestartet. Sie dauert bis zu 1 Stunde.",
+			"syncError": "Synchronisieren des Plans mit den Abos fehlgeschlagen",
+			"noData": "Keine Plandaten vorhanden",
+			"loadError": "Laden des Plans fehlgeschlagen",
+			"syncButton": "Verbrauchsgebühren synchronisieren",
+			"syncing": "Wird synchronisiert...",
+			"fullySynced": "Alle Abos sind bereits mit den Preisen dieses Plans synchron.",
+			"syncCompleted": "Synchronisierung abgeschlossen. Erneut möglich.",
+			"syncFailed": "Synchronisierung fehlgeschlagen. Erneut versuchen.",
+			"syncHint": "Planpreise mit bestehenden Abos synchronisieren",
+			"syncRunning": "Synchronisierung läuft. Status unter",
+			"metadataUpdated": "Metadaten aktualisiert",
+			"metadataUpdateFailed": "Aktualisieren der Metadaten fehlgeschlagen",
+			"creditGrantAdded": "Credit-Zuteilung hinzugefügt",
+			"creditGrantAddFailed": "Hinzufügen der Credit-Zuteilung fehlgeschlagen",
+			"creditGrantsLoadError": "Laden der Credit-Zuteilungen fehlgeschlagen",
+			"entitlementsLoadError": "Laden der Leistungen fehlgeschlagen",
+			"unsyncedCountTooltip_one": "{{count}} Abo ist nicht mit den Preisen dieses Plans synchron.",
+			"unsyncedCountTooltip_other": "{{count}} Abos sind nicht mit den Preisen dieses Plans synchron."
+		},
+		"information": {
+			"loading": "Plandetails werden geladen...",
+			"planDetails": "Plandetails",
+			"createdDate": "Erstellt am",
+			"noMetadata": "Keine Metadaten vorhanden.",
+			"metadata": "Metadaten",
+			"writeDeniedTooltip": "Kein Zugriffsrecht zum Bearbeiten dieses Plans"
+		},
+		"pricing": {
+			"noWidget": "Kein Preis-Widget vorhanden",
+			"widgetsPageTitle": "Preis-Widgets",
+			"selectBillingPeriod": "Abrechnungszeitraum wählen",
+			"selectCurrency": "Währung wählen",
+			"fetchError": "Laden der Pläne fehlgeschlagen"
+		},
+		"organisms": {
+			"chargeLabels": {
+				"fixedCharge": "Fixe Gebühr",
+				"usageBasedCharge": "Verbrauchsbasierte Gebühr"
+			},
+			"setupCharges": {
+				"subtitle": "Festlegen, wie Kunden für diesen Plan zahlen.",
+				"planCharges": "Plangebühren",
+				"choosePricingModel": "Preismodell wählen",
+				"fixedChargesTitle": "Fixe Gebühren",
+				"usageBasedChargesTitle": "Verbrauchsbasierte Gebühren",
+				"addFixedCharge": "Fixe Gebühr hinzufügen",
+				"addUsageBasedCharges": "Verbrauchsbasierte Gebühren hinzufügen",
+				"subscriptionTypeFixed": "Fixe Gebühr",
+				"subscriptionTypeUsage": "Verbrauchsbasiert",
+				"fixedPricingDescription": "Festpreis, der nach festem Zeitplan abgerechnet wird.",
+				"usagePricingDescription": "Gebühren nach tatsächlichem Verbrauch."
+			},
+			"recurringForm": {
+				"calculatorAria": "Rechner für Abo-Laufzeit öffnen",
+				"perBilling": "pro {{period}}",
+				"billingTiming": "Abrechnungszeitpunkt",
+				"invoiceCadenceAdvance": "Im Voraus",
+				"invoiceCadenceArrear": "Nachträglich",
+				"invoiceCadenceAdvanceDesc": "Abrechnung zu Beginn jedes Abrechnungszyklus.",
+				"invoiceCadenceArrearDesc": "Abrechnung am Ende des Abrechnungszyklus.",
+				"minQuantity": "Mindestmenge",
+				"trialToggleTitle": "Mit kostenloser Testphase starten",
+				"trialToggleHint": "Fügt dem Abo eine kostenlose Testphase hinzu.",
+				"trialPeriodTitle": "Testphase",
+				"trialDaysPlaceholder": "Anzahl der Testtage"
+			},
+			"usageForm": {
+				"feature": "Feature",
+				"selectMeteredFeature": "Verbrauchsbasiertes Feature wählen",
+				"billingModel": "Preismodell",
+				"billingModelPlaceholder": "Preismodell",
+				"selectBillingPeriod": "Abrechnungszeitraum wählen",
+				"per": "pro",
+				"amountPlaceholder": "0,00",
+				"percentagePlaceholder": "0",
+				"bucketSize": "Bucket-Größe (optional)",
+				"bucketSizeNone": "Keine Buckets",
+				"bucketSizePlaceholder": "Keine Buckets",
+				"bucketSizeDescription": "Verbrauch vor der Aggregation in Buckets fester Größe aufteilen, z. B. Summen pro Stunde"
+			},
+			"priceForm": {
+				"displayName": "Anzeigename",
+				"enterDisplayName": "Anzeigename eingeben",
+				"currency": "Währung",
+				"billingPeriod": "Abrechnungszeitraum",
+				"price": "Preis",
+				"amountPlaceholderShort": "0",
+				"group": "Gruppe",
+				"groupPlaceholder": "Gruppe wählen (optional)",
+				"groupDescription": "Preis zur besseren Übersicht einer Gruppe zuordnen",
+				"startDateOptional": "Startdatum (optional)",
+				"selectStartDate": "Startdatum wählen"
+			},
+			"volumeTier": {
+				"from": "Von",
+				"fromSuffix": "(>)",
+				"upTo": "Bis",
+				"upToSuffix": "(<=)",
+				"flatFee": "Pauschale",
+				"perUnitPrice": "Preis pro Einheit",
+				"addTier": "Staffel hinzufügen",
+				"zeroPlaceholder": "0,00"
+			},
+			"planPriceTable": {
+				"start": "Start",
+				"end": "Ende",
+				"noDateInformation": "Keine Datumsangaben",
+				"fallbackName": "--",
+				"charges": "Gebühren",
+				"writeDeniedTooltip": "Kein Zugriffsrecht zum Ändern von Preisen. Zugriff beim Mandanten-Admin anfragen.",
+				"recurring": "Wiederkehrend",
+				"advance": "Im Voraus",
+				"arrear": "Nachträglich",
+				"usageBased": "Verbrauchsbasiert",
+				"notAvailable": "--",
+				"chargeTypeTooltips": {
+					"fixedRecurring": "Fixe Gebühren werden regelmäßig abgerechnet",
+					"advance": "Abrechnung zu Beginn jedes Abrechnungszyklus.",
+					"arrear": "Abrechnung am Ende des Abrechnungszyklus.",
+					"usageBased": "Gebühren nach tatsächlichem Verbrauch"
+				},
+				"queryBuilder": {
+					"displayName": "Anzeigename",
+					"amount": "Betrag",
+					"billingPeriod": "Abrechnungszeitraum"
+				}
+			}
+		}
+	},
+	"priceUnits": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Preiseinheiten. Zugriff beim Mandanten-Admin anfragen.",
+		"listPage": {
+			"title": "Preiseinheiten",
+			"paginationUnit": "Preiseinheiten",
+			"sortLabels": {
+				"name": "Name",
+				"code": "Code",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"code": "Code",
+				"baseCurrency": "Basiswährung",
+				"status": "Status",
+				"createdAt": "Erstellt am"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"emptyState": {
+				"heading": "Preiseinheiten",
+				"description": "Preiseinheit erstellen, um eigene Währungen oder Token für Preise festzulegen.",
+				"createButton": "Preiseinheit erstellen"
+			}
+		},
+		"drawer": {
+			"editTitle": "Preiseinheit bearbeiten",
+			"createTitle": "Preiseinheit erstellen",
+			"descriptionEdit": "Details der Preiseinheit bearbeiten.",
+			"descriptionCreate": "Details für die neue Preiseinheit eingeben.",
+			"namePlaceholder": "Name der Preiseinheit eingeben",
+			"nameHelp": "Aussagekräftiger Name für die Preiseinheit (z. B. Bitcoin, Token, Credits).",
+			"name": "Name",
+			"code": "Code",
+			"codePlaceholder": "Eindeutigen Code für die Preiseinheit eingeben",
+			"symbol": "Symbol",
+			"symbolPlaceholder": "Symbol eingeben (z. B. ₿, €, Token)",
+			"symbolHelp": "Anzeigesymbol der Preiseinheit (z. B. ₿ für Bitcoin, € für Euro, „Token“ für Token).",
+			"baseCurrency": "Basiswährung",
+			"selectBaseCurrency": "Basiswährung wählen",
+			"baseCurrencyHelp": "Code der Basiswährung (3 Buchstaben, z. B. USD, EUR, GBP).",
+			"conversionRate": "Umrechnungskurs",
+			"conversionPlaceholder": "0,01",
+			"conversionHelp": "Umrechnungskurs von dieser Preiseinheit in die Basiswährung. Muss größer als 0 sein. Beispiel: 0,01 bedeutet 100 Einheiten = 1,00 USD."
+		},
+		"selector": {
+			"currency": "Währung",
+			"selectCurrency": "Währung wählen",
+			"custom": "Benutzerdefiniert",
+			"standard": "Standard",
+			"errorLoading": "Laden der Optionen fehlgeschlagen",
+			"noOptions": "Keine Optionen verfügbar"
+		},
+		"toast": {
+			"updated": "Preiseinheit aktualisiert",
+			"created": "Preiseinheit erstellt",
+			"failedUpdate": "Aktualisieren der Preiseinheit fehlgeschlagen. Erneut versuchen.",
+			"failedCreate": "Erstellen der Preiseinheit fehlgeschlagen. Erneut versuchen."
+		},
+		"validation": {
+			"nameRequired": "Name erforderlich",
+			"codeRequired": "Code erforderlich",
+			"codeLength": "Code muss genau 3 Zeichen lang sein",
+			"symbolRequired": "Symbol erforderlich",
+			"baseCurrencyRequired": "Basiswährung erforderlich",
+			"baseCurrencyLength": "Basiswährung muss genau 3 Zeichen lang sein",
+			"conversionRateRequired": "Umrechnungskurs erforderlich",
+			"conversionRateNumber": "Umrechnungskurs muss eine gültige Zahl sein",
+			"conversionRatePositive": "Umrechnungskurs muss größer als 0 sein"
+		},
+		"table": {
+			"name": "Name",
+			"code": "Code",
+			"symbol": "Symbol",
+			"baseCurrency": "Basiswährung",
+			"conversionRate": "Umrechnungskurs",
+			"status": "Status",
+			"updatedAt": "Geändert am"
+		}
+	},
+	"prices": {
+		"updateDrawer": {
+			"title": "Preisdetails bearbeiten",
+			"description": "Unkritische Preisdetails wie Anzeigename, Beschreibung und Metadaten ändern.",
+			"displayName": "Anzeigename",
+			"displayNamePlaceholder": "Anzeigename eingeben",
+			"lookupKey": "Lookup-Key",
+			"lookupKeyPlaceholder": "Lookup-Key eingeben",
+			"saveDetails": "Details speichern",
+			"descriptionLabel": "Beschreibung",
+			"group": "Gruppe",
+			"groupPlaceholder": "Gruppe wählen (optional)",
+			"toastSuccess": "Preisdetails aktualisiert",
+			"toastFailed": "Aktualisieren der Preisdetails fehlgeschlagen. Erneut versuchen."
+		}
+	},
+	"features": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Features. Zugriff beim Mandanten-Admin anfragen.",
+		"alertSettingsWriteDeniedTooltip": "Kein Zugriffsrecht zum Verwalten der Warnungen für dieses Feature. Zugriff beim Mandanten-Admin anfragen.",
+		"listPage": {
+			"title": "Features",
+			"columns": {
+				"featureName": "Feature-Name",
+				"group": "Gruppe",
+				"type": "Typ",
+				"status": "Status",
+				"updatedAt": "Geändert am"
+			},
+			"sortLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			},
+			"filterLabels": {
+				"name": "Name",
+				"createdAt": "Erstellt am",
+				"status": "Status",
+				"type": "Typ",
+				"group": "Gruppe"
+			},
+			"filterStatus": {
+				"active": "Aktiv",
+				"inactive": "Inaktiv"
+			},
+			"filterTypes": {
+				"metered": "Verbrauchsbasiert",
+				"boolean": "Boolesch",
+				"static": "Statisch",
+				"config": "Konfiguration"
+			},
+			"typeChips": {
+				"metered": "Verbrauchsbasiert",
+				"boolean": "Boolesch",
+				"static": "Statisch",
+				"config": "Konfiguration",
+				"unknown": "Unbekannt"
+			},
+			"emptyCell": "—",
+			"paginationUnit": "Features",
+			"emptyState": {
+				"heading": "Features",
+				"description": "Erstes Feature erstellen, um festzulegen, wofür Kunden zahlen.",
+				"createButton": "Feature erstellen"
+			}
+		},
+		"drawer": {
+			"editTitle": "Feature bearbeiten",
+			"description": "Feature-Details ändern.",
+			"name": "Name",
+			"namePlaceholder": "Feature-Namen eingeben",
+			"descriptionLabel": "Beschreibung",
+			"group": "Gruppe",
+			"groupPlaceholder": "Gruppe wählen (optional)",
+			"unitSingular": "Einheit (Singular)",
+			"unitPlural": "Einheit (Plural)",
+			"unitSingularPh": "z. B. Einheit",
+			"unitPluralPh": "z. B. Einheiten",
+			"displayUnitSingular": "Anzeigeeinheit (Singular)",
+			"displayUnitPlural": "Anzeigeeinheit (Plural)",
+			"conversionFactor": "Umrechnungsfaktor der Anzeigeeinheit",
+			"conversionFactorPh": "z. B. 0,0000167",
+			"displayUnitPluralAutoSuffix": "",
+			"saveFeature": "Feature speichern"
+		},
+		"alerts": {
+			"dialogTitle": "Feature-Warnungen",
+			"enableTitle": "Warnungen aktivieren",
+			"enableLabel": "Feature-Verbrauch anhand der Schwellenwerte überwachen",
+			"enableDescription": "Benachrichtigung, wenn der Verbrauch dieses Features Schwellenwerte überschreitet",
+			"criticalThreshold": "Schwellenwert „Kritisch“",
+			"criticalHelp": "Warnung, wenn der Verbrauch die Stufe „Kritisch“ erreicht",
+			"warningThreshold": "Schwellenwert „Warnung“",
+			"warningHelp": "Warnung, wenn der Verbrauch die Stufe „Warnung“ erreicht",
+			"infoThreshold": "Schwellenwert „Info“",
+			"infoHelp": "Warnung, wenn der Verbrauch die Stufe „Info“ erreicht",
+			"remove": "Entfernen",
+			"add": "Hinzufügen",
+			"thresholdValue": "Schwellenwert",
+			"thresholdPlaceholder": "0,00",
+			"condition": "Bedingung",
+			"below": "Unter",
+			"above": "Über",
+			"saveChanges": "Speichern",
+			"saving": "Speichern...",
+			"toastAtLeastOneThreshold": "Mindestens einen Schwellenwert festlegen",
+			"toastInvalidCriticalThreshold": "Gültigen Schwellenwert „Kritisch“ eingeben",
+			"toastInvalidWarningThreshold": "Gültigen Schwellenwert „Warnung“ eingeben",
+			"toastInvalidInfoThreshold": "Gültigen Schwellenwert „Info“ eingeben"
+		},
+		"form": {
+			"name": "Name*",
+			"namePlaceholder": "Name des Features eingeben",
+			"type": "Typ*",
+			"lookupKey": "Lookup-Key",
+			"lookupKeyPlaceholder": "Eindeutigen Lookup-Key eingeben (optional)",
+			"unitName": "Name der Einheit",
+			"unitNameLower": "Name der Einheit",
+			"displayUnitName": "Name der Anzeigeeinheit",
+			"displayUnitNameLower": "Name der Anzeigeeinheit",
+			"featureDescription": "Feature-Beschreibung",
+			"featureDescriptionLower": "Feature-Beschreibung",
+			"addGroup": "Gruppe hinzufügen",
+			"unitSingular": "Einheit (Singular)",
+			"unitSingularPh": "Millisekunde",
+			"unitPlural": "Einheit (Plural)",
+			"unitPluralPh": "Millisekunden",
+			"displayUnitSingular": "Anzeigeeinheit (Singular)",
+			"displayUnitSingularPh": "Minute",
+			"displayUnitPlural": "Anzeigeeinheit (Plural)",
+			"displayUnitPluralPh": "Minuten",
+			"conversionFactor": "Umrechnungsfaktor",
+			"conversionFactorPh": "(z. B. 60000)",
+			"conversionFormula": "Einheitenwert = Anzeigewert * Umrechnungsfaktor",
+			"group": "Gruppe",
+			"groupPlaceholder": "Gruppe wählen (optional)",
+			"featureDescriptionLabel": "Feature-Beschreibung",
+			"descriptionPlaceholder": "Beschreibung eingeben",
+			"eventName": "Event-Name*",
+			"eventNamePlaceholder": "tokens_total",
+			"eventNameHelp": "Eindeutige Kennung des Events zum Filtern und Messen des Verbrauchs, z. B. user_signup, api_calls usw.",
+			"eventFilters": "Event-Filter",
+			"eventFiltersTitle": "Event-Filter",
+			"eventFiltersSubtitle": "Events nach Eigenschaften filtern, z. B. Region, Benutzertyp oder eigenen Attributen, um die Erfassung zu verfeinern.",
+			"aggregationChoose": "Art der Aggregation wählen.",
+			"aggregationFunction": "Aggregationsfunktion*",
+			"aggregationFunctionPh": "SUM",
+			"aggregationField": "Aggregationsfeld*",
+			"aggregationFieldPh": "tokens",
+			"aggregationFieldHelp": "Eigenschaft der Event-Daten, die aggregiert wird, z. B. tokens, messages_sent, storage_used.",
+			"customExpressionButton": "Eigener Ausdruck",
+			"aggregationFieldButton": "Aggregationsfeld",
+			"customExpression": "Eigener Ausdruck*",
+			"customExpressionPh": "ceil(duration_ms / 1000)",
+			"customExpressionHelp": "CEL-Formel, die pro Event die Menge berechnet. Variablen sind die Namen der Event-Eigenschaften auf oberster Ebene (z. B. duration_ms, tokens).\n\nVerfügbare Funktionen: max(a, b), min(a, b), abs(x), ceil(x), floor(x), round(x), pow(x, y), sqrt(x), log(x).\n\nBeispiele:\n• input_tokens + output_tokens\n• ceil(duration_ms / 1000)\n• min(usage, quota)\n• max(cores * hours * rate, 0.01)\n\nNur für SUM, AVG, MAX und LATEST verfügbar.",
+			"aggregationMultiplier": "Aggregationsmultiplikator*",
+			"aggregationMultiplierPh": "1",
+			"aggregationMultiplierHelp": "Multiplikator für die Aggregation, z. B. 1,5, 0,25 oder 1000.",
+			"groupByButton": "Gruppieren nach",
+			"groupBy": "Gruppieren nach",
+			"groupByPlaceholder": "z. B. user_id, tenant_id",
+			"groupByHelp": "Feld, nach dem die Aggregation gruppiert wird. Muss ein String sein (z. B. Name einer Event-Eigenschaft).",
+			"eventExample": "Event-Beispiel",
+			"pageTitle": "Feature erstellen",
+			"creating": "Feature wird erstellt...",
+			"unitDefault": "Einheit",
+			"unitsDefault": "Einheiten"
+		},
+		"details": {
+			"charges": "Gebühren",
+			"entitlements": "Leistungen",
+			"eventDetails": "Event-Details",
+			"eventName": "Event-Name",
+			"eventFilters": "Event-Filter",
+			"aggregationDetails": "Aggregationsdetails",
+			"type": "Typ",
+			"value": "Wert",
+			"customExpression": "Eigener Ausdruck",
+			"unitName": "Name der Einheit",
+			"displayUnitName": "Name der Anzeigeeinheit",
+			"usageReset": "Verbrauchs-Reset ",
+			"bucketSize": "Bucket-Größe",
+			"groupBy": "Gruppieren nach",
+			"metadata": "Metadaten"
+		}
+	},
+	"entityChargesPage": {
+		"addChargesPageTitle": "Gebühren hinzufügen: {{name}}",
+		"entityTypeDisplay": {
+			"PLAN": "Plan",
+			"ADDON": "Add-on",
+			"COSTSHEET": "Kostenblatt"
+		},
+		"selectChargeTypeTitle": "Gebührentyp wählen",
+		"addChargeOptionsGroupAria": "Optionen zum Hinzufügen von Gebühren",
+		"addFixedCharge": "Fixe Gebühr hinzufügen",
+		"addUsageBasedCharges": "Verbrauchsbasierte Gebühren hinzufügen",
+		"cannotSaveChargesAria": "Speichern nicht möglich — zuerst alle Gebührenformulare ausfüllen",
+		"saveChargesAria": "Gebühren speichern ({{entity}})",
+		"entityLabelsLower": {
+			"PLAN": "Plan",
+			"ADDON": "Add-on",
+			"COST_SHEET": "Kostenblatt"
+		},
+		"subscriptionCalculator": {
+			"contractAmount": "Vertragsbetrag",
+			"contractTerm": "Vertragslaufzeit",
+			"displayAmount": "Angezeigter Betrag:",
+			"invalidAmountHint": "Gültigen Vertragsbetrag eingeben, um die Berechnung zu sehen.",
+			"confirmApply": "OK",
+			"perPlanPeriodSuffix": {
+				"DAILY": " (pro Tag)",
+				"WEEKLY": " (pro Woche)",
+				"MONTHLY": " (pro Monat)",
+				"QUARTERLY": " (pro Quartal)",
+				"HALF_YEARLY": " (pro Halbjahr)",
+				"ANNUAL": " (pro Jahr)"
+			},
+			"periodLabels": {
+				"DAILY": "Täglich",
+				"WEEKLY": "Wöchentlich",
+				"MONTHLY": "Monatlich",
+				"QUARTERLY": "Vierteljährlich",
+				"HALF_YEARLY": "Halbjährlich",
+				"ANNUAL": "Jährlich"
+			}
+		}
+	},
+	"chargeValue": {
+		"priceOverrideApplied": "Preis angepasst",
+		"tierDetectionPrefix": "Staffel ",
+		"volume": "Volumen",
+		"slab": "Stufen",
+		"tierPricingTitle": "Staffelpreise ({{mode}})",
+		"overridden": "(Angepasst)",
+		"units": "Einheiten",
+		"perUnit": "pro Einheit",
+		"flatFee": "Pauschale",
+		"noCouponApplied": "Kein Gutschein angewendet",
+		"tierRangeWithUnits": "{{range}} Einheiten",
+		"perUnitLine": "{{symbol}}{{amount}} pro Einheit",
+		"flatFeePlusLine": "+ {{symbol}}{{amount}} Pauschale",
+		"override": {
+			"billingModelLine": "Preismodell: {{from}} → {{to}}",
+			"tierModeLine": "Staffelmodus: {{from}} → {{to}}",
+			"amountLine": "Betrag: {{from}} → {{to}}",
+			"quantityLine": "Menge: 1 → {{to}}",
+			"packageSizeLine": "Paketgröße: {{from}} Einheiten → {{to}} Einheiten",
+			"tiersCountLine": "Staffeln: {{from}} → {{to}}",
+			"tierStructureModified": "Staffelstruktur geändert",
+			"priceConfigurationModified": "Preiskonfiguration geändert",
+			"tierDetailFrom": "Von (>): {{from}} → {{to}}",
+			"tierDetailUpTo": "Bis (<=): {{from}} → {{to}}",
+			"tierDetailPerUnit": "Preis pro Einheit: {{from}} → {{to}}",
+			"tierDetailFlatFee": "Pauschale: {{from}} → {{to}}",
+			"tierHeader": "Staffel {{n}}",
+			"tierLine": "{{header}}: {{details}}",
+			"tierAdded": "{{header}} hinzugefügt: {{details}}",
+			"tierAddedDetails": "Von (>): {{from}}, Bis (<=): {{upTo}}, Preis pro Einheit: {{perUnit}}, Pauschale: {{flatFee}}",
+			"detailSep": ", "
+		}
+	},
+	"jsonEditor": {
+		"title": "Konfigurationswert (JSON)",
+		"showEditor": "Editor anzeigen",
+		"hideEditor": "Editor ausblenden",
+		"validJson": "Gültiges JSON",
+		"errorInvalidJson": "Ungültiges JSON",
+		"errorMustBeObject": "Muss ein JSON-Objekt sein",
+		"lines": "Zeilen"
+	},
+	"configKeyValueEditor": {
+		"title": "Konfigurationswerte",
+		"addRow": "Hinzufügen",
+		"keyHeader": "Schlüssel",
+		"valueHeader": "Wert",
+		"keyPlaceholder": "usage_limit",
+		"valuePlaceholder": "100",
+		"errorDuplicateKey": "Doppelter Schlüssel: „{{key}}“",
+		"errorEmptyValue": "Wert erforderlich",
+		"errorEmptyKey": "Schlüssel erforderlich",
+		"removeRow": "Zeile entfernen"
+	},
+	"entitlements": {
+		"usageResetPeriod": {
+			"DAILY": "Täglich",
+			"WEEKLY": "Wöchentlich",
+			"MONTHLY": "Monatlich",
+			"QUARTERLY": "Vierteljährlich",
+			"HALF_YEARLY": "Halbjährlich",
+			"ANNUAL": "Jährlich",
+			"NEVER": "Nie"
+		},
+		"validation": {
+			"featureMeterRequired": "Feature muss einen zugehörigen Zähler haben",
+			"usageLimitNegative": "Verbrauchslimit darf nicht negativ sein",
+			"usageLimitRequired": "Verbrauchslimit erforderlich",
+			"usageResetRequired": "Zeitraum für Verbrauchs-Reset erforderlich",
+			"staticValueRequired": "Wert erforderlich",
+			"staticValueNegative": "Wert darf nicht negativ sein",
+			"staticValueEmpty": "Wert darf nicht leer sein",
+			"selectFeature": "Feature wählen",
+			"invalidFeatureType": "Ungültiger Feature-Typ",
+			"featureAlreadyAdded": "Feature bereits hinzugefügt",
+			"addAtLeastOne": "Mindestens eine Leistung hinzufügen",
+			"allowanceRequired": "Wert eingeben",
+			"allowancePositive": "Wert muss größer als null sein",
+			"durationRequired": "Eingeben, wie oft der Wert erneuert wird"
+		},
+		"errors": {
+			"entityIdRequired": "Entitäts-ID erforderlich"
+		},
+		"toast": {
+			"addedSuccess": "Leistungen hinzugefügt",
+			"addFailed": "Hinzufügen der Leistungen fehlgeschlagen. Erneut versuchen."
+		},
+		"addDrawer": {
+			"title": "Leistung hinzufügen",
+			"description": "Features festlegen, auf die Kunden Anspruch haben.",
+			"featuresLabel": "Features",
+			"selectFeaturePlaceholder": "Feature wählen",
+			"valueLabel": "Wert",
+			"enterValuePlaceholder": "Wert eingeben",
+			"setInfiniteLabel": "Unbegrenzt",
+			"usageResetLabel": "Verbrauchs-Reset",
+			"usageResetPlaceholder": "Reset-Zeitraum wählen",
+			"usageResetDescription": "Werte werden im angegebenen Intervall zurückgesetzt",
+			"softLimitLabel": "Weiches Limit",
+			"softLimitDescription": "Wenn aktiviert, bleibt der Zugriff auch bei überschrittenem Limit bestehen.",
+			"cancel": "Abbrechen",
+			"add": "Hinzufügen",
+			"addAnotherFeature": "Weiteres Feature hinzufügen",
+			"save": "Speichern",
+			"unlimitedDisplay": "Unbegrenzt",
+			"calculatorAriaLabel": "Rechner für Anzeigewert",
+			"unitsFallback": "Einheiten",
+			"configValueRequired": "Konfigurations-Features benötigen ein gültiges JSON-Objekt",
+			"durationHour": "Stunde",
+			"durationDay": "Tag",
+			"durationWeek": "Woche",
+			"windowStartsLabel": "Beginn des Zeitfensters",
+			"stackingLabel": "Kombination",
+			"stackingAdditive": "Additiv",
+			"stackingParallel": "Parallel",
+			"overageHint": "Verbrauch über dem Wert wird zum Verbrauchspreis des Plans abgerechnet",
+			"previewRecurringFoot": "{{windows}} Zeitfenster in einem 30-Tage-Zyklus — {{total}} insgesamt, jeweils {{quota}}.",
+			"previewPeriodFoot": "{{quota}} für den gesamten Abrechnungszeitraum.",
+			"previewUnlimitedFoot": "Keine Obergrenze — Verbrauch wird erfasst, aber nie abgerechnet.",
+			"grantUnavailable": "Wiederkehrende Werte für dieses Feature nicht verfügbar",
+			"durationBillingPeriod": "Abrechnungszeitraum",
+			"durationHour_one": "Stunde",
+			"durationHour_other": "Stunden",
+			"durationDay_one": "Tag",
+			"durationDay_other": "Tage",
+			"durationWeek_one": "Woche",
+			"durationWeek_other": "Wochen",
+			"allowanceTypeLabel": "Werttyp",
+			"typeQuantity": "Menge",
+			"typeAmount": "Betrag",
+			"allowanceValueLabel": "Wert",
+			"refreshPeriodLabel": "Verbrauchs-Reset",
+			"noLimitLabel": "Unbegrenzt",
+			"windowStartsCardFirstUsage": "Bei erster Nutzung",
+			"windowStartsCardUnitStart": "Kalendergrenze",
+			"advancedLabel": "Erweitert",
+			"cadenceHourly": "Stündlich",
+			"cadenceDaily": "Täglich",
+			"cadenceWeekly": "Wöchentlich",
+			"cadenceBillingPeriod": "Jeder Abrechnungszeitraum",
+			"infoAria": "Mehr zu {{field}}",
+			"typeInfo": "Menge — in Zählereinheiten.\nBetrag — in Währung.",
+			"windowStartsInfo": "Bei erster Nutzung — beginnt mit dem ersten Event des Kunden.\nKalendergrenze — beginnt mit jeder Stunde, jedem Tag oder jeder Woche.",
+			"stackingInfo": "Additiv — Plan und Add-ons teilen sich ein Kontingent.\nParallel — jede Quelle hat ihr eigenes Zeitfenster.",
+			"addedLabel": "Hinzugefügt",
+			"removeAriaLabel": "{{name}} entfernen",
+			"deferredCadence": "Gilt ab Ende des aktuellen Zeitfensters, {{when}}.",
+			"deferredCut": "Unter den in diesem Zeitfenster bereits verbrauchten {{used}}, gilt daher erst ab Ende des aktuellen Zeitfensters, {{when}}."
+		},
+		"displayCalculator": {
+			"titleFallback": "Anzeigewert",
+			"noDisplayUnit": "Keine Anzeigeeinheit für dieses Feature konfiguriert.",
+			"title": "Wert in Anzeigeeinheiten festlegen",
+			"description": "Wert in <strongDisplay>{{displayUnit}}</strongDisplay> eingeben, um das entsprechende Verbrauchslimit in <strongBase>{{baseUnit}}</strongBase> zu sehen.",
+			"valueInDisplayUnitLabel": "Wert in Anzeigeeinheit",
+			"enterValuePlaceholder": "Wert eingeben",
+			"calculatedUsageLimit": "Berechnetes Verbrauchslimit:",
+			"conversionFactor": "Der Umrechnungsfaktor für dieses Feature beträgt <rate>{{rate}}</rate>.",
+			"emDash": "—",
+			"confirm": "OK"
+		},
+		"editDrawer": {
+			"title": "Leistung bearbeiten: {{name}}",
+			"unknownFeature": "Unbekannt",
+			"description": "Leistungswerte für dieses Abo anpassen",
+			"featureType": "Feature-Typ",
+			"usageLimit": "Verbrauchslimit",
+			"enterUsageLimitPlaceholder": "Verbrauchslimit eingeben",
+			"originalPrefix": "Original:",
+			"resetsSuffix": " (Reset: {{period}})",
+			"setInfiniteLabel": "Unbegrenzt",
+			"staticValue": "Statischer Wert",
+			"enterStaticPlaceholder": "Statischen Wert eingeben",
+			"notSet": "Nicht festgelegt",
+			"enabledLabel": "Aktiviert",
+			"enabled": "Aktiviert",
+			"disabled": "Deaktiviert",
+			"originalBooleanPrefix": "Original:",
+			"cancel": "Abbrechen",
+			"resetToDefault": "Auf Standard zurücksetzen",
+			"saveOverride": "Anpassung speichern",
+			"planAllowance": "Planwert: {{value}}",
+			"allowanceHelp": "Die Anpassung ersetzt den Planwert nur für diesen Kunden."
+		},
+		"overridesTable": {
+			"columnFeatureName": "Feature-Name",
+			"columnEntityType": "Entitätstyp",
+			"columnFeatureType": "Feature-Typ",
+			"columnValue": "Wert",
+			"tooltipUsageLimit": "Verbrauchslimit: {{from}} → {{to}}",
+			"tooltipStaticValue": "Statischer Wert: {{from}} → {{to}}",
+			"tooltipStatus": "Status: {{from}} → {{to}}",
+			"tooltipConfig": "Konfigurationswert für dieses Abo angepasst",
+			"valuePlaceholder": "--",
+			"perPeriodSuffix": " / {{period}}",
+			"featureTypeMetered": "Verbrauchsbasiert",
+			"featureTypeBoolean": "Boolesch",
+			"featureTypeStatic": "Statisch",
+			"overrideAppliedTitle": "Leistung angepasst",
+			"edit": "Bearbeiten",
+			"noEntitlements": "Keine Leistungen verfügbar",
+			"unlimited": "Unbegrenzt",
+			"enabled": "Aktiviert",
+			"disabled": "Deaktiviert",
+			"unknownFeature": "Unbekanntes Feature",
+			"tooltipAllowance": "Wert: {{from}} → {{to}}",
+			"columnMeasure": "Messgröße",
+			"measureAmountLabel": "Betrag",
+			"measureQuantityLabel": "Menge"
+		},
+		"subscriptionEdit": {
+			"columnSource": "Quelle",
+			"sourcePlan": "Plan",
+			"sourceAddon": "Add-on",
+			"sourceSubscription": "Abo",
+			"sourceOverride": "Abo-Anpassung",
+			"resetAction": "Auf Standard zurücksetzen",
+			"resetConfirmTitle": "„{{name}}“ auf Planstandard zurücksetzen?",
+			"resetConfirmDescription": "Die Abo-Anpassung wird entfernt. Die Leistung des Plans gilt dann wieder.",
+			"deleteConfirmTitle": "Leistung für „{{name}}“ löschen?",
+			"saveSuccess": "Leistung aktualisiert",
+			"saveFailed": "Aktualisieren der Leistung fehlgeschlagen",
+			"deleteSuccess": "Leistung entfernt",
+			"deleteFailed": "Entfernen der Leistung fehlgeschlagen",
+			"createRequiresParent": "Anpassung ohne übergeordnete Leistung nicht möglich",
+			"editBlockedMultipleSources": "Dieses Kontingent stammt aus mehreren Leistungen. Stattdessen im Plan oder Add-on ändern."
+		},
+		"allowance": {
+			"unlimited": "Unbegrenzt",
+			"perPeriod": "{{amount}} / {{period}}",
+			"separateAllowances": "separat",
+			"backedByGrant": "Zuteilung",
+			"backedByLegacy": "Legacy"
+		},
+		"subscriptionEntitlementGrants": {
+			"featureName": "Gesamter Verbrauch",
+			"source": "Abo",
+			"addFeatureEntitlement": "Feature-Leistung",
+			"addSubscriptionEntitlementGrant": "Abo-Leistung",
+			"actionsMenu": "Aktionen für Leistung",
+			"editQuota": "Kontingent bearbeiten",
+			"deleteConfirmTitle": "Diese Abo-Leistung löschen?",
+			"deleteConfirmDescription": "Das aktuelle Zeitfenster endet sofort. Bereits verbrauchtes Kontingent wird nicht zurückgefordert.",
+			"createTitle": "Abo-Leistung hinzufügen",
+			"createDescription": "Der Verbrauch aller Positionen zählt zu diesem Kontingent. Darüber hinaus wird abgerechnet.",
+			"editTitle": "Leistungskontingent bearbeiten",
+			"editDescription": "Der Rest des aktuellen Zeitfensters wird übernommen; es gibt kein neues Kontingent.",
+			"quotaLabel": "Kontingentbetrag",
+			"quotaPlaceholder": "z. B. 50",
+			"quotaRequired": "Betrag größer als null eingeben",
+			"windowLabel": "Reset",
+			"windowPeriod": "Jeder Abrechnungszeitraum",
+			"windowHour": "Stündlich",
+			"windowDay": "Täglich",
+			"windowWeek": "Wöchentlich",
+			"everyLabel": "Alle",
+			"everyRequired": "Ganze Zahl ab 1 eingeben",
+			"allocationLabel": "Beginn des Zeitfensters",
+			"allocationFirstUsage": "Bei erster Nutzung",
+			"allocationUnitStart": "Zu Beginn der Stunde, des Tages oder der Woche",
+			"stackingInfo": "Additiv — Abo-Leistungen teilen sich ein Kontingent.\nParallel — jede hat ihr eigenes Zeitfenster.",
+			"startDateLabel": "Startdatum (optional)",
+			"startDateHint": "Standard: jetzt",
+			"startDateHintNewSubscription": "Standard: Abo-Beginn",
+			"endDateLabel": "Enddatum (optional)",
+			"save": "Speichern",
+			"createSuccess": "Abo-Leistung hinzugefügt",
+			"updateSuccess": "Leistungskontingent aktualisiert",
+			"deleteSuccess": "Abo-Leistung gelöscht",
+			"saveFailed": "Speichern der Abo-Leistung fehlgeschlagen",
+			"deleteFailed": "Löschen der Abo-Leistung fehlgeschlagen",
+			"sectionTitle": "Leistungen",
+			"amountColumn": "Kontingent"
+		}
+	},
+	"premiumFeature": {
+		"tooltip": "Premium-Feature",
+		"dialogTitle": "Premium-Feature",
+		"dialogDescription": "Dies ist ein Premium-Feature. Zur Nutzung ist ein Upgrade auf einen Premium-Plan nötig.",
+		"contactUs": "Kontakt"
+	},
+	"priceDialogs": {
+		"billingModels": {
+			"flatFee": "Pauschale",
+			"package": "Paket",
+			"volumeTiered": "Volumenstaffel",
+			"slabTiered": "Stufenstaffel",
+			"percentageFee": "Prozentuale Gebühr"
+		},
+		"originalPrice": "Originalpreis",
+		"billingModel": "Preismodell",
+		"bucketSize": "Bucket-Größe (optional)",
+		"bucketSizePlaceholder": "Keine Buckets",
+		"bucketSizeSetOnMeter": "Bereits am Zähler festgelegt ({{bucketSize}}) - ein Preis kann keine eigene Größe festlegen.",
+		"selectBillingModel": "Preismodell wählen",
+		"overrideAmountLabel": "Angepasster Betrag ({{unit}})",
+		"enterNewAmountOptional": "Neuen Betrag eingeben (optional)",
+		"tiers": "Staffeln",
+		"packageConfiguration": "Paketkonfiguration",
+		"unitsPerPackage": "Einheiten pro Paket",
+		"enterUnitsPerPackage": "Einheiten pro Paket eingeben",
+		"originalUnitsPerPackage": "Original: {{count}} Einheiten pro Paket",
+		"effectiveFromOptional": "Gültig ab (optional)",
+		"selectDateScheduledUpdate": "Datum für geplante Änderung wählen",
+		"schedulePriceChangeHint": "Preisänderung für ein künftiges Datum planen",
+		"priceOverriddenNotice": "Dieser Preis wurde angepasst. Änderungen oben prüfen.",
+		"cancel": "Abbrechen",
+		"reset": "Zurücksetzen",
+		"modifyPricingDescription": "Preiskonfiguration für {{name}} ändern",
+		"updatePricingDescription": "Preiskonfiguration (Betrag, Preismodell, Staffeln) für {{name}} aktualisieren",
+		"thisChargeFallback": "diese Gebühr",
+		"overrideTitle": "Preiskonfiguration anpassen",
+		"updateTitle": "Preis aktualisieren",
+		"overridePrice": "Preis anpassen",
+		"updateOverride": "Anpassung aktualisieren",
+		"updatePrice": "Preis aktualisieren",
+		"failedUpdateToast": "Aktualisieren des Preises fehlgeschlagen",
+		"toastScheduled": "{{name}} gilt ab {{date}}.",
+		"scheduleNeedsChange": "Preis ändern, um eine Aktualisierung zu planen",
+		"toastUpdated": "{{name}} aktualisiert.",
+		"fallbackPriceName": "Preis",
+		"overridePercentageLabel": "Angepasster Prozentsatz",
+		"enterNewPercentageOptional": "Neuen Prozentsatz eingeben (optional)"
+	}
+}

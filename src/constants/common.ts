@@ -1,4 +1,5 @@
 import { getCustomCurrencySymbol } from '@/utils/common/custom_currency';
+import { localNum } from '@/utils/common/format_number';
 // =============================================================================
 // COMMON CONSTANTS & UTILITIES
 // =============================================================================
@@ -12,7 +13,7 @@ const ISO_FORMAT_PLACEHOLDER = 'USD';
 
 export const formatCurrency = (amount: number | string, currency: string): string => {
 	const numAmount = typeof amount === 'string' ? parseFloat(amount) : amount;
-	if (isNaN(numAmount)) return `${getCurrencySymbol(currency)}0.00`;
+	if (isNaN(numAmount)) return `${getCurrencySymbol(currency)}${localNum('0.00')}`;
 
 	// Intl only accepts a well-formed ISO code and throws on anything else, so a custom
 	// currency is formatted against a placeholder and its symbol swapped into the result.
@@ -28,21 +29,21 @@ export const formatCurrency = (amount: number | string, currency: string): strin
 			maximumFractionDigits: 2,
 		}).formatToParts(numAmount);
 	} catch {
-		return `${getCurrencySymbol(currency)}${numAmount.toFixed(2)}`;
+		return `${getCurrencySymbol(currency)}${localNum(numAmount.toFixed(2))}`;
 	}
 
-	return parts.map((part) => (part.type === 'currency' && customSymbol ? customSymbol : part.value)).join('');
+	return parts.map((part) => (part.type === 'currency' ? (customSymbol ?? part.value) : localNum(part.value))).join('');
 };
 
 export const formatAmount = (amount: number | string, currency?: string): string => {
 	const numAmount = typeof amount === 'string' ? parseFloat(amount) : amount;
-	if (isNaN(numAmount)) return '0.00';
+	if (isNaN(numAmount)) return localNum('0.00');
 
 	if (currency) {
 		return formatCurrency(numAmount, currency);
 	}
 
-	return numAmount.toFixed(2);
+	return localNum(numAmount.toFixed(2));
 };
 
 export const getCurrencySymbol = (currency: string): string => {
@@ -74,7 +75,7 @@ export const formatDate = (date: string | Date): string => {
 	const dateObj = typeof date === 'string' ? new Date(date) : date;
 	if (isNaN(dateObj.getTime())) return '--';
 
-	return new Intl.DateTimeFormat('en-US', {
+	return new Intl.DateTimeFormat(undefined, {
 		year: 'numeric',
 		month: 'short',
 		day: 'numeric',
@@ -87,7 +88,7 @@ export const formatDateTime = (date: string | Date): string => {
 	const dateObj = typeof date === 'string' ? new Date(date) : date;
 	if (isNaN(dateObj.getTime())) return '--';
 
-	return new Intl.DateTimeFormat('en-US', {
+	return new Intl.DateTimeFormat(undefined, {
 		year: 'numeric',
 		month: 'short',
 		day: 'numeric',
@@ -106,7 +107,7 @@ export const toSentenceCase = (str: string): string => {
 };
 
 export const formatPercentage = (value: number, decimals: number = 1): string => {
-	return `${value.toFixed(decimals)}%`;
+	return `${localNum(value.toFixed(decimals))}%`;
 };
 
 export { default as formatNumber } from '@/utils/common/format_number';

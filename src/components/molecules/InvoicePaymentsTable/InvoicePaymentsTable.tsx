@@ -11,6 +11,7 @@ import { PAYMENT_METHOD_TYPE } from '@/constants';
 import DropdownMenu, { DropdownMenuOption, getCopyIdOption } from '../DropdownMenu';
 import toast from 'react-hot-toast';
 import { useNavigate } from 'react-router';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	data: Payment[];
@@ -168,7 +169,7 @@ const InvoicePaymentsTable: FC<Props> = ({ data }) => {
 			},
 			{
 				title: 'Amount',
-				render: (payment) => `${getCurrencySymbol(payment.currency)} ${payment.amount}`,
+				render: (payment) => `${getCurrencySymbol(payment.currency)} ${localNum(payment.amount)}`,
 			},
 			{
 				title: '',

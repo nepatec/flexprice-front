@@ -3,6 +3,7 @@ import { Card } from '@/components/atoms';
 import { TIER_MODE } from '@/models/Price';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface TierBreakdownItem {
 	range: string;
@@ -23,7 +24,7 @@ interface Props {
 const TierBreakdown: FC<Props> = ({ tiers, totalCost, effectiveRate, tierMode, currency, usageQuantity }) => {
 	const { t } = useTranslation('billing');
 	const currencySymbol = getCurrencySymbol(currency);
-	const volumeRate = `${currencySymbol}${effectiveRate}`;
+	const volumeRate = `${currencySymbol}${localNum(effectiveRate)}`;
 
 	return (
 		<Card className='p-4'>
@@ -44,7 +45,7 @@ const TierBreakdown: FC<Props> = ({ tiers, totalCost, effectiveRate, tierMode, c
 						<span className='text-content-tertiary'>{t('tierBreakdown.totalCost')}</span>
 						<span className='ms-2 font-medium'>
 							{currencySymbol}
-							{totalCost}
+							{localNum(totalCost)}
 						</span>
 					</div>
 				</div>
@@ -83,14 +84,14 @@ const TierBreakdown: FC<Props> = ({ tiers, totalCost, effectiveRate, tierMode, c
 										<span className='text-content-tertiary'>{t('tierBreakdown.rate')}</span>
 										<span className='ms-2 font-medium'>
 											{currencySymbol}
-											{tier.rate}
+											{localNum(tier.rate)}
 										</span>
 									</div>
 									<div className='flex-1'>
 										<span className='text-content-tertiary'>{t('tierBreakdown.cost')}</span>
 										<span className='ms-2 font-medium'>
 											{currencySymbol}
-											{tier.cost}
+											{localNum(tier.cost)}
 										</span>
 									</div>
 								</div>

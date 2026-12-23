@@ -14,6 +14,7 @@ import toast from 'react-hot-toast';
 import { LoaderCircleIcon } from 'lucide-react';
 import { CONNECTION_PROVIDER_TYPE } from '@/models/Connection';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	isOpen: boolean;
@@ -87,7 +88,7 @@ const RecordPaymentTopup: FC<Props> = ({
 		[wallets, currency],
 	);
 	const walletOptions = filteredWallets.map((wallet) => ({
-		label: `${wallet.name || 'Unnamed Wallet'} (${getCurrencySymbol(wallet.currency)}${wallet.balance || 0})`,
+		label: `${wallet.name || 'Unnamed Wallet'} (${getCurrencySymbol(wallet.currency)}${localNum(wallet.balance || 0)})`,
 		value: wallet.id,
 	}));
 	const selectOptions =
@@ -149,7 +150,7 @@ const RecordPaymentTopup: FC<Props> = ({
 		if (!formData.amount || formData.amount <= 0) {
 			newErrors.amount = 'Amount is required and must be greater than 0';
 		} else if (max_amount && formData.amount > max_amount) {
-			newErrors.amount = `Amount cannot exceed ${getCurrencySymbol(currency)}${max_amount}`;
+			newErrors.amount = `Amount cannot exceed ${getCurrencySymbol(currency)}${localNum(max_amount)}`;
 		}
 
 		if (!formData.payment_method_type) {
@@ -374,7 +375,9 @@ const RecordPaymentTopup: FC<Props> = ({
 						value={formData.amount.toString()}
 						onChange={(value) => setFormData({ ...formData, amount: Number(value) || 0 })}
 						error={errors.amount}
-						description={max_amount ? t('payments.amountDueInline', { amount: `${getCurrencySymbol(currency)}${max_amount}` }) : undefined}
+						description={
+							max_amount ? t('payments.amountDueInline', { amount: `${getCurrencySymbol(currency)}${localNum(max_amount)}` }) : undefined
+						}
 					/>
 
 					<Select

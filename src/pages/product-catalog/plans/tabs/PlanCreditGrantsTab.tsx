@@ -52,12 +52,12 @@ const PlanCreditGrantsTab = () => {
 			return await CreditGrantApi.create(grantWithPlanId);
 		},
 		onSuccess: () => {
-			toast.success('Credit grant added successfully');
+			toast.success(t('catalog:plans.detailsPage.creditGrantAdded', 'Credit grant added successfully'));
 			setCreditGrantModalOpen(false);
 			refetchQueries(['planCreditGrants', planId!]);
 		},
 		onError: (error: Error) => {
-			toast.error(error.message || 'Failed to add credit grant');
+			toast.error(error.message || t('catalog:plans.detailsPage.creditGrantAddFailed', 'Failed to add credit grant'));
 		},
 	});
 
@@ -93,7 +93,7 @@ const PlanCreditGrantsTab = () => {
 	}
 
 	if (isError) {
-		toast.error('Error loading credit grants');
+		toast.error(t('catalog:plans.detailsPage.creditGrantsLoadError', 'Error loading credit grants'));
 		return null;
 	}
 
@@ -136,7 +136,11 @@ const PlanCreditGrantsTab = () => {
 						/>
 					</Card>
 				) : (
-					<NoDataCard title={t('catalog:plans.tabs.creditGrants')} subtitle='No credit grants added to the plan yet' cta={addButton} />
+					<NoDataCard
+						title={t('catalog:plans.tabs.creditGrants')}
+						subtitle={t('catalog:plans.creditGrantsTab.empty', 'No credit grants added to the plan yet')}
+						cta={addButton}
+					/>
 				)}
 			</div>
 		</>

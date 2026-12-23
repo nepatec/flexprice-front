@@ -46,6 +46,7 @@ import { logger } from '@/utils/common/Logger';
 import { PremiumFeatureIcon } from '@/components/molecules/PremiumFeature/PremiumFeature';
 import { useTranslation } from 'react-i18next';
 import { useCurrentUserPermissions } from '@/hooks/useCurrentUserPermissions';
+import { localNum } from '@/utils/common/format_number';
 
 const formatWalletStatus = (status?: string) => {
 	const statusMap: Record<string, string> = {
@@ -425,12 +426,14 @@ const CustomerWalletTab = () => {
 									},
 									{
 										label: 'Conversion Rate',
-										value: <span>{`1 Credit = ${activeWallet?.conversion_rate}${getCurrencySymbol(activeWallet?.currency ?? '')}`}</span>,
+										value: (
+											<span>{`1 Credit = ${localNum(activeWallet?.conversion_rate)}${getCurrencySymbol(activeWallet?.currency ?? '')}`}</span>
+										),
 									},
 									{
 										label: 'Top-up Rate',
 										value: (
-											<span>{`1 Credit = ${activeWallet?.topup_conversion_rate}${getCurrencySymbol(activeWallet?.currency ?? '')}`}</span>
+											<span>{`1 Credit = ${localNum(activeWallet?.topup_conversion_rate)}${getCurrencySymbol(activeWallet?.currency ?? '')}`}</span>
 										),
 									},
 								]}>

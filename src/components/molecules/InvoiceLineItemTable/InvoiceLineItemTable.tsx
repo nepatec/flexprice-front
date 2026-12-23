@@ -8,6 +8,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/comp
 import { useTranslation } from 'react-i18next';
 import LineItemGrantInfo from './LineItemGrantInfo';
 import { getGrantAllowance } from './grantAllowance';
+import { localNum } from '@/utils/common/format_number';
 interface Props {
 	data: LineItem[];
 	currency?: string;
@@ -28,7 +29,7 @@ interface Props {
 }
 
 const formatAmount = (amount: number, currency: string): string => {
-	return `${getCurrencySymbol(currency)}${amount}`;
+	return `${getCurrencySymbol(currency)}${localNum(amount)}`;
 };
 
 const InvoiceLineItemTable: FC<Props> = ({
@@ -124,7 +125,7 @@ const InvoiceLineItemTable: FC<Props> = ({
 												{item.period_start && item.period_end ? formatBillingPeriod(item.period_start, item.period_end) : na}
 											</td>
 										)}
-										<td className='py-4 px-4 text-end text-sm text-content-tertiary'>{item.quantity ? item.quantity : na}</td>
+										<td className='py-4 px-4 text-end text-sm text-content-tertiary'>{item.quantity ? localNum(item.quantity) : na}</td>
 										<td className='py-4 px-0 text-end w-36  text-sm text-content-tertiary'>
 											<LineItemGrantInfo item={item}>{formatAmount(item.amount ?? 0, item.currency)}</LineItemGrantInfo>
 										</td>

@@ -4,6 +4,7 @@ import { FlexpriceTable, ColumnData } from '@/components/molecules';
 import { Chip, Select, ShortPagination, Spacer, ActionButton } from '@/components/atoms';
 import TaskRunApi, { TaskRun } from '@/api/TaskRunApi';
 import { formatDistanceToNow } from 'date-fns';
+import { de } from 'date-fns/locale/de';
 import usePagination, { PAGINATION_PREFIX } from '@/hooks/usePagination';
 import { Download } from 'lucide-react';
 import { TaskApi } from '@/api';
@@ -18,7 +19,7 @@ interface TaskRunsTableProps {
 const TASK_RUNS_PAGE_SIZE = 10;
 
 const TaskRunsTable: FC<TaskRunsTableProps> = ({ scheduledTaskId, taskType = 'EXPORT' }) => {
-	const { t } = useTranslation('common');
+	const { t, i18n } = useTranslation('common');
 	const [statusFilter, setStatusFilter] = useState<string>('all');
 	const [dateRangeFilter, setDateRangeFilter] = useState<string>('all');
 	const { limit, offset, page, reset } = usePagination({ initialLimit: TASK_RUNS_PAGE_SIZE, prefix: PAGINATION_PREFIX.TASK_RUNS });
@@ -153,7 +154,7 @@ const TaskRunsTable: FC<TaskRunsTableProps> = ({ scheduledTaskId, taskType = 'EX
 	const formatRelativeTime = (dateString?: string) => {
 		if (!dateString) return '-';
 		try {
-			return formatDistanceToNow(new Date(dateString), { addSuffix: true });
+			return formatDistanceToNow(new Date(dateString), { addSuffix: true, locale: i18n.language === 'de' ? de : undefined });
 		} catch {
 			return '-';
 		}

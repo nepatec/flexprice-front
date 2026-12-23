@@ -1,5 +1,7 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
+import { useState } from 'react';
+import userEvent from '@testing-library/user-event';
 import '@testing-library/jest-dom';
 import Input from './Input';
 
@@ -103,6 +105,24 @@ describe('Input Component', () => {
 
 			fireEvent.change(inputElement, { target: { value: '-1234' } });
 			expect(onChangeMock).toHaveBeenCalledWith('-1234');
+		});
+	});
+
+	describe('Browser locale with decimal comma', () => {
+		it('shows a decimal comma but reports a decimal point', async () => {
+			vi.resetModules();
+			const toLocaleString = vi.spyOn(Number.prototype, 'toLocaleString').mockReturnValue('1,5');
+			const { default: LocalInput } = await import('./Input');
+			toLocaleString.mockRestore();
+			let raw = '';
+			const Field = () => {
+				const [value, setValue] = useState('');
+				return <LocalInput variant='formatted-number' value={value} onChange={(v) => setValue((raw = v))} />;
+			};
+			render(<Field />);
+			await userEvent.type(screen.getByRole('textbox'), '1234,5');
+			expect(screen.getByRole('textbox')).toHaveValue('1.234,5');
+			expect(raw).toBe('1234.5');
 		});
 	});
 

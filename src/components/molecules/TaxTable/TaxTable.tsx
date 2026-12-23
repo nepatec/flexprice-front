@@ -10,6 +10,7 @@ import { useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { ENTITY_STATUS } from '@/models';
 import { useCurrentUserPermissions } from '@/hooks/useCurrentUserPermissions';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	data: TaxRateResponse[];
@@ -37,7 +38,7 @@ const TaxTable: FC<Props> = ({ data, onEdit }) => {
 
 		const formatTaxValue = (tax: TaxRateResponse) => {
 			if (tax.tax_rate_type === TAX_RATE_TYPE.PERCENTAGE && tax.percentage_value !== undefined) {
-				return t('taxes.table.percentageFormatted', { value: tax.percentage_value });
+				return t('taxes.table.percentageFormatted', { value: localNum(tax.percentage_value) });
 			}
 			if (tax.tax_rate_type === TAX_RATE_TYPE.FIXED && tax.fixed_value !== undefined) {
 				return `${tax.fixed_value}`;

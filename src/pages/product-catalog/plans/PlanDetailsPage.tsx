@@ -44,10 +44,10 @@ export const formatInvoiceCadence = (cadence: string): string => {
 };
 
 const tabs = [
-	{ id: '', label: 'Overview' },
-	{ id: 'entitlements', label: 'Entitlements' },
-	{ id: 'credit-grants', label: 'Credit Grants' },
-	{ id: 'information', label: 'Information' },
+	{ id: '', label: 'groups.profile.tabOverview' },
+	{ id: 'entitlements', label: 'plans.tabs.entitlements' },
+	{ id: 'credit-grants', label: 'plans.tabs.creditGrants' },
+	{ id: 'information', label: 'groups.profile.tabInformation' },
 ] as const;
 
 type TabId = (typeof tabs)[number]['id'];
@@ -144,24 +144,24 @@ const PlanDetailsPage = () => {
 			return await PlanApi.deletePlan(planId!);
 		},
 		onSuccess: () => {
-			toast.success('Plan archived successfully');
+			toast.success(t('plans.listPage.toast.archiveSuccess'));
 			navigate(RouteNames.plan);
 		},
 		onError: (error: Error) => {
-			toast.error(error.message || 'Failed to archive plan');
+			toast.error(error.message || t('plans.listPage.toast.archiveErrorFallback'));
 		},
 	});
 
 	const { mutate: syncPlan, isPending: isSyncing } = useMutation({
 		mutationFn: () => PlanApi.synchronizePlanPricesWithSubscription(planId!),
 		onSuccess: () => {
-			toast.success('Sync has been started and will take up to 1 hour to complete.');
+			toast.success(t('plans.detailsPage.syncStarted', 'Sync has been started and will take up to 1 hour to complete.'));
 			awaitingPlanRefresh.current = true;
 			workflowKeyWhenSyncStarted.current = latestRun?.run_id;
 			void queryClient.invalidateQueries({ queryKey: ['planSyncWorkflows', planId] });
 		},
 		onError: (error: Error) => {
-			toast.error(error.message || 'Error synchronizing plan with subscriptions');
+			toast.error(error.message || t('plans.detailsPage.syncError', 'Error synchronizing plan with subscriptions'));
 		},
 	});
 
@@ -170,21 +170,21 @@ const PlanDetailsPage = () => {
 	const dropdownOptions: DropdownMenuOption[] = useMemo(
 		() => [
 			{
-				label: 'Edit',
+				label: t('plans.listPage.rowActions.edit'),
 				icon: <Pencil />,
 				onSelect: () => setPlanDrawerOpen(true),
 				disabled: !canWritePlan,
 				disabledReason: canWritePlan ? undefined : t('plans.detailsPage.writeDeniedTooltip'),
 			},
 			{
-				label: 'Duplicate',
+				label: t('plans.listPage.rowActions.duplicate'),
 				icon: <Copy />,
 				onSelect: () => setDuplicateDialogOpen(true),
 				disabled: !canWritePlan,
 				disabledReason: canWritePlan ? undefined : t('plans.detailsPage.writeDeniedTooltip'),
 			},
 			{
-				label: 'Archive',
+				label: t('plans.listPage.rowActions.archive'),
 				icon: <EyeOff />,
 				onSelect: () => archivePlan(),
 				disabled: planData?.status !== ENTITY_STATUS.PUBLISHED || !canWritePlan,
@@ -214,12 +214,12 @@ const PlanDetailsPage = () => {
 		setSegmentLoading(2, true);
 
 		if (activeTab !== '' && activeTabData) {
-			updateBreadcrumb(3, activeTabData.label);
+			updateBreadcrumb(3, t(activeTabData.label));
 		}
 		if (planData?.name) {
 			updateBreadcrumb(2, planData.name);
 		}
-	}, [activeTab, updateBreadcrumb, setSegmentLoading, planData]);
+	}, [activeTab, updateBreadcrumb, setSegmentLoading, planData, t]);
 
 	const onTabChange = (tabId: TabId) => {
 		if (tabId === '') {
@@ -234,12 +234,12 @@ const PlanDetailsPage = () => {
 	}
 
 	if (isError) {
-		toast.error('Error loading plan data');
+		toast.error(t('plans.detailsPage.loadError', 'Error loading plan data'));
 		return null;
 	}
 
 	if (!planData) {
-		toast.error('No plan data available');
+		toast.error(t('plans.detailsPage.noData', 'No plan data available'));
 		return null;
 	}
 
@@ -265,7 +265,7 @@ const PlanDetailsPage = () => {
 										variant='outline'
 										className='flex gap-2'>
 										<RefreshCw />
-										Sync Usage Charges
+										{t('plans.detailsPage.syncButton', 'Sync Usage Charges')}
 									</Button>
 									{/* The unsynced count lives in the tooltip only — no badge on the button. */}
 								</span>
@@ -274,10 +274,10 @@ const PlanDetailsPage = () => {
 								{!canWritePlan ? (
 									<span className='text-sm'>{t('plans.detailsPage.syncWriteDeniedTooltip')}</span>
 								) : isSyncing ? (
-									<span className='text-sm'>Syncing...</span>
+									<span className='text-sm'>{t('plans.detailsPage.syncing', 'Syncing...')}</span>
 								) : isSyncRunning ? (
 									<span className='text-sm'>
-										Sync in progress. You can check status in{' '}
+										{t('plans.detailsPage.syncRunning', 'Sync in progress. You can check status in')}{' '}
 										<button
 											onClick={() => navigate(`${RouteNames.workflows}?entity_id=${planId}`)}
 											className='text-info hover:text-info-deep underline'>
@@ -286,15 +286,17 @@ const PlanDetailsPage = () => {
 										.
 									</span>
 								) : isFullySynced ? (
-									<span className='text-sm'>All subscriptions are already in sync with this plan's prices.</span>
+									<span className='text-sm'>
+										{t('plans.detailsPage.fullySynced', "All subscriptions are already in sync with this plan's prices.")}
+									</span>
 								) : unsyncedCount > 0 ? (
 									<span className='text-sm'>{t('plans.detailsPage.unsyncedCountTooltip', { count: unsyncedCount })}</span>
 								) : latestRun?.status === 'Completed' ? (
-									<span className='text-sm'>Sync completed. You can sync again.</span>
+									<span className='text-sm'>{t('plans.detailsPage.syncCompleted', 'Sync completed. You can sync again.')}</span>
 								) : latestRun?.status === 'Failed' ? (
-									<span className='text-sm'>Sync failed. You can try again.</span>
+									<span className='text-sm'>{t('plans.detailsPage.syncFailed', 'Sync failed. You can try again.')}</span>
 								) : (
-									<span className='text-sm'>Synchronize plan prices with existing subscriptions</span>
+									<span className='text-sm'>{t('plans.detailsPage.syncHint', 'Synchronize plan prices with existing subscriptions')}</span>
 								)}
 							</TooltipContent>
 						</Tooltip>
@@ -327,7 +329,7 @@ const PlanDetailsPage = () => {
 								)}
 								role='tab'
 								aria-selected={activeTab === tab.id}>
-								{tab.label}
+								{t(tab.label)}
 							</button>
 						);
 					})}

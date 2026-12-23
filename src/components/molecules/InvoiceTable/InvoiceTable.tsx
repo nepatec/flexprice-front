@@ -9,6 +9,7 @@ import { RouteNames } from '@/core/routes/Routes';
 import { PAYMENT_STATUS } from '@/constants';
 import { useTranslation } from 'react-i18next';
 import { TFunction } from 'i18next';
+import { localNum } from '@/utils/common/format_number';
 export interface Props {
 	data: Invoice[];
 }
@@ -66,7 +67,7 @@ const InvoiceTable: FC<Props> = ({ data }) => {
 			},
 			{
 				title: t('invoices.list.columns.amount'),
-				render: (row) => <span>{`${getCurrencySymbol(row.currency)}${row.amount_due}`}</span>,
+				render: (row) => <span>{`${getCurrencySymbol(row.currency)}${localNum(row.amount_due)}`}</span>,
 			},
 			{
 				title: t('invoices.list.columns.invoiceStatus'),

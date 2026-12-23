@@ -79,7 +79,7 @@ const EventTrackerStep: FC<EventTrackerStepProps> = ({ title, status, timestamp,
 				minute: '2-digit',
 				second: '2-digit',
 				timeZoneName: 'short',
-				hour12: true,
+				hour12: undefined,
 			};
 
 			return date.toLocaleString(undefined, options);

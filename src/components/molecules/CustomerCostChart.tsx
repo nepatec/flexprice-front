@@ -4,6 +4,7 @@ import * as React from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui';
 import { GetCostAnalyticsResponse } from '@/types/dto/Cost';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface CustomerCostChartProps {
 	data: GetCostAnalyticsResponse;
@@ -30,7 +31,7 @@ export const CustomerCostChart: React.FC<CustomerCostChartProps> = ({ data, titl
 					<div className='grid grid-cols-1 md:grid-cols-3 gap-4'>
 						<div className='p-4 bg-info-muted rounded-lg border border-info-muted-strong'>
 							<p className='text-sm text-info font-medium mb-1'>{t('customerCharts.totalCost')}</p>
-							<p className='text-2xl font-bold text-info-deepest'>{parseFloat(data.total_cost || '0').toFixed(2)}</p>
+							<p className='text-2xl font-bold text-info-deepest'>{localNum(parseFloat(data.total_cost || '0').toFixed(2))}</p>
 							<p className='text-xs text-info-bright mt-1'>{data.currency}</p>
 						</div>
 						<div className='p-4 bg-success-muted rounded-lg border border-success-line-subtle'>
@@ -80,7 +81,7 @@ export const CustomerCostChart: React.FC<CustomerCostChartProps> = ({ data, titl
 									<div key={index} className='flex items-center justify-between p-2 bg-surface-subtle rounded-lg border border-line'>
 										<span className='text-sm text-content-secondary'>{item.meter_name || item.meter?.name || item.meter_id}</span>
 										<span className='text-sm font-semibold text-content'>
-											{parseFloat(item.total_cost || '0').toFixed(2)} {item.currency}
+											{localNum(parseFloat(item.total_cost || '0').toFixed(2))} {item.currency}
 										</span>
 									</div>
 								))}

@@ -29,6 +29,7 @@ import { PRICE_ENTITY_TYPE, PRICE_STATUS, PRICE_TYPE } from '@/models/Price';
 import { formatDateTimeWithSecondsAndTimezone } from '@/utils/common/format_date';
 import LineItemWindowCommitmentViewDialog from '@/components/molecules/Subscription/LineItemWindowCommitmentViewDialog';
 import { lineItemHasCommitment } from '@/utils/subscription/subscription_line_item_commitment_helpers';
+import { localNum } from '@/utils/common/format_number';
 interface Props {
 	data: LineItem[];
 	onEdit?: (lineItem: LineItem) => void;
@@ -58,7 +59,7 @@ interface Props {
  */
 export function getQuantityDisplayForLineItem(row: Pick<LineItem, 'price_type' | 'quantity'>): string {
 	if (row.price_type !== PRICE_TYPE.FIXED) return '--';
-	return String(row.quantity);
+	return localNum(row.quantity);
 }
 
 interface LineItemWithStatus extends LineItem {
@@ -370,7 +371,7 @@ const formatCommitmentTooltip = (info: SubscriptionCommitmentInfo, t: TFunction)
 		rows.push(
 			<div key='amount' className='flex items-center gap-2'>
 				{t('labels.commitmentAmount')}
-				<span className='text-sm font-medium'>{`${getCurrencySymbol(info.currency ?? '')}${info.commitment_amount}`}</span>
+				<span className='text-sm font-medium'>{`${getCurrencySymbol(info.currency ?? '')}${localNum(info.commitment_amount)}`}</span>
 			</div>,
 		);
 	}
@@ -378,7 +379,7 @@ const formatCommitmentTooltip = (info: SubscriptionCommitmentInfo, t: TFunction)
 		rows.push(
 			<div key='overage' className='flex items-center gap-2'>
 				{t('labels.overageFactor')}
-				<span className='text-sm font-medium'>{info.overage_factor}×</span>
+				<span className='text-sm font-medium'>{localNum(info.overage_factor)}×</span>
 			</div>,
 		);
 	}

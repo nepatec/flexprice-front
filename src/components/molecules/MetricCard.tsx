@@ -1,6 +1,7 @@
 import { formatNumber } from '@/utils/common';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { TrendingUp, TrendingDown } from 'lucide-react';
+import { localNum } from '@/utils/common/format_number';
 
 interface MetricCardProps {
 	title: string;
@@ -27,7 +28,7 @@ const MetricCard: React.FC<MetricCardProps> = ({
 	// than a real amount. A known zero is a number and formats like one; only an
 	// absent value gets a dash, and an em dash so the two cannot be confused.
 	// (Same distinction formatCurrencyAmount already makes.)
-	const formatKnown = (amount: number) => (amount === 0 ? (0).toFixed(2) : formatNumber(amount, 2));
+	const formatKnown = (amount: number) => (amount === 0 ? localNum('0.00') : formatNumber(amount, 2));
 
 	const renderValue = () => {
 		if (value === null || value === undefined || Number.isNaN(value)) return '—';

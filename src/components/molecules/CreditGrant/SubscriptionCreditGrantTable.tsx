@@ -7,6 +7,7 @@ import { formatExpirationPeriod } from '@/utils/common/credit_grant_helpers';
 import { InternalCreditGrantRequest } from '@/types/dto/CreditGrant';
 import { CreditGrant, CREDIT_GRANT_SCOPE } from '@/models';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	data: InternalCreditGrantRequest[];
@@ -84,7 +85,7 @@ const SubscriptionCreditGrantTable: React.FC<Props> = ({
 		},
 		{
 			title: 'Credits',
-			render: (row) => `${row.credits}`,
+			render: (row) => localNum(row.credits),
 		},
 		{
 			title: 'Priority',

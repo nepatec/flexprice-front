@@ -49,7 +49,7 @@ const formatConversionRate = (rate: string): string => {
 	if (!rate) return '-';
 	const numRate = parseFloat(rate);
 	if (isNaN(numRate)) return '-';
-	return new Intl.NumberFormat('en-US', {
+	return new Intl.NumberFormat(undefined, {
 		minimumFractionDigits: 2,
 		maximumFractionDigits: 8,
 	}).format(numRate);

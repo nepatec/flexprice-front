@@ -1,0 +1,502 @@
+{
+	"labels": {
+		"missingValue": "—",
+		"name": "Name",
+		"account": "Konto",
+		"token": "Token",
+		"type": "Typ",
+		"roles": "Rollen",
+		"createdAt": "Erstellt am",
+		"id": "ID",
+		"expiration": "Ablauf",
+		"accountType": "Kontotyp",
+		"mappedToIdentity": "Zugeordnete Identität",
+		"selectedRoles": "Gewählte Rollen",
+		"accountRolesPermissions": "Rollen und Zugriffsrechte des Kontos",
+		"apiKey": "API-Key",
+		"lineItem": "Position",
+		"qty": "Menge",
+		"values": "Werte",
+		"customer": "Kunde",
+		"subscription": "Abo",
+		"feature": "Feature",
+		"meter": "Zähler",
+		"price": "Preis",
+		"workflowId": "Workflow-ID",
+		"runId": "Lauf-ID",
+		"workflowType": "Workflow-Typ",
+		"taskQueue": "Task queue",
+		"entity": "Entität",
+		"entityId": "Entitäts-ID",
+		"activityId": "Aktivitäts-ID",
+		"activityType": "Aktivitätstyp",
+		"close": "Ende",
+		"closeTime": "Endzeit",
+		"status": "Status",
+		"start": "Start",
+		"error": "Fehler",
+		"duration": "Dauer",
+		"startTime": "Startzeit",
+		"endTime": "Endzeit",
+		"eventId": "Event-ID",
+		"eventsName": "Event-Name",
+		"externalCustomerId": "Externe Kunden-ID",
+		"source": "Quelle",
+		"timestamp": "Zeitstempel",
+		"response": "Antwort",
+		"eventDetails": "Event-Details",
+		"ingestedAt": "Empfangen am",
+		"eventFilter": "Event-Filter",
+		"roleRequiredHint": "Rollen",
+		"placeholders": {
+			"key": "key",
+			"value": "value",
+			"secretKeyName": "Secret Key",
+			"selectServiceAccount": "Service-Account wählen"
+		}
+	},
+	"apiKeys": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von API-Keys. Zugriff beim Mandanten-Admin anfragen.",
+		"toastFetchError": "Laden der Secret Keys fehlgeschlagen",
+		"paginationUnit": "Secret Keys",
+		"emptyCard": {
+			"heading": "Secret Key erstellen",
+			"description": "Secret Key erstellen, um API-Anfragen zu authentifizieren und den Zugriff abzusichern.",
+			"button": "Secret Key erstellen"
+		},
+		"roles": {
+			"fullAccess": "Vollzugriff"
+		},
+		"accountTypes": {
+			"serviceAccount": "Service-Account",
+			"userAccount": "Benutzerkonto"
+		},
+		"entityName": "API-Key",
+		"permissionDisplay": {
+			"none": "Keine",
+			"read": "Lesen",
+			"write": "Schreiben",
+			"fullAccess": "Vollzugriff"
+		}
+	},
+	"serviceAccounts": {
+		"writeDeniedTooltip": "Kein Zugriffsrecht zum Verwalten von Service-Accounts. Zugriff beim Mandanten-Admin anfragen.",
+		"toastFetchError": "Laden der Service-Accounts fehlgeschlagen",
+		"paginationUnit": "Service-Accounts",
+		"noRoles": "Keine Rollen",
+		"emptyCard": {
+			"heading": "Service-Account erstellen",
+			"description": "Service-Account erstellen, um programmatischen Zugriff mit bestimmten Rollen und Zugriffsrechten zu verwalten.",
+			"button": "Service-Account erstellen"
+		}
+	},
+	"secretKeyDrawer": {
+		"title": "API-Key erstellen",
+		"description": "Neuen API-Key für die Flexprice-API erstellen",
+		"createFailed": "Erstellen des API-Keys fehlgeschlagen. Erneut versuchen.",
+		"inheritedPrefix": "Vom Service-Account geerbt:",
+		"fullAccess": {
+			"title": "Vollzugriff",
+			"body": "Dieser API-Key erhält Vollzugriff mit allen Zugriffsrechten Ihres Benutzerkontos."
+		},
+		"serviceAccountsUnavailable": {
+			"title": "Service-Accounts nicht verfügbar",
+			"body": "Der Backend-Endpunkt für Service-Accounts ist noch nicht implementiert. Stattdessen einen API-Key für ein Benutzerkonto erstellen oder den Administrator kontaktieren."
+		},
+		"noServiceAccounts": {
+			"title": "Keine Service-Accounts gefunden",
+			"body": "Zuerst einen Service-Account erstellen, um API-Keys für automatisierte Dienste zu erzeugen."
+		},
+		"expiration": {
+			"never": "Nie",
+			"oneHour": "1 Stunde",
+			"oneDay": "1 Tag",
+			"oneWeek": "1 Woche",
+			"oneMonth": "1 Monat"
+		},
+		"accountTypes": {
+			"user": "Benutzerkonto",
+			"service": "Service-Account"
+		},
+		"serviceAccountFallback": "Service-Account {{index}}",
+		"modal": {
+			"title": "API-Key anzeigen",
+			"warning": "Dieser Key wird nur einmal angezeigt. Sicher aufbewahren."
+		}
+	},
+	"serviceAccountDrawer": {
+		"title": "Service-Account erstellen",
+		"description": "Neuen Service-Account mit bestimmten Rollen für automatisierte Dienste erstellen",
+		"createSuccess": "Service-Account erstellt",
+		"createFailed": "Erstellen des Service-Accounts fehlgeschlagen. Erneut versuchen.",
+		"intro": {
+			"title": "Service-Account",
+			"body": "Service-Accounts dienen automatisierten Prozessen und API-Integrationen. Ihre Rollen und Zugriffsrechte sind fest."
+		},
+		"rolesUnavailable": {
+			"title": "Rollen nicht verfügbar",
+			"body": "Laden der Rollen fehlgeschlagen. Administrator kontaktieren."
+		},
+		"rolesHint": "Eine oder mehrere Rollen wählen, um die Zugriffsrechte dieses Service-Accounts festzulegen",
+		"loadingRoles": "Rollen laden...",
+		"noRolesAvailable": "Keine Rollen verfügbar",
+		"submit": "Service-Account erstellen",
+		"editTitle": "Service-Account bearbeiten",
+		"editDescription": "Namen dieses Service-Accounts ändern.",
+		"namePlaceholder": "z. B. Event-Import-Dienst",
+		"saveButton": "Speichern",
+		"updateSuccess": "Service-Account aktualisiert",
+		"updateFailed": "Aktualisieren des Service-Accounts fehlgeschlagen"
+	},
+	"webhooks": {
+		"toastFetchError": "Laden des Webhook-Dashboards fehlgeschlagen: {{message}}",
+		"unknownError": "Unbekannter Fehler",
+		"emptyLoadFailed": {
+			"heading": "Laden fehlgeschlagen",
+			"description": "Das Webhook-Dashboard konnte nicht geladen werden. Seite neu laden."
+		},
+		"disabled": {
+			"heading": "Nicht aktiviert",
+			"description": "Webhooks sind nicht aktiviert. Zum Aktivieren den Support kontaktieren."
+		},
+		"tabs": {
+			"endpoints": "Endpunkte",
+			"eventCatalog": "Event-Katalog",
+			"logs": "Logs",
+			"activity": "Aktivität"
+		},
+		"endpoints": {
+			"heading": "Endpunkte",
+			"addEndpoint": "Endpunkt hinzufügen",
+			"loadFailed": "Laden der Endpunkte fehlgeschlagen.",
+			"columns": {
+				"endpoint": "Endpunkt",
+				"errorRate": "Fehlerrate"
+			},
+			"empty": {
+				"title": "Zum Start einen Endpunkt einrichten",
+				"subtitle": "Alle abonnierbaren Events finden Sie im <link>Event-Katalog</link>."
+			},
+			"deleteConfirm": "Endpunkt {{url}} löschen?",
+			"deleteSuccess": "Endpunkt gelöscht",
+			"deleteFailed": "Löschen des Endpunkts fehlgeschlagen",
+			"secret": {
+				"reveal": "Secret anzeigen",
+				"hide": "Secret verbergen",
+				"loading": "Laden…",
+				"loadFailed": "Laden des Secrets fehlgeschlagen",
+				"masked": "••••••••••••",
+				"copy": "Secret kopieren",
+				"copied": "Secret in Zwischenablage kopiert"
+			},
+			"form": {
+				"newEndpointTitle": "Neuer Endpunkt",
+				"urlLabel": "Endpunkt-URL",
+				"urlPlaceholder": "z. B. https://www.example.com/webhook",
+				"urlHint": "Diese URL erhält für jedes abonnierte Event einen POST-Request.",
+				"urlHintPrefix": "Endpunkt konfigurieren oder testen",
+				"svixPlayLink": "mit Svix Play",
+				"svixPlayTooltip": "Svix Play liefert sofort einen eigenen Endpunkt, um eingehende Webhooks zu empfangen und zu prüfen.",
+				"svixPlayTooltipAria": "Über Svix Play",
+				"svixPlayGenerating": "Erstellen…",
+				"svixPlayFailed": "Erstellen der Svix-Play-URL fehlgeschlagen",
+				"descriptionLabel": "Beschreibung",
+				"descriptionPlaceholder": "Optional: Wofür wird dieser Endpunkt verwendet?",
+				"subscribeToEvents": "Events abonnieren",
+				"searchEventsPlaceholder": "Events suchen…",
+				"submit": "Endpunkt hinzufügen",
+				"submitting": "Hinzufügen…",
+				"addSuccess": "Endpunkt hinzugefügt",
+				"addFailed": "Hinzufügen des Endpunkts fehlgeschlagen"
+			},
+			"detail": {
+				"backToEndpoint": "Endpunktdetails",
+				"tabs": {
+					"overview": "Übersicht",
+					"testing": "Testen",
+					"advanced": "Erweitert"
+				},
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am",
+				"subscribedEvents": "Abonnierte Events",
+				"allEvents": "Alle Events",
+				"eventsSaved": "Abonnierte Events aktualisiert",
+				"eventsSaveFailed": "Aktualisieren der abonnierten Events fehlgeschlagen",
+				"signingSecret": "Signatur-Secret",
+				"enableEndpoint": "Endpunkt aktivieren",
+				"disableEndpoint": "Endpunkt deaktivieren",
+				"disabledBadge": "Deaktiviert",
+				"enableSuccess": "Endpunkt aktiviert",
+				"disableSuccess": "Endpunkt deaktiviert",
+				"toggleFailed": "Aktualisieren des Endpunkts fehlgeschlagen",
+				"description": "Beschreibung",
+				"noDescription": "Keine Beschreibung",
+				"descriptionSaved": "Beschreibung aktualisiert",
+				"descriptionSaveFailed": "Aktualisieren der Beschreibung fehlgeschlagen",
+				"deliveryStats": "Zustellstatistik (letzte 24 Std.)",
+				"noDeliveries": "Keine Nachrichten in den letzten 24 Stunden",
+				"throttling": "Endpunkt-Drosselung",
+				"throttlePlaceholder": "z. B. 10",
+				"throttleValue": "{{rate}} Anfragen / Sekunde",
+				"noThrottle": "Keine Drosselung festgelegt",
+				"throttleSaved": "Drosselung aktualisiert",
+				"throttleSaveFailed": "Aktualisieren der Drosselung fehlgeschlagen",
+				"customHeaders": "Eigene Header",
+				"headerKeyPlaceholder": "Key",
+				"headerValuePlaceholder": "Wert",
+				"headersSaveFailed": "Aktualisieren der eigenen Header fehlgeschlagen",
+				"headerValueHidden": "Wert verborgen",
+				"headerValueHiddenHint": "Dieser Header gilt als vertraulich, sein Wert wird nie zurückgegeben. Zum Ersetzen den Key oben mit neuem Wert erneut eingeben.",
+				"addHeader": "Header hinzufügen",
+				"removeHeader": "Header {{key}} entfernen"
+			},
+			"testing": {
+				"heading": "Beispiel-Webhook",
+				"description": "Zum Testen der Integration ein Beispiel-Event an diesen Endpunkt senden.",
+				"note": "So gesendete Nachrichten werden bei Fehlern nicht erneut zugestellt.",
+				"sendEvent": "Event senden",
+				"selectEventType": "Event-Typ wählen",
+				"sendExample": "Beispiel senden",
+				"sendSuccess": "Beispiel-Event gesendet",
+				"sendFailed": "Senden des Beispiel-Events fehlgeschlagen"
+			},
+			"attempts": {
+				"heading": "Zustellversuche",
+				"columns": {
+					"status": "Status",
+					"eventType": "Event-Typ",
+					"messageId": "Nachrichten-ID",
+					"timestamp": "Zeitstempel",
+					"replay": "Erneut senden"
+				},
+				"filters": {
+					"all": "Alle",
+					"succeeded": "Erfolgreich",
+					"failed": "Fehlgeschlagen"
+				},
+				"status": {
+					"succeeded": "Erfolgreich",
+					"failed": "Fehlgeschlagen",
+					"sending": "Wird gesendet",
+					"pending": "Ausstehend",
+					"unknown": "Unbekannt"
+				},
+				"empty": {
+					"title": "Noch keine Nachrichten",
+					"subtitle": "Dieser Endpunkt hat noch keine Nachrichten erhalten."
+				},
+				"loadFailed": "Laden der Zustellversuche fehlgeschlagen.",
+				"replaySuccess": "Nachricht zur erneuten Zustellung eingereiht",
+				"replayFailed": "Erneutes Senden fehlgeschlagen"
+			}
+		},
+		"messages": {
+			"loadFailed": "Laden der Nachricht fehlgeschlagen.",
+			"content": "Nachrichteninhalt",
+			"raw": "Rohdaten",
+			"createdAt": "Erstellt am",
+			"attempts": {
+				"heading": "Webhook-Versuche",
+				"emptyTitle": "Noch keine Versuche",
+				"empty": "Noch keine Zustellversuche für diese Nachricht.",
+				"httpResponseCode": "HTTP-Statuscode",
+				"response": "Antwort",
+				"webhookHeaders": "Webhook-Header"
+			}
+		},
+		"eventCatalog": {
+			"heading": "Event-Typen",
+			"filterPlaceholder": "Event-Typen filtern…",
+			"allEvents": "Alle Events",
+			"empty": "Keine Event-Typen gefunden.",
+			"loadFailed": "Laden des Event-Katalogs fehlgeschlagen."
+		},
+		"logs": {
+			"heading": "Nachrichtenlogs",
+			"loadFailed": "Laden der Nachrichtenlogs fehlgeschlagen.",
+			"empty": {
+				"title": "Noch keine Nachrichten",
+				"subtitle": "Zugestellte Events erscheinen hier, sobald Endpunkte Daten empfangen."
+			},
+			"columns": {
+				"eventType": "Event-Typ",
+				"messageId": "Nachrichten-ID",
+				"timestamp": "Zeitstempel"
+			}
+		},
+		"activity": {
+			"heading": "Bisherige Zustellversuche",
+			"subheading": "Zustellversuche über alle Endpunkte.",
+			"successfulAttempts": "Erfolgreiche Versuche",
+			"failedAttempts": "Fehlgeschlagene Versuche",
+			"recentActivity": "Letzte Aktivität",
+			"noActivity": "Keine Aktivität in den letzten 6 Stunden.",
+			"loadFailed": "Laden der Aktivität fehlgeschlagen"
+		}
+	},
+	"workflows": {
+		"paginationUnit": "Workflows",
+		"empty": {
+			"description": "Temporal-Workflow-Ausführungen erscheinen hier, sobald Läufe erfasst sind."
+		},
+		"filters": {
+			"workflowId": "Workflow-ID",
+			"workflowType": "Workflow-Typ",
+			"taskQueue": "Task queue",
+			"status": "Status",
+			"entity": "Entität",
+			"entityId": "Entitäts-ID",
+			"running": "Läuft",
+			"completed": "Abgeschlossen",
+			"failed": "Fehlgeschlagen",
+			"canceled": "Abgebrochen",
+			"terminated": "Beendet",
+			"continuedAsNew": "Als neu fortgesetzt",
+			"timedOut": "Zeitüberschreitung"
+		},
+		"sort": {
+			"startTime": "Startzeit",
+			"endTime": "Endzeit",
+			"createdAt": "Erstellt am"
+		},
+		"columns": {
+			"workflowId": "Workflow-ID",
+			"runId": "Lauf-ID",
+			"workflowType": "Workflow-Typ",
+			"status": "Status",
+			"startTime": "Startzeit",
+			"endTime": "Endzeit",
+			"duration": "Dauer"
+		},
+		"statusChip": {
+			"completed": "Abgeschlossen",
+			"failed": "Fehlgeschlagen"
+		},
+		"durationUnits": {
+			"ms": "ms",
+			"s": "s",
+			"min": "min",
+			"hr": "Std."
+		}
+	},
+	"workflowDetail": {
+		"heading": "Workflow-Details",
+		"headingShort": "Workflow",
+		"notFoundTitle": "Workflow nicht gefunden",
+		"notFoundDescription": "Laden des Workflows fehlgeschlagen oder Workflow wurde entfernt.",
+		"backToWorkflows": "Zurück zu Workflows",
+		"summaryTitle": "Zusammenfassung",
+		"activitiesTitle": "Aktivitäten",
+		"noActivities": "Keine Aktivitäten erfasst.",
+		"columns": {
+			"retries": "Wiederholungen"
+		},
+		"activityStatus": {
+			"COMPLETED": "Abgeschlossen",
+			"FAILED": "Fehlgeschlagen",
+			"RUNNING": "Läuft",
+			"CANCELED": "Abgebrochen",
+			"TIMED_OUT": "Zeitüberschreitung"
+		}
+	},
+	"events": {
+		"listPage": {
+			"title": "Events"
+		},
+		"queryBuilder": {
+			"filters": {
+				"eventId": "Event-ID",
+				"eventName": "Event-Name",
+				"externalCustomerId": "Externe Kunden-ID",
+				"source": "Quelle",
+				"startTime": "Startzeit",
+				"endTime": "Endzeit"
+			},
+			"sort": {
+				"createdAt": "Erstellt am",
+				"updatedAt": "Geändert am"
+			}
+		},
+		"debugger": {
+			"processedEventsTitle": "Verarbeitete Events",
+			"eventDetailsTitle": "Event-Details",
+			"loadFailedTitle": "Laden der Event-Debug-Details fehlgeschlagen",
+			"noTrackerData": "Keine Tracking-Daten für dieses Event verfügbar.",
+			"couldNotResolveCustomer": "Kunde zu diesem Abo nicht ermittelbar",
+			"openSubscriptionFailed": "Öffnen des Abos fehlgeschlagen",
+			"propertiesCopied": "Eigenschaften in Zwischenablage kopiert",
+			"ingestedVersionsTitle": "Empfangene Versionen",
+			"ingestedVersionNumber": "Version {{n}}",
+			"duplicateEventIdHint": "Diese Event-ID wurde mehrfach empfangen. Der gespeicherte Zählerverbrauch stammt vom zuerst verarbeiteten Empfang, nicht unbedingt von der neuesten Version."
+		},
+		"processed": {
+			"eventNumber": "Verarbeiteter Verbrauch #{{n}}"
+		},
+		"tracker": {
+			"ingested": "Empfangen",
+			"customerLookup": "Kundensuche",
+			"featureLookup": "Feature-Suche",
+			"priceLookup": "Preissuche",
+			"subscriptionLineItemLookup": "Suche der Abo-Position",
+			"attributedToCustomer": "Kunde zugeordnet",
+			"stepStatus": {
+				"processing": "In Verarbeitung",
+				"failed": "Fehlgeschlagen",
+				"successful": "Erfolgreich",
+				"skipped": "Übersprungen"
+			}
+		},
+		"monitoring": {
+			"title": "Event-Monitoring",
+			"description": "Kennzahlen und Verzögerung der Event-Verarbeitung",
+			"eventCount": "Anzahl Events",
+			"emptyRangeTitle": "Keine Daten im Zeitraum",
+			"emptyRangeDescription": "Für diese Statistik liegen im gewählten Zeitraum nicht genug Daten vor.",
+			"viewLatestData": "Neueste Daten anzeigen"
+		},
+		"list": {
+			"noEventsFound": "Keine Events gefunden",
+			"loadFailedTitle": "Laden weiterer Events fehlgeschlagen",
+			"rateLimitedTitle": "Zu viele Anfragen",
+			"rateLimitedDescription": "Die Events-API begrenzt diese Anfrage. Das Laden wird in einigen Sekunden automatisch fortgesetzt.",
+			"retry": "Erneut versuchen"
+		}
+	},
+	"usage": {
+		"costAnalytics": {
+			"pageTitle": "Analysen",
+			"featuresLabel": "Features",
+			"selectFeaturesPlaceholder": "Features wählen",
+			"customerIdLabel": "Kunden-ID",
+			"externalCustomerIdPlaceholder": "Externe Kunden-ID",
+			"selectDateRangePlaceholder": "Zeitraum wählen",
+			"dateRangeTitle": "Zeitraum",
+			"revenueMetric": "Umsatz",
+			"costMetric": "Kosten",
+			"marginMetric": "Marge",
+			"marginPercentMetric": "Marge %"
+		},
+		"query": {
+			"pageTitle": "Abfrage",
+			"selectMeteredFeaturePlaceholder": "Verbrauchsbasiertes Feature wählen",
+			"filters": {
+				"customerId": "Kunden-ID",
+				"startTime": "Startzeit",
+				"endTime": "Endzeit"
+			},
+			"windowSizes": {
+				"MINUTE": "Minute",
+				"15MIN": "15 Minuten",
+				"30MIN": "30 Minuten",
+				"HOUR": "Stunde",
+				"3HOUR": "3 Stunden",
+				"6HOUR": "6 Stunden",
+				"12HOUR": "12 Stunden",
+				"DAY": "Tag",
+				"WEEK": "Woche"
+			},
+			"sortTimeWindow": "Zeitfenster",
+			"chartSeriesUsage": "Verbrauch"
+		}
+	}
+}

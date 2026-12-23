@@ -148,7 +148,7 @@ const PlanEntitlementsTab = () => {
 	}
 
 	if (isError) {
-		toast.error('Error loading entitlements');
+		toast.error(t('catalog:plans.detailsPage.entitlementsLoadError', 'Error loading entitlements'));
 		return null;
 	}
 

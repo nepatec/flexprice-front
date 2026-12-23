@@ -6,6 +6,7 @@ import { useLocaleStore } from '@/store/useLocaleStore';
 import { Locale } from '@/config/branding';
 
 const LOCALE_LABELS: Record<Locale, string> = {
+	[Locale.De]: 'Deutsch',
 	[Locale.En]: 'English',
 	[Locale.Ar]: 'العربية',
 	[Locale.He]: 'עברית',

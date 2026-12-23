@@ -18,6 +18,7 @@ import { TAX_RATE_TYPE, TAX_RATE_SCOPE, TaxRate } from '@/models/Tax';
 import formatChips from '@/utils/common/format_chips';
 import TaxDrawer from '@/components/molecules/TaxDrawer/TaxDrawer';
 import { ENTITY_STATUS } from '@/models';
+import { localNum } from '@/utils/common/format_number';
 
 type Params = {
 	taxrateId: string;
@@ -96,7 +97,7 @@ const TaxrateDetailsPage = () => {
 
 	const formatTaxValue = (tax: TaxRateResponse) => {
 		if (tax.tax_rate_type === TAX_RATE_TYPE.PERCENTAGE && tax.percentage_value !== undefined) {
-			return `${tax.percentage_value}%`;
+			return `${localNum(tax.percentage_value)}%`;
 		}
 		if (tax.tax_rate_type === TAX_RATE_TYPE.FIXED && tax.fixed_value !== undefined) {
 			return `${tax.fixed_value}`;

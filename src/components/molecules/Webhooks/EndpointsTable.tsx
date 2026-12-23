@@ -7,6 +7,7 @@ import FlexpriceTable, { ColumnData } from '@/components/molecules/Table';
 import { Trans, useTranslation } from 'react-i18next';
 import AddEndpointForm from './AddEndpointForm';
 import EndpointDetail from './EndpointDetail';
+import { localNum } from '@/utils/common/format_number';
 
 interface Props {
 	onViewEventCatalog: () => void;
@@ -18,7 +19,7 @@ const ErrorRateCell: FC<{ endpointId: string }> = ({ endpointId }) => {
 	if (loading || !data) return <span className='text-sm text-content-subtle'>{t('labels.missingValue')}</span>;
 	const total = (data.success ?? 0) + (data.fail ?? 0);
 	const rate = total > 0 ? (((data.fail ?? 0) / total) * 100).toFixed(1) : '0.0';
-	return <span className='text-sm text-content-tertiary'>{rate}%</span>;
+	return <span className='text-sm text-content-tertiary'>{localNum(rate)}%</span>;
 };
 
 const EndpointsTable: FC<Props> = ({ onViewEventCatalog }) => {

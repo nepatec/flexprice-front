@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import i18n from 'i18next';
 import { useParams } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
 import { PlanPriceTable } from '@/components/organisms';
@@ -31,7 +32,7 @@ const PlanOverviewTab = () => {
 
 	useEffect(() => {
 		if (isPlanError) {
-			toast.error('Error loading plan data');
+			toast.error(i18n.t('catalog:plans.detailsPage.loadError', 'Error loading plan data'));
 		}
 	}, [isPlanError]);
 

@@ -25,6 +25,7 @@ import { useCallback, useMemo } from 'react';
 import useAllUsers from '@/hooks/useAllUsers';
 import { cn } from '@/lib/utils';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 const WALLET_AMOUNT_PRIMARY_ROW_CLASS = 'text-base font-medium';
 const WALLET_AMOUNT_SECONDARY_ROW_CLASS = 'text-sm';
@@ -50,7 +51,7 @@ const formatAmount = ({
 	return (
 		<span className={cn(colorClass, className)}>
 			{type === 'credit' ? '+' : '-'}
-			{amount}
+			{localNum(amount)}
 			{currency ? ` ${getCurrencySymbol(currency)}` : ` ${creditsSuffix}`}
 		</span>
 	);

@@ -8,6 +8,7 @@ import { getPaymentStatusChip, getStatusChip } from './InvoiceTable';
 import Customer from '@/models/Customer';
 import { RouteNames } from '@/core/routes/Routes';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 const getPlanDisplayName = (invoice: InvoiceListItem): string => {
 	if (invoice.invoice_type !== INVOICE_TYPE.SUBSCRIPTION) return '--';
@@ -82,11 +83,11 @@ const CustomerInvoiceTable: FC<Props> = ({ data, onRowClick }) => {
 			},
 			{
 				title: t('invoices.customerTable.total'),
-				render: (row) => <>{`${getCurrencySymbol(row.currency)} ${row.total}`}</>,
+				render: (row) => <>{`${getCurrencySymbol(row.currency)} ${localNum(row.total)}`}</>,
 			},
 			{
 				title: t('invoices.list.sort.amountDue'),
-				render: (row) => <>{`${getCurrencySymbol(row.currency)} ${row.amount_due}`}</>,
+				render: (row) => <>{`${getCurrencySymbol(row.currency)} ${localNum(row.amount_due)}`}</>,
 			},
 			{
 				fieldVariant: 'interactive',

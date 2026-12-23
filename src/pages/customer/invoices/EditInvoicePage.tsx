@@ -43,6 +43,7 @@ import { useBreadcrumbsStore } from '@/store/useBreadcrumbsStore';
 import formatDate, { formatBillingPeriod } from '@/utils/common/format_date';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { cn } from '@/lib/utils';
+import { localNum } from '@/utils/common/format_number';
 
 interface MetadataRow {
 	key: string;
@@ -724,10 +725,10 @@ const EditInvoicePage: FC = () => {
 															</p>
 															{row.description && <p className='mt-0.5 text-xs text-content-zinc-muted'>{row.description}</p>}
 														</td>
-														<td className='py-3 px-4 text-end text-sm text-content'>{row.quantity || '1'}</td>
+														<td className='py-3 px-4 text-end text-sm text-content'>{localNum(row.quantity || '1')}</td>
 														<td className='py-3 px-4 text-end text-sm text-content'>
 															{getCurrencySymbol(invoice.currency ?? '')}
-															{row.amount || '0'}
+															{localNum(row.amount || '0')}
 														</td>
 														<td className='py-3 px-4 text-sm text-content-zinc-muted'>
 															{row.period_start && row.period_end ? formatBillingPeriod(row.period_start, row.period_end) : na}

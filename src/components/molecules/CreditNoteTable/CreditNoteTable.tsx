@@ -8,6 +8,7 @@ import { useNavigate } from 'react-router';
 import { RouteNames } from '@/core/routes/Routes';
 import { useTranslation } from 'react-i18next';
 import { TFunction } from 'i18next';
+import { localNum } from '@/utils/common/format_number';
 
 export interface Props {
 	data: CreditNote[];
@@ -49,7 +50,7 @@ const CreditNoteTable: FC<Props> = ({ data }) => {
 		},
 		{
 			title: t('creditNotes.table.amount'),
-			render: (row: CreditNote) => <span>{`${getCurrencySymbol(row.currency)}${row.total_amount}`}</span>,
+			render: (row: CreditNote) => <span>{`${getCurrencySymbol(row.currency)}${localNum(row.total_amount)}`}</span>,
 		},
 		{
 			title: t('creditNotes.table.status'),

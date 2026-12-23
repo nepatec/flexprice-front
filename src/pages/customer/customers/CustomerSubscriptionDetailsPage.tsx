@@ -37,6 +37,7 @@ import { ExternalLink, Pencil } from 'lucide-react';
 import { refetchQueries } from '@/core/services/tanstack/ReactQueryProvider';
 import { useCurrentUserPermissions } from '@/hooks/useCurrentUserPermissions';
 import { formatSubscriptionTypeDisplayLabel } from '@/utils/subscription/formatSubscriptionTypeDisplay';
+import { localNum } from '@/utils/common/format_number';
 
 const DATE_NO_YEAR_FORMAT: Intl.DateTimeFormatOptions = { month: 'short', day: 'numeric' };
 
@@ -347,7 +348,7 @@ const CustomerSubscriptionDetailsPage: FC = () => {
 	const formatDateNoYear = (dateString: string | Date) => {
 		const d = new Date(dateString);
 		if (isNaN(d.getTime())) return t('usageTable.featureTypes.dash');
-		return d.toLocaleDateString('en-US', DATE_NO_YEAR_FORMAT);
+		return d.toLocaleDateString(undefined, DATE_NO_YEAR_FORMAT);
 	};
 
 	return (
@@ -459,7 +460,7 @@ const CustomerSubscriptionDetailsPage: FC = () => {
 					<div className='w-full flex justify-between items-center'>
 						<p className='text-content-zinc-muted text-sm'>{t('subscriptionDetail.commitmentLabel')}</p>
 						<p className='text-content-zinc text-sm'>
-							{getCurrencySymbol(subscriptionDetails?.currency || '')} {subscriptionDetails?.commitment_amount || '0'}/{' '}
+							{getCurrencySymbol(subscriptionDetails?.currency || '')} {localNum(subscriptionDetails?.commitment_amount || '0')}/{' '}
 							{getCommitmentPeriodLabel(subscriptionDetails, t)}
 						</p>
 					</div>
@@ -469,7 +470,7 @@ const CustomerSubscriptionDetailsPage: FC = () => {
 					<div className='w-full flex justify-between items-center'>
 						<p className='text-content-zinc-muted text-sm'>{t('subscriptionDetail.autoInvoiceThreshold')}</p>
 						<p className='text-content-zinc text-sm'>
-							{getCurrencySymbol(subscriptionDetails?.currency || '')} {subscriptionDetails.auto_invoice_threshold}
+							{getCurrencySymbol(subscriptionDetails?.currency || '')} {localNum(subscriptionDetails.auto_invoice_threshold)}
 						</p>
 					</div>
 				)}

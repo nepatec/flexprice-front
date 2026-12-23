@@ -28,6 +28,7 @@ import { formatDateShort, getCurrencySymbol } from '@/utils/common/helper_functi
 import { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { TFunction } from 'i18next';
+import { localNum } from '@/utils/common/format_number';
 
 const initialFilters: FilterCondition[] = [
 	{
@@ -305,7 +306,7 @@ const InvoicesPage = () => {
 			},
 			{
 				title: t('invoices.list.columns.amount'),
-				render: (row) => <span>{`${getCurrencySymbol(row.currency)}${row.amount_due}`}</span>,
+				render: (row) => <span>{`${getCurrencySymbol(row.currency)}${localNum(row.amount_due)}`}</span>,
 			},
 			{
 				title: t('invoices.list.columns.invoiceStatus'),

@@ -1,0 +1,170 @@
+{
+	"features": {
+		"createFeature": {
+			"title": "Wie erstelle ich ein Feature?",
+			"description": "So funktionieren Features in Flexprice."
+		},
+		"linkToPlans": {
+			"title": "Wie verknüpfe ich Features mit Plänen?",
+			"description": "Features in Flexprice mit Plänen verknüpfen."
+		},
+		"clonePricing": {
+			"title": "Wie bilde ich die OpenAI-Preise nach?",
+			"description": "Preise im Stil von OpenAI / Cursor in Flexprice nachbilden."
+		}
+	},
+	"addons": {
+		"create": {
+			"title": "Wie erstelle ich ein Add-on?",
+			"description": "So erstellen Sie neue Add-ons in Flexprice."
+		},
+		"list": {
+			"title": "Wie liste ich alle Add-ons auf?",
+			"description": "So listen Sie alle Add-ons auf."
+		},
+		"delete": {
+			"title": "Wie lösche ich ein Add-on?",
+			"description": "So löschen Sie ein Add-on."
+		}
+	},
+	"coupons": {
+		"create": {
+			"title": "Wie erstelle ich einen Gutschein?",
+			"description": "So erstellen Sie einen neuen Gutschein in Flexprice."
+		},
+		"update": {
+			"title": "Wie ändere ich einen Gutschein?",
+			"description": "So ändern Sie einen Gutschein."
+		},
+		"delete": {
+			"title": "Wie lösche ich einen Gutschein?",
+			"description": "So löschen Sie einen Gutschein."
+		}
+	},
+	"plans": {
+		"overview": {
+			"title": "So funktionieren Pläne in Flexprice.",
+			"description": "So funktionieren Pläne in Flexprice."
+		},
+		"create": {
+			"title": "Plan erstellen",
+			"description": "Neuen Plan in Flexprice erstellen."
+		},
+		"billingModels": {
+			"title": "Abrechnung im Voraus oder nachträglich?",
+			"description": "Preismodelle in Plänen verstehen."
+		}
+	},
+	"groups": {
+		"overview": {
+			"title": "So funktionieren Gruppen in Flexprice.",
+			"description": "So funktionieren Gruppen in Flexprice."
+		},
+		"plansContext": {
+			"title": "So funktionieren Pläne in Flexprice.",
+			"description": "So funktionieren Pläne in Flexprice."
+		},
+		"featuresContext": {
+			"title": "So funktionieren Features in Flexprice.",
+			"description": "So funktionieren Features in Flexprice."
+		}
+	},
+	"customers": {
+		"create": {
+			"title": "Kunde erstellen",
+			"description": "So funktionieren Kunden in Flexprice."
+		},
+		"archive": {
+			"title": "Kunde archivieren",
+			"description": "Neuen Kunden in Flexprice erstellen."
+		},
+		"subscription": {
+			"title": "Abo erstellen",
+			"description": "Neues Abo in Flexprice erstellen."
+		}
+	},
+	"invoices": {
+		"create": {
+			"title": "Rechnung erstellen",
+			"description": "So funktionieren Rechnungen in Flexprice."
+		},
+		"manage": {
+			"title": "Rechnungen verwalten",
+			"description": "Rechnungen in Flexprice verwalten."
+		},
+		"partialPayments": {
+			"title": "Teilzahlungen handhaben",
+			"description": "Teilzahlungen in Flexprice handhaben."
+		}
+	},
+	"payments": {
+		"create": {
+			"title": "Zahlung erstellen",
+			"description": "So funktionieren Zahlungen in Flexprice."
+		},
+		"update": {
+			"title": "Zahlung ändern",
+			"description": "Zahlung in Flexprice erstellen."
+		},
+		"delete": {
+			"title": "Zahlung löschen",
+			"description": "Bestehende Zahlung in Flexprice löschen."
+		}
+	},
+	"secrets": {
+		"list": {
+			"title": "API-Keys auflisten",
+			"description": "Alle API-Keys in Flexprice anzeigen."
+		},
+		"create": {
+			"title": "Neuen API-Key erstellen",
+			"description": "Neuen API-Key in Flexprice generieren."
+		},
+		"delete": {
+			"title": "API-Key löschen",
+			"description": "API-Key in Flexprice löschen."
+		}
+	},
+	"creditNotes": {
+		"create": {
+			"title": "Neue Gutschrift erstellen",
+			"description": "So funktionieren Gutschriften in Flexprice."
+		},
+		"process": {
+			"title": "Gutschriftentwurf verarbeiten",
+			"description": "Neue Gutschrift in Flexprice erstellen."
+		},
+		"void": {
+			"title": "Gutschrift stornieren",
+			"description": "Gutschriften in Flexprice verwalten."
+		}
+	},
+	"importExport": {
+		"overview": {
+			"title": "Übersicht",
+			"description": "Import- und Exportoptionen in Flexprice."
+		},
+		"importFile": {
+			"title": "Datei importieren",
+			"description": "Datei in Flexprice importieren."
+		},
+		"processTask": {
+			"title": "Importaufgabe verarbeiten",
+			"description": "Importaufgabe in Flexprice verarbeiten."
+		}
+	},
+	"taxes": {
+		"createRate": {
+			"title": "Wie erstelle ich einen Steuersatz?",
+			"description": "So richten Sie Steuersätze für Ihr Abrechnungssystem ein."
+		},
+		"types": {
+			"title": "Steuerarten verstehen",
+			"description": "Steuerberechnung nach Prozentsatz oder Festbetrag."
+		},
+		"associations": {
+			"title": "Steuerzuordnungen und Anpassungen",
+			"description": "So wenden Sie Steuern auf bestimmte Objekte an."
+		}
+	}
+}

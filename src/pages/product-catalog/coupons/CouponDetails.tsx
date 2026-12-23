@@ -12,6 +12,7 @@ import toast from 'react-hot-toast';
 import formatCadenceChip from '@/utils/common/format_cadence_chip';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 const CouponDetails = () => {
 	const { t } = useTranslation(['catalog', 'common']);
@@ -60,8 +61,8 @@ const CouponDetails = () => {
 			label: 'Discount',
 			value:
 				coupon.type === COUPON_TYPE.FIXED
-					? `${getCurrencySymbol(coupon.currency)} ${coupon.amount_off || '0.00'}`
-					: `${coupon.percentage_off || '0'}%`,
+					? `${getCurrencySymbol(coupon.currency)} ${localNum(coupon.amount_off || '0.00')}`
+					: `${localNum(coupon.percentage_off || '0')}%`,
 		},
 		{
 			label: 'Cadence',

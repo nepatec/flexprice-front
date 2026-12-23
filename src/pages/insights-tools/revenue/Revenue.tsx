@@ -14,6 +14,7 @@ import RevenueDashboardApi from '@/api/RevenueDashboardApi';
 import { RouteNames } from '@/core/routes/Routes';
 import { useTranslation } from 'react-i18next';
 import type { RevenueDashboardGraphPoint } from '@/types/dto/RevenueDashboard';
+import { localNum } from '@/utils/common/format_number';
 
 type RevenueFilterValue = 'this_month' | 'this_quarter' | 'this_year' | 'last_month' | 'last_quarter' | 'last_year';
 
@@ -527,11 +528,11 @@ const RevenueBarChart = ({ title, data, type }: { title: string; data: RevenueDa
 
 	const formatYAxis = (val: number) => {
 		if (type === 'currency') {
-			if (val >= 1_000_000) return `$${(val / 1_000_000).toFixed(1)}M`;
+			if (val >= 1_000_000) return `$${localNum((val / 1_000_000).toFixed(1))}M`;
 			if (val >= 1_000) return `$${(val / 1_000).toFixed(0)}K`;
 			return `$${val.toLocaleString()}`;
 		}
-		if (val >= 1_000_000) return `${(val / 1_000_000).toFixed(1)}M`;
+		if (val >= 1_000_000) return `${localNum((val / 1_000_000).toFixed(1))}M`;
 		if (val >= 1_000) return `${(val / 1_000).toFixed(0)}K`;
 		return val.toLocaleString(undefined, { maximumFractionDigits: 0 });
 	};

@@ -3,6 +3,7 @@ import { SubscriptionUsage } from '@/models/Subscription';
 import { ColumnData, FlexpriceTable } from '@/components/molecules';
 import { FormHeader } from '@/components/atoms';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 export interface UsageTableProps {
 	data: SubscriptionUsage;
@@ -13,7 +14,7 @@ const UsageTable: FC<UsageTableProps> = ({ data }) => {
 	const mappedData = (data?.charges ?? []).map((usage) => ({
 		name: usage.meter_display_name,
 		quantity: usage.quantity,
-		amount: usage.display_amount,
+		amount: localNum(usage.display_amount),
 	}));
 
 	const columns: ColumnData[] = [

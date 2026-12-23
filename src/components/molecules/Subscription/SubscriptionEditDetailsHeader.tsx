@@ -13,6 +13,7 @@ import { SUBSCRIPTION_STATUS } from '@/models/Subscription';
 import { isInheritedSubscription } from '@/utils/subscription/isInheritedSubscription';
 import { formatSubscriptionTypeDisplayLabel } from '@/utils/subscription/formatSubscriptionTypeDisplay';
 import { useTranslation } from 'react-i18next';
+import { localNum } from '@/utils/common/format_number';
 
 /** Subscription edit page: details header and update drawer. */
 export interface SubscriptionEditDetailsHeaderProps {
@@ -54,7 +55,7 @@ const SubscriptionEditDetailsHeader: FC<SubscriptionEditDetailsHeaderProps> = ({
 				? [
 						{
 							label: t('subscriptions.editDetailsHeader.commitmentAmount'),
-							value: `${getCurrencySymbol(subscription?.currency || '')} ${subscription?.commitment_amount}`,
+							value: `${getCurrencySymbol(subscription?.currency || '')} ${localNum(subscription?.commitment_amount)}`,
 						},
 					]
 				: []),

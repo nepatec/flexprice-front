@@ -172,6 +172,7 @@ const VolumeTieredPricingForm: FC<Props> = ({ setTieredPrices, tieredPrices, cur
 											disabled
 											className='h-9 w-full min-w-0'
 											// onChange={(e) => updateTier(index, 'from', e)}
+											variant='number'
 											value={tier.from.toString()}
 										/>
 									</td>
@@ -194,6 +195,7 @@ const VolumeTieredPricingForm: FC<Props> = ({ setTieredPrices, tieredPrices, cur
 													updatePrice(index, 'unit_amount', e);
 												}
 											}}
+											variant='number'
 											value={tier.unit_amount?.toString() || ''}
 											inputPrefix={currency ? getDisplaySymbol(currency) : undefined}
 											placeholder={t('plans.organisms.volumeTier.zeroPlaceholder')}
@@ -207,6 +209,7 @@ const VolumeTieredPricingForm: FC<Props> = ({ setTieredPrices, tieredPrices, cur
 													updatePrice(index, 'flat_amount', e);
 												}
 											}}
+											variant='number'
 											value={tier.flat_amount?.toString() ?? '0'}
 											inputPrefix={currency ? getDisplaySymbol(currency) : undefined}
 											placeholder={t('plans.organisms.volumeTier.zeroPlaceholder')}

@@ -212,6 +212,7 @@ const FeatureDrawer: FC<Props> = ({ data, open, onOpenChange, trigger, refetchQu
 				<Input
 					label={t('catalog:features.drawer.conversionFactor')}
 					placeholder={t('catalog:features.drawer.conversionFactorPh')}
+					variant='number'
 					value={formData.reporting_unit?.conversion_rate ?? ''}
 					onChange={(e) => {
 						setFormData({

@@ -6,6 +6,7 @@ import { formatAmount } from '@/components/atoms/Input/Input';
 import { WalletAlertSettings } from '@/models/Wallet';
 import { getCurrencySymbol } from '@/utils/common/helper_functions';
 import { computeWalletAlertStatus, getWalletAlertThresholdType } from '@/utils/wallet/walletAlertUtils';
+import { localNum } from '@/utils/common/format_number';
 
 type ChipVariant = 'info' | 'warning' | 'failed';
 
@@ -39,7 +40,7 @@ const WalletAlertStatusBadge: FC<WalletAlertStatusBadgeProps> = ({ balance, aler
 	// A percentage threshold is not an amount in the wallet's currency — never prefix it with a symbol.
 	const threshold =
 		getWalletAlertThresholdType(alertSettings) === 'percentage'
-			? `${status.triggeredThreshold.threshold}%`
+			? `${localNum(status.triggeredThreshold.threshold)}%`
 			: `${getCurrencySymbol(currency ?? '')}${formatAmount(status.triggeredThreshold.threshold)}`;
 
 	return (

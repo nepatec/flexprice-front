@@ -7,6 +7,7 @@ import SubscriptionEntitlementGrantDialog from './SubscriptionEntitlementGrantDi
 import { ENTITLEMENT_AGGREGATION_MODE, ENTITLEMENT_GRANT_DURATION_UNIT } from '@/models/Entitlement';
 import type { SubscriptionEntitlementGrantDraft } from '@/types/dto/Entitlement';
 import { getCurrencySymbol } from '@/constants/common';
+import { localNum } from '@/utils/common/format_number';
 
 interface SubscriptionEntitlementGrantDraftTableProps {
 	data: SubscriptionEntitlementGrantDraft[];
@@ -44,7 +45,7 @@ const SubscriptionEntitlementGrantDraftTable: FC<SubscriptionEntitlementGrantDra
 	const columns: ColumnData<Row>[] = [
 		{
 			title: t('entitlements.subscriptionEntitlementGrants.amountColumn'),
-			render: (row) => `${getCurrencySymbol(currency)}${row.grant_quota}`,
+			render: (row) => `${getCurrencySymbol(currency)}${localNum(row.grant_quota)}`,
 		},
 		{
 			title: t('entitlements.subscriptionEntitlementGrants.windowLabel'),

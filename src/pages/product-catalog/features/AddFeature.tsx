@@ -481,6 +481,7 @@ const FeatureDetailsSection = ({
 													label={t('catalog:features.form.conversionFactor')}
 													placeholder={t('catalog:features.form.conversionFactorPh')}
 													description={t('catalog:features.form.conversionFormula')}
+													variant='number'
 													value={data.reporting_unit?.conversion_rate ?? ''}
 													onChange={(conversion_rate) =>
 														onUpdateFeature({
